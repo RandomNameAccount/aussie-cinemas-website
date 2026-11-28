@@ -82,3 +82,13 @@ Result: **625** NSW expansion leads (35 new, mostly regional and Hunter: Cessnoc
 ## Update, 28 November 2026 (late): NSW map markers
 
 At Matt's request the NSW expansion leads now show approximate markers, as Victoria does: at the GeoNames centre of their town or suburb, or of their postcode area where only a postcode is known. 608 of 625 are placed; 17 have a misspelt or ambiguous place and stay list-only. Markers are labelled approximate on the map and on each page; no exact coordinates were added.
+
+## Update, 28 November 2026: tidy-up (NSW and VIC)
+
+- The 17 CAARP venue pages that failed to load have now been collected (research/vic/caarp-part4.json). No CAARP pages are missing for either state.
+- Misspelt or reversed place names are fixed against GeoNames for the same postcode, and the name as recorded is kept in `locality_repair` (for example Fivedock → Five Dock, Buladelah → Bulahdelah, Port Macquarrie → Port Macquarie, Colllingwood → Collingwood, Melboune → Melbourne, "Ferntree Gully, Upper" → Upper Ferntree Gully).
+- Where several towns share a name (Enmore, Mayfield, Carrington, Mogo, Lyndhurst), the one with the lead's postcode is used. Places that aren't towns ("Illawara", "Tweed City", "Pillagi") get a marker at the centre of their postcode area.
+- Cinemas filed only under a postcode now get a suburb where the venue name or address names one (for example Rex Theatre, 140 Union Road, Surrey Hills → Surrey Hills). A suburb that only appears in a street name is never used. The rest keep a postcode-area marker: NSW 53, VIC 40.
+- Fixing the places surfaced 4 duplicates whose sources disagreed on the postcode (St Peters Theatre, Theatre Royal Newcastle, Tait Theatre, Tivoli Pictures). They are now merged, and the old addresses redirect.
+- Map: all 623 NSW expansion leads now have a marker, and 725 of 726 VIC leads. The one VIC lead left off is filed as "Perth, 3000" and needs checking.
+- Caching: the build now stamps the map scripts with a fingerprint of their contents (tools/stamp_versions.py, run last by build_genuine.py), so every update makes browsers download the fresh map data.

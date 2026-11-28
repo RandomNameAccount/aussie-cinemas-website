@@ -17,12 +17,12 @@
  },
  "caarp_details_collected": 492,
  "caarp_details_missing": [],
- "merges_between_source_rows": 394,
+ "merges_between_source_rows": 396,
  "matched_existing_records": 6,
- "unique_records": 732,
- "new_unique_records": 726,
+ "unique_records": 730,
+ "new_unique_records": 724,
  "by_region": {
-  "Metropolitan Melbourne": 420,
+  "Metropolitan Melbourne": 418,
   "North East": 13,
   "Ballarat and Central Highlands": 23,
   "Gippsland": 29,
@@ -35,26 +35,26 @@
   "Melbourne CBD": 100
  },
  "by_status": {
-  "closed": 566,
+  "closed": 564,
   "operating": 135,
   "repurposed": 25
  },
  "by_type": {
-  "cinema": 456,
+  "cinema": 454,
   "drive-in": 76,
-  "hall": 150,
   "open-air": 28,
+  "hall": 150,
   "theatre": 16
  },
  "by_proposed_level": {
-  "C": 426,
+  "C": 422,
   "D": 30,
-  "B": 262,
+  "B": 264,
   "E": 8
  },
  "by_evidence": {
-  "single source": 434,
-  "two independent sources agree": 264,
+  "single source": 430,
+  "two independent sources agree": 266,
   "heritage register names the place": 28
  }
 }

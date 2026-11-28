@@ -393,6 +393,8 @@ merged source rows,ct:32102,Athenaeum,ct:32103,Grove Open Air Theatre,3730,same 
 merged source rows,ct:32087,Star Theatre,vhd:68717,Star Theatre,3683,same street and name
 merged source rows,ct:32087,Star Theatre,vhd:289,Star Theatre,chiltern,"same street, nearby number, same name"
 merged source rows,vhd:67482,Regent Theatre,vhd:112528,Regent Picture Theatre,ballarat central,"same street, nearby number, same name"
+merged source rows,caarp:529,Tivoli Pictures,ct:52865,Tivoli Pictures,3205/3206,"same name and street address, neighbouring postcodes"
+merged source rows,caarp:325,Tait Theatre,ct:52716,Tait Theatre,3054/3053,"same name and street address, neighbouring postcodes"
 already on the website,record:regent-melbourne,Regent Theatre,CAARP:441; CAARP:809; Cinema Treasures:4507; Cinema Treasures:1287; Victorian Heritage Database:727; Victorian Heritage Database:64603,Regent,Melbourne,same name and locality
 already on the website,record:palais-stkilda,Palais Theatre,CAARP:547; Cinema Treasures:52898,Palais,St Kilda,same name and locality
 already on the website,record:capitol-melbourne,Capitol Theatre,CAARP:567; Cinema Treasures:863; Victorian Heritage Database:65695,Capitol,Melbourne,same name and locality

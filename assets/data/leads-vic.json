@@ -3180,7 +3180,7 @@
   "id": "fca-vic-0086",
   "state": "VIC",
   "name": "Birchip North Western",
-  "locality": "Birchip-Wycherproof  Road",
+  "locality": "Birchip",
   "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
@@ -3190,7 +3190,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Birchip North Western was a drive-in at Birchip-W, Birchip-Wycherproof  Road. CAARP lists it from 1960 to 1988. Recorded capacity: 400 seats. Also known as North Western, North Western Drive-In.",
+  "summary": "Birchip North Western was a drive-in at Birchip-W, Birchip. CAARP lists it from 1960 to 1988. Recorded capacity: 400 seats. Also known as North Western, North Western Drive-In.",
   "noApprox": false
  },
  {
@@ -5562,26 +5562,31 @@
    {
     "label": "CAARP venue 325 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/325"
+   },
+   {
+    "label": "Cinema Treasures theatre 52716",
+    "url": "https://cinematreasures.org/theaters/52716"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-VIC-0128",
   "candidateIds": [
-   "CAARP:325"
+   "CAARP:325",
+   "Cinema Treasures:52716"
   ],
   "id": "fca-vic-0128",
   "state": "VIC",
   "name": "Tait Theatre",
   "locality": "Carlton",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Metropolitan Melbourne",
   "postcode": "3054",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Tait Theatre was a theatre that screened films at 107 Leicester Street, Carlton. CAARP first lists it in 1970.",
   "noApprox": false
@@ -6259,7 +6264,7 @@
   "id": "fca-vic-0141",
   "state": "VIC",
   "name": "Astor",
-  "locality": "Chilwell, Geelong",
+  "locality": "Geelong",
   "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
@@ -6269,7 +6274,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Astor was a hall used for film screenings at Russell Street, Chilwell, Geelong. CAARP first lists it in 1000. Recorded capacity: 266 seats. Also known as Chilwell Embassy, Embassy Theatre, Sladen Hall and others.",
+  "summary": "Astor was a hall used for film screenings at Russell Street, Geelong. CAARP first lists it in 1000. Recorded capacity: 266 seats. Also known as Chilwell Embassy, Embassy Theatre, Sladen Hall and others.",
   "noApprox": false
  },
  {
@@ -6992,7 +6997,7 @@
   "id": "fca-vic-0155",
   "state": "VIC",
   "name": "Progress",
-  "locality": "Coburg West",
+  "locality": "Coburg",
   "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
@@ -7002,7 +7007,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Progress is a hall used for film screenings at 236 Reynard Street, Coburg West, listed as operating. CAARP lists it from 1 November 1923 to 1 February 1998. Recorded capacity: 300 seats. Also known as West Coburg Progress, Progress Theatre, Progress Cinema and others.",
+  "summary": "Progress is a hall used for film screenings at 236 Reynard Street, Coburg, listed as operating. CAARP lists it from 1 November 1923 to 1 February 1998. Recorded capacity: 300 seats. Also known as West Coburg Progress, Progress Theatre, Progress Cinema and others.",
   "noApprox": false
  },
  {
@@ -7500,7 +7505,7 @@
   "id": "fca-vic-0165",
   "state": "VIC",
   "name": "Austral",
-  "locality": "Colllingwood",
+  "locality": "Collingwood",
   "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "repurposed",
@@ -7510,7 +7515,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Austral was a cinema at 202 Johnston Street, Colllingwood. CAARP lists it from 15 September 1921 to 1959. Recorded capacity: 1,418 seats. Also known as Austral Theatre, Austral Picture Theatre.",
+  "summary": "Austral was a cinema at 202 Johnston Street, Collingwood. CAARP lists it from 15 September 1921 to 1959. Recorded capacity: 1,418 seats. Also known as Austral Theatre, Austral Picture Theatre.",
   "noApprox": false
  },
  {
@@ -8740,7 +8745,7 @@
   "id": "fca-vic-0191",
   "state": "VIC",
   "name": "Toorak Drive-in/ Village Drive-in",
-  "locality": "East Hawthorn",
+  "locality": "Hawthorn East",
   "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
@@ -8750,7 +8755,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Toorak Drive-in/ Village Drive-in was a drive-in at Toorak Road, East Hawthorn. CAARP lists it from 8 November 1956 to 1983. Recorded capacity: 634 seats. Also known as Toorak Drive-in, Village Drive-In.",
+  "summary": "Toorak Drive-in/ Village Drive-in was a drive-in at Toorak Road, Hawthorn East. CAARP lists it from 8 November 1956 to 1983. Recorded capacity: 634 seats. Also known as Toorak Drive-in, Village Drive-In.",
   "noApprox": false
  },
  {
@@ -9897,7 +9902,7 @@
   "id": "fca-vic-0213",
   "state": "VIC",
   "name": "Local Hall/ Loyalty",
-  "locality": "Ferntree Gully, Upper",
+  "locality": "Upper Ferntree Gully",
   "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "operating",
@@ -9907,7 +9912,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Local Hall/ Loyalty is a hall used for film screenings at 3 Rose Street, Ferntree Gully, Upper, listed as operating. CAARP lists it from 1939 to 1971. Recorded capacity: 409 seats. Also known as Loyalty, Ferntree Gully, 1812 Theatre, Loyalty Theatre and others.",
+  "summary": "Local Hall/ Loyalty is a hall used for film screenings at 3 Rose Street, Upper Ferntree Gully, listed as operating. CAARP lists it from 1939 to 1971. Recorded capacity: 409 seats. Also known as Loyalty, Ferntree Gully, 1812 Theatre, Loyalty Theatre and others.",
   "noApprox": false
  },
  {
@@ -12173,7 +12178,7 @@
   "id": "fca-vic-0258",
   "state": "VIC",
   "name": "Apollo",
-  "locality": "Glenferrie",
+  "locality": "Glenferrie South",
   "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
@@ -12183,7 +12188,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Apollo was a hall used for film screenings at 331 Burwood Road, Glenferrie. CAARP lists it from 29 September 1934 to 2 June 1939. Recorded capacity: 800 seats. Also known as Manresa Hall, Apollo Theatre.",
+  "summary": "Apollo was a hall used for film screenings at 331 Burwood Road, Glenferrie South. CAARP lists it from 29 September 1934 to 2 June 1939. Recorded capacity: 800 seats. Also known as Manresa Hall, Apollo Theatre.",
   "noApprox": false
  },
  {
@@ -12238,7 +12243,7 @@
   "id": "fca-vic-0259",
   "state": "VIC",
   "name": "Grace Park Hall/ Glen",
-  "locality": "Glenferrie",
+  "locality": "Glenferrie South",
   "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "operating",
@@ -12248,13 +12253,13 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Grace Park Hall/ Glen is a hall used for film screenings at 675 Glenferrie Road, Glenferrie, listed as operating. CAARP lists it from 1912 to 31 December 1960. Recorded capacity: 1,271 seats. Also known as Glenferrie, Grace Park Hall, Palais de Dance and others.",
+  "summary": "Grace Park Hall/ Glen is a hall used for film screenings at 675 Glenferrie Road, Glenferrie South, listed as operating. CAARP lists it from 1912 to 31 December 1960. Recorded capacity: 1,271 seats. Also known as Glenferrie, Grace Park Hall, Palais de Dance and others.",
   "noApprox": false
  },
  {
   "aliases": [
-   "Glenhuntly Theatre",
-   "Glenhuntly"
+   "Glenhuntly",
+   "Hoyts Glenhuntly Theatre"
   ],
   "address": "1204 Glenhuntly Road",
   "type": "",
@@ -12296,8 +12301,8 @@
   ],
   "id": "fca-vic-0261",
   "state": "VIC",
-  "name": "Hoyts Glenhuntly Theatre",
-  "locality": "Glenhuntly",
+  "name": "Glenhuntly Theatre",
+  "locality": "Glen Huntly",
   "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
@@ -12307,7 +12312,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Hoyts Glenhuntly Theatre was a cinema at 1204 Glenhuntly Road, Glenhuntly. CAARP lists it from 1910 to 1926. Recorded capacity: 500 seats. Also known as Glenhuntly Theatre, Glenhuntly.",
+  "summary": "Glenhuntly Theatre was a cinema at 1204 Glenhuntly Road, Glen Huntly. CAARP lists it from 1910 to 1926. Recorded capacity: 500 seats. Also known as Glenhuntly, Hoyts Glenhuntly Theatre.",
   "noApprox": false
  },
  {
@@ -12346,7 +12351,7 @@
   "id": "fca-vic-0262",
   "state": "VIC",
   "name": "New Glenhuntly",
-  "locality": "Glenhuntly",
+  "locality": "Glen Huntly",
   "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
   "published": "27 November 2026",
   "status": "closed",
@@ -12356,7 +12361,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "New Glenhuntly was a cinema at 787 Glenhuntly Road, Glenhuntly. CAARP lists it from 1 October 1926 to 13 August 1959. Recorded capacity: 1,252 seats. Also known as Glenhuntly.",
+  "summary": "New Glenhuntly was a cinema at 787 Glenhuntly Road, Glen Huntly. CAARP lists it from 1 October 1926 to 13 August 1959. Recorded capacity: 1,252 seats. Also known as Glenhuntly.",
   "noApprox": false
  },
  {
@@ -15317,7 +15322,7 @@
   "id": "fca-vic-0324",
   "state": "VIC",
   "name": "Roma Cinema",
-  "locality": "Melboune",
+  "locality": "Melbourne",
   "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
@@ -15327,7 +15332,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Roma Cinema was a cinema at 255 Bourke Street, Melboune. CAARP lists it from 6 January 1966 to 1983. Recorded capacity: 250 seats. Also known as Roma.",
+  "summary": "Roma Cinema was a cinema at 255 Bourke Street, Melbourne. CAARP lists it from 6 January 1966 to 1983. Recorded capacity: 250 seats. Also known as Roma.",
   "noApprox": false
  },
  {
@@ -16958,7 +16963,7 @@
   "id": "fca-vic-0392",
   "state": "VIC",
   "name": "IMAX Melbourne Theatre",
-  "locality": "Melbourne (postcode 3053)",
+  "locality": "Carlton",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "operating",
@@ -16968,7 +16973,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "IMAX Melbourne Theatre is a cinema at Rathdowne Street, Carlton Gardens, Melbourne (postcode 3053), listed as operating. Recorded capacity: 480 seats.",
+  "summary": "IMAX Melbourne Theatre is a cinema at Rathdowne Street, Carlton Gardens, Carlton, listed as operating. Recorded capacity: 480 seats.",
   "noApprox": false
  },
  {
@@ -17538,7 +17543,7 @@
   "id": "fca-vic-0427",
   "state": "VIC",
   "name": "New Mentone Theatre",
-  "locality": "Melbourne (postcode 3195)",
+  "locality": "Mentone",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -17548,7 +17553,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "New Mentone Theatre was a cinema at 188 Nepean Highway, Melbourne (postcode 3195).",
+  "summary": "New Mentone Theatre was a cinema at 188 Nepean Highway, Mentone.",
   "noApprox": false
  },
  {
@@ -18905,7 +18910,7 @@
  },
  {
   "aliases": [
-   "Rex Theatre"
+   "Surrey Theatre"
   ],
   "address": "140 Union Road, Surrey Hills",
   "type": "",
@@ -18930,8 +18935,8 @@
   ],
   "id": "fca-vic-0492",
   "state": "VIC",
-  "name": "Surrey Theatre",
-  "locality": "Melbourne (postcode 3127)",
+  "name": "Rex Theatre",
+  "locality": "Surrey Hills",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -18941,41 +18946,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Surrey Theatre was a cinema at 140 Union Road, Surrey Hills, Melbourne (postcode 3127). Also known as Rex Theatre.",
-  "noApprox": false
- },
- {
-  "aliases": [],
-  "address": "107 Leicester Street",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 52716",
-    "url": "https://cinematreasures.org/theaters/52716"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0493",
-  "candidateIds": [
-   "Cinema Treasures:52716"
-  ],
-  "id": "fca-vic-0493",
-  "state": "VIC",
-  "name": "Tait Theatre",
-  "locality": "Melbourne (postcode 3053)",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3053",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Tait Theatre was a cinema at 107 Leicester Street, Melbourne (postcode 3053).",
+  "summary": "Rex Theatre was a cinema at 140 Union Road, Surrey Hills, Surrey Hills. Also known as Surrey Theatre.",
   "noApprox": false
  },
  {
@@ -19089,40 +19060,6 @@
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Tivoli was a cinema at 249 Bourke Street, Melbourne. CAARP lists it from 1871 to 5 April 1967. Recorded capacity: 1,158 seats. Also known as Opera House, Tivoli Theatre, Rickards New Opera House.",
-  "noApprox": false
- },
- {
-  "aliases": [],
-  "address": "172 Victoria Avenue",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 52865",
-    "url": "https://cinematreasures.org/theaters/52865"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0498",
-  "candidateIds": [
-   "Cinema Treasures:52865"
-  ],
-  "id": "fca-vic-0498",
-  "state": "VIC",
-  "name": "Tivoli Pictures",
-  "locality": "Melbourne (postcode 3206)",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3206",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Tivoli Pictures was a cinema at 172 Victoria Avenue, Melbourne (postcode 3206).",
   "noApprox": false
  },
  {
@@ -19345,7 +19282,7 @@
   "id": "fca-vic-0511",
   "state": "VIC",
   "name": "Casino Picture Gardens",
-  "locality": "Melbourne East",
+  "locality": "East Melbourne",
   "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
@@ -19355,7 +19292,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Casino Picture Gardens was a open-air picture venue at 499 Victoria Parade, Melbourne East. CAARP lists it from 1913 to 1915. Also known as Casino Picture Theatre.",
+  "summary": "Casino Picture Gardens was a open-air picture venue at 499 Victoria Parade, East Melbourne. CAARP lists it from 1913 to 1915. Also known as Casino Picture Theatre.",
   "noApprox": false
  },
  {
@@ -20947,7 +20884,7 @@
  },
  {
   "aliases": [
-   "Mt Buller Cinema"
+   "Village Mt Buller"
   ],
   "address": "10 Summit Road",
   "type": "",
@@ -20972,8 +20909,8 @@
   ],
   "id": "fca-vic-0545",
   "state": "VIC",
-  "name": "Village Mt Buller",
-  "locality": "Mt Buller",
+  "name": "Mt Buller Cinema",
+  "locality": "Mount Buller",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "operating",
@@ -20983,7 +20920,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Village Mt Buller is a cinema at 10 Summit Road, Mt Buller, listed as operating. Recorded capacity: 180 seats. Also known as Mt Buller Cinema.",
+  "summary": "Mt Buller Cinema is a cinema at 10 Summit Road, Mount Buller, listed as operating. Recorded capacity: 180 seats. Also known as Village Mt Buller.",
   "noApprox": false
  },
  {
@@ -21163,7 +21100,7 @@
   "id": "fca-vic-0549",
   "state": "VIC",
   "name": "Mechanics Institute",
-  "locality": "Nagambi",
+  "locality": "Nagambie",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -21173,7 +21110,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Mechanics Institute was a hall used for film screenings at 284 High Street, Nagambi. Recorded capacity: 212 seats. Also known as Photophone Talkies Theatre.",
+  "summary": "Mechanics Institute was a hall used for film screenings at 284 High Street, Nagambie. Recorded capacity: 212 seats. Also known as Photophone Talkies Theatre.",
   "noApprox": false
  },
  {
@@ -21626,7 +21563,7 @@
   "id": "fca-vic-0560",
   "state": "VIC",
   "name": "Central",
-  "locality": "North Melboune",
+  "locality": "North Melbourne",
   "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
@@ -21636,7 +21573,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Central was a cinema at 44 Errol Street, North Melboune. CAARP lists it from 1942 to 1979. Recorded capacity: 1,200 seats. Also known as Ritz, Cairo Cinema, Central Theatre and others.",
+  "summary": "Central was a cinema at 44 Errol Street, North Melbourne. CAARP lists it from 1942 to 1979. Recorded capacity: 1,200 seats. Also known as Ritz, Cairo Cinema, Central Theatre and others.",
   "noApprox": false
  },
  {
@@ -25819,6 +25756,10 @@
    [
     "Closed",
     "1919 (last listing in CAARP, not verified)"
+   ],
+   [
+    "Other addresses recorded",
+    "172 Victoria Avenue"
    ]
   ],
   "notes": [],
@@ -25826,26 +25767,33 @@
    {
     "label": "CAARP venue 529 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/529"
+   },
+   {
+    "label": "Cinema Treasures theatre 52865",
+    "url": "https://cinematreasures.org/theaters/52865"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-VIC-0648",
   "candidateIds": [
-   "CAARP:529"
+   "CAARP:529",
+   "Cinema Treasures:52865"
   ],
   "id": "fca-vic-0648",
   "state": "VIC",
   "name": "Tivoli Pictures",
   "locality": "South Melbourne",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Metropolitan Melbourne",
   "postcode": "3205",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Tivoli Pictures was a cinema at 172-174 Victoria Avenue, South Melbourne. CAARP lists it from 1913 to 1919.",
   "noApprox": false
@@ -30773,7 +30721,7 @@
   "id": "fca-vic-0753",
   "state": "VIC",
   "name": "Arts House at North Melbourne To...",
-  "locality": "Melbourne (postcode 3053)",
+  "locality": "North Melbourne",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "operating",
@@ -30783,7 +30731,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Arts House at North Melbourne To... is a hall used for film screenings at Arts House at North Melbourne Town Hall 145 Queensbury Street, Melbourne (postcode 3053), listed as operating. Recorded capacity: 980 seats. Also known as Town Hall Pictures.",
+  "summary": "Arts House at North Melbourne To... is a hall used for film screenings at Arts House at North Melbourne Town Hall 145 Queensbury Street, North Melbourne, listed as operating. Recorded capacity: 980 seats. Also known as Town Hall Pictures.",
   "noApprox": false
  },
  {
@@ -31095,7 +31043,7 @@
   "id": "fca-vic-0762",
   "state": "VIC",
   "name": "Hoyts Plaza Theatre",
-  "locality": "Melbourne (postcode 3041)",
+  "locality": "Essendon North",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -31105,7 +31053,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Hoyts Plaza Theatre was a cinema at 5-7 Russell Street, Melbourne (postcode 3041). Recorded capacity: 982 seats. Also known as Essendon Theatre.",
+  "summary": "Hoyts Plaza Theatre was a cinema at 5-7 Russell Street, Essendon North. Recorded capacity: 982 seats. Also known as Essendon Theatre.",
   "noApprox": false
  },
  {
@@ -34201,7 +34149,7 @@
   "id": "fca-vic-0834",
   "state": "VIC",
   "name": "Reading Cinemas Burwood",
-  "locality": "Melbourne (postcode 3151)",
+  "locality": "Burwood East",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "operating",
@@ -34211,7 +34159,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Reading Cinemas Burwood is a cinema at 78 Middleborough Road, Melbourne (postcode 3151), listed as operating.",
+  "summary": "Reading Cinemas Burwood is a cinema at 78 Middleborough Road, Burwood East, listed as operating.",
   "noApprox": false
  },
  {
@@ -36593,7 +36541,7 @@
   "id": "fca-vic-0889",
   "state": "VIC",
   "name": "Waverley",
-  "locality": "Fiztroy",
+  "locality": "Fitzroy",
   "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
@@ -36603,7 +36551,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Waverley was a cinema at 234 Brunswick Street, Fiztroy. CAARP lists it from 5 August 1911 to 1929. Also known as Liberty, Waverley Theatre, Liberty Theatre.",
+  "summary": "Waverley was a cinema at 234 Brunswick Street, Fitzroy. CAARP lists it from 5 August 1911 to 1929. Also known as Liberty, Waverley Theatre, Liberty Theatre.",
   "noApprox": false
  },
  {

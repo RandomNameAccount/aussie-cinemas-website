@@ -7,6 +7,14 @@
    [
     "Capacity",
     "1690 seats (as recorded by CAARP)"
+   ],
+   [
+    "Architectural style",
+    "Renaissance Revival (Cinema Treasures)"
+   ],
+   [
+    "Architects",
+    "Emil Lawrence Sodersten (Cinema Treasures)"
    ]
   ],
   "notes": [],
@@ -14,26 +22,31 @@
    {
     "label": "CAARP venue 795 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/795"
+   },
+   {
+    "label": "Cinema Treasures theatre 32230",
+    "url": "https://cinematreasures.org/theaters/32230"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0001",
   "candidateIds": [
-   "CAARP:795"
+   "CAARP:795",
+   "Cinema Treasures:32230"
   ],
   "id": "fca-nsw-0001",
   "state": "NSW",
   "name": "St Peters Theatre",
   "locality": "St Peters",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Inner West",
   "postcode": "2044",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "St Peters Theatre was a cinema at 646 King Street, St Peters. Recorded capacity: 1,690 seats.",
   "noApprox": false
@@ -1416,7 +1429,7 @@
   "id": "fca-nsw-0035",
   "state": "NSW",
   "name": "Bermagui School of Arts",
-  "locality": "Bermagui North",
+  "locality": "Bermagui",
   "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
   "published": "27 November 2026",
   "status": "closed",
@@ -1426,7 +1439,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Bermagui School of Arts was a cinema at Wapengo, Bermagui North. CAARP lists it from 1900 to 31 December 1999. Recorded capacity: 188 seats.",
+  "summary": "Bermagui School of Arts was a cinema at Wapengo, Bermagui. CAARP lists it from 1900 to 31 December 1999. Recorded capacity: 188 seats.",
   "noApprox": false
  },
  {
@@ -3654,7 +3667,7 @@
   "id": "fca-nsw-0090",
   "state": "NSW",
   "name": "Culburra Progress Hall",
-  "locality": "Culburra",
+  "locality": "Culburra Beach",
   "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
   "published": "27 November 2026",
   "status": "closed",
@@ -3664,7 +3677,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Culburra Progress Hall was a hall used for film screenings at Penguin Head Road, Culburra. CAARP first lists it in 1965. Recorded capacity: 240 seats.",
+  "summary": "Culburra Progress Hall was a hall used for film screenings at Penguin Head Road, Culburra Beach. CAARP first lists it in 1965. Recorded capacity: 240 seats.",
   "noApprox": false
  },
  {
@@ -4265,7 +4278,7 @@
   "id": "fca-nsw-0106",
   "state": "NSW",
   "name": "Victory",
-  "locality": "Fivedock",
+  "locality": "Five Dock",
   "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
@@ -4275,7 +4288,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Victory was a cinema at Great North Road, Fivedock. Recorded capacity: 1,500 seats. Also known as Ca'd'Or Cinema, Victory Theatre.",
+  "summary": "Victory was a cinema at Great North Road, Five Dock. Recorded capacity: 1,500 seats. Also known as Ca'd'Or Cinema, Victory Theatre.",
   "noApprox": false
  },
  {
@@ -5269,7 +5282,7 @@
   "id": "fca-nsw-0139",
   "state": "NSW",
   "name": "Lake Illawarra South Progress Association Hall",
-  "locality": "Lake Illawarra South",
+  "locality": "Lake Illawarra",
   "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
   "published": "27 November 2026",
   "status": "closed",
@@ -5279,7 +5292,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Lake Illawarra South Progress Association Hall was a hall used for film screenings at Peterborough Avenue, Lake Illawarra South. CAARP lists it from 1954 to 1 April 1963. Recorded capacity: 336 seats. Also known as Century Theatre, Lake Illawarra South Progress Association Hall / Century Theatre.",
+  "summary": "Lake Illawarra South Progress Association Hall was a hall used for film screenings at Peterborough Avenue, Lake Illawarra. CAARP lists it from 1954 to 1 April 1963. Recorded capacity: 336 seats. Also known as Century Theatre, Lake Illawarra South Progress Association Hall / Century Theatre.",
   "noApprox": false
  },
  {
@@ -8897,7 +8910,12 @@
   "aliases": [],
   "address": "811 George Street",
   "type": "",
-  "facts": [],
+  "facts": [
+   [
+    "Opened",
+    "1934 (first listing in CAARP, not verified)"
+   ]
+  ],
   "notes": [],
   "sources": [
    {
@@ -8924,7 +8942,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Broadway was a cinema at 811 George Street, Sydney.",
+  "summary": "Broadway was a cinema at 811 George Street, Sydney. CAARP first lists it in 1934.",
   "noApprox": false
  },
  {
@@ -9045,6 +9063,10 @@
   "type": "",
   "facts": [
    [
+    "Opened",
+    "1000 (first listing in CAARP, not verified)"
+   ],
+   [
     "Architectural style",
     "Art Deco (Cinema Treasures)"
    ],
@@ -9094,7 +9116,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Crystal Palace was a cinema at George Street, Sydney. Also known as Century, Century Theatre, Crystal Palace Theatre and others.",
+  "summary": "Crystal Palace was a cinema at George Street, Sydney. CAARP first lists it in 1000. Also known as Century, Century Theatre, Crystal Palace Theatre and others.",
   "noApprox": false
  },
  {
@@ -9139,6 +9161,10 @@
   "address": "Quay Street",
   "type": "",
   "facts": [
+   [
+    "Opened",
+    "1000 (first listing in CAARP, not verified)"
+   ],
    [
     "Architectural style",
     "Renaissance Revival (Cinema Treasures)"
@@ -9185,7 +9211,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Empire was a cinema at Quay Street, Sydney. Also known as Her Majesty's Theatre, Empire Theatre.",
+  "summary": "Empire was a cinema at Quay Street, Sydney. CAARP first lists it in 1000. Also known as Her Majesty's Theatre, Empire Theatre.",
   "noApprox": false
  },
  {
@@ -9268,7 +9294,12 @@
   "aliases": [],
   "address": "Pitt Street",
   "type": "",
-  "facts": [],
+  "facts": [
+   [
+    "Opened",
+    "1000 (first listing in CAARP, not verified)"
+   ]
+  ],
   "notes": [],
   "sources": [
    {
@@ -9295,7 +9326,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Esquire was a cinema at Pitt Street, Sydney.",
+  "summary": "Esquire was a cinema at Pitt Street, Sydney. CAARP first lists it in 1000.",
   "noApprox": false
  },
  {
@@ -9306,6 +9337,10 @@
   "address": "George Street",
   "type": "",
   "facts": [
+   [
+    "Opened",
+    "1000 (first listing in CAARP, not verified)"
+   ],
    [
     "Architectural style",
     "Art Deco (Cinema Treasures)"
@@ -9348,7 +9383,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Globe was a cinema at George Street, Sydney. Also known as Globe Newsreel Theatre, Roma Theatre.",
+  "summary": "Globe was a cinema at George Street, Sydney. CAARP first lists it in 1000. Also known as Globe Newsreel Theatre, Roma Theatre.",
   "noApprox": false
  },
  {
@@ -9862,7 +9897,12 @@
   "aliases": [],
   "address": "Pitt Street",
   "type": "",
-  "facts": [],
+  "facts": [
+   [
+    "Opened",
+    "1000 (first listing in CAARP, not verified)"
+   ]
+  ],
   "notes": [],
   "sources": [
    {
@@ -9889,7 +9929,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Palace was a cinema at Pitt Street, Sydney.",
+  "summary": "Palace was a cinema at Pitt Street, Sydney. CAARP first lists it in 1000.",
   "noApprox": false
  },
  {
@@ -9899,6 +9939,10 @@
   "address": "Castlereagh Street",
   "type": "",
   "facts": [
+   [
+    "Opened",
+    "1000 (first listing in CAARP, not verified)"
+   ],
    [
     "Architectural style",
     "Neo-Classical (Cinema Treasures)"
@@ -9945,7 +9989,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Prince Edward was a cinema at Castlereagh Street, Sydney. Also known as Prince Edward Theatre.",
+  "summary": "Prince Edward was a cinema at Castlereagh Street, Sydney. CAARP first lists it in 1000. Also known as Prince Edward Theatre.",
   "noApprox": false
  },
  {
@@ -9990,12 +10034,22 @@
  },
  {
   "aliases": [
+   "New Savoy",
    "Savoy Theatre",
    "Adyar Hall"
   ],
   "address": "29 Bligh Street",
   "type": "hall",
-  "facts": [],
+  "facts": [
+   [
+    "Opened",
+    "20 June 1930 (first listing in CAARP, not verified)"
+   ],
+   [
+    "Capacity",
+    "456 seats (as recorded by CAARP)"
+   ]
+  ],
   "notes": [],
   "sources": [
    {
@@ -10027,7 +10081,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Savoy was a hall used for film screenings at 29 Bligh Street, Sydney. Also known as Savoy Theatre, Adyar Hall.",
+  "summary": "Savoy was a hall used for film screenings at 29 Bligh Street, Sydney. CAARP first lists it in 20 June 1930. Recorded capacity: 456 seats. Also known as New Savoy, Savoy Theatre, Adyar Hall.",
   "noApprox": false
  },
  {
@@ -10037,6 +10091,10 @@
   "address": "Elizabeth Street",
   "type": "",
   "facts": [
+   [
+    "Opened",
+    "1000 (first listing in CAARP, not verified)"
+   ],
    [
     "Architectural style",
     "Adam (Cinema Treasures)"
@@ -10087,7 +10145,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "St James was a cinema at Elizabeth Street, Sydney. Also known as St. James Theatre.",
+  "summary": "St James was a cinema at Elizabeth Street, Sydney. CAARP first lists it in 1000. Also known as St. James Theatre.",
   "noApprox": false
  },
  {
@@ -10097,6 +10155,10 @@
   "address": "Pitt Street",
   "type": "",
   "facts": [
+   [
+    "Opened",
+    "1000 (first listing in CAARP, not verified)"
+   ],
    [
     "Other addresses recorded",
     "238 Pitt Street"
@@ -10135,7 +10197,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Variety was a cinema at Pitt Street, Sydney. Also known as Variety Theatre.",
+  "summary": "Variety was a cinema at Pitt Street, Sydney. CAARP first lists it in 1000. Also known as Variety Theatre.",
   "noApprox": false
  },
  {
@@ -11935,7 +11997,7 @@
   "id": "fca-nsw-0319",
   "state": "NSW",
   "name": "French's Forest Skyline Drive-In",
-  "locality": "Sydney (postcode 2086)",
+  "locality": "Frenchs Forest",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -11945,7 +12007,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "French's Forest Skyline Drive-In was a drive-in at French's Forest Road E and Skyline Place, Sydney (postcode 2086).",
+  "summary": "French's Forest Skyline Drive-In was a drive-in at French's Forest Road E and Skyline Place, Frenchs Forest.",
   "noApprox": false
  },
  {
@@ -12430,7 +12492,7 @@
   "id": "fca-nsw-0330",
   "state": "NSW",
   "name": "King's Cross Theatre",
-  "locality": "Sydney (postcode 2011)",
+  "locality": "Kings Cross",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -12440,7 +12502,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "King's Cross Theatre was a cinema at Darlinghurst Road and Victoria Street, Sydney (postcode 2011).",
+  "summary": "King's Cross Theatre was a cinema at Darlinghurst Road and Victoria Street, Kings Cross.",
   "noApprox": false
  },
  {
@@ -12806,7 +12868,7 @@
   "id": "fca-nsw-0339",
   "state": "NSW",
   "name": "New Rex Theatre",
-  "locality": "Sydney (postcode 2030)",
+  "locality": "Watsons Bay",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -12816,7 +12878,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "New Rex Theatre was a cinema at 15-17 Military Road, Sydney (postcode 2030). Recorded capacity: 468 seats. Also known as Village Cinema, Rivoli Theatre, Watson's Bay Theatre and others.",
+  "summary": "New Rex Theatre was a cinema at 15-17 Military Road, Watsons Bay. Recorded capacity: 468 seats. Also known as Village Cinema, Rivoli Theatre, Watson's Bay Theatre and others.",
   "noApprox": false
  },
  {
@@ -13158,7 +13220,7 @@
   "id": "fca-nsw-0347",
   "state": "NSW",
   "name": "Penthouse Cinema",
-  "locality": "Sydney (postcode 2010)",
+  "locality": "Kings Cross",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -13168,7 +13230,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Penthouse Cinema was a cinema at 85 Darlinghurst Road, Sydney (postcode 2010). Recorded capacity: 298 seats. Also known as King's Cross Newsreel Theatrette, Gaiety Theatre.",
+  "summary": "Penthouse Cinema was a cinema at 85 Darlinghurst Road, Kings Cross. Recorded capacity: 298 seats. Also known as King's Cross Newsreel Theatrette, Gaiety Theatre.",
   "noApprox": false
  },
  {
@@ -13596,53 +13658,6 @@
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
   "summary": "Skyline Drive-In was a drive-in at 5 Carnarvon Street, Sydney (postcode 2176). Also known as El Rancho Drive-In.",
-  "noApprox": false
- },
- {
-  "aliases": [],
-  "address": "646 King Street",
-  "type": "",
-  "facts": [
-   [
-    "Capacity",
-    "1707 seats (as recorded by Cinema Treasures)"
-   ],
-   [
-    "Architectural style",
-    "Renaissance Revival (Cinema Treasures)"
-   ],
-   [
-    "Architects",
-    "Emil Lawrence Sodersten (Cinema Treasures)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 32230",
-    "url": "https://cinematreasures.org/theaters/32230"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-0360",
-  "candidateIds": [
-   "Cinema Treasures:32230"
-  ],
-  "id": "fca-nsw-0360",
-  "state": "NSW",
-  "name": "St. Peters Theatre",
-  "locality": "Sydney (postcode 2042)",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Inner West",
-  "postcode": "2042",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "St. Peters Theatre was a cinema at 646 King Street, Sydney (postcode 2042). Recorded capacity: 1,707 seats.",
   "noApprox": false
  },
  {
@@ -15190,7 +15205,7 @@
   "id": "fca-nsw-0399",
   "state": "NSW",
   "name": "Ben & Jerry's Openair Cinema Bon...",
-  "locality": "Bondi",
+  "locality": "Bondi Beach",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "operating",
@@ -15200,7 +15215,7 @@
   "level": "D",
   "levelReason": "cinema name and locality established; no address",
   "review": "awaiting editorial review",
-  "summary": "Ben & Jerry's Openair Cinema Bon... is a open-air picture venue, Bondi, listed as operating. Also known as Bondi Beach Open Air Theatre.",
+  "summary": "Ben & Jerry's Openair Cinema Bon... is a open-air picture venue, Bondi Beach, listed as operating. Also known as Bondi Beach Open Air Theatre.",
   "noApprox": false
  },
  {
@@ -15786,7 +15801,7 @@
   "id": "fca-nsw-0413",
   "state": "NSW",
   "name": "Pacific Cinema",
-  "locality": "Buladelah",
+  "locality": "Bulahdelah",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -15796,7 +15811,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Pacific Cinema was a cinema at Pacific Highway, Buladelah.",
+  "summary": "Pacific Cinema was a cinema at Pacific Highway, Bulahdelah.",
   "noApprox": false
  },
  {
@@ -23919,7 +23934,7 @@
   "id": "fca-nsw-0609",
   "state": "NSW",
   "name": "Majestic Cinemas",
-  "locality": "Port Macquarrie",
+  "locality": "Port Macquarie",
   "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
@@ -23929,7 +23944,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Majestic Cinemas is a cinema at Horton Street and Clarence Street, Port Macquarrie, listed as operating. Recorded capacity: 850 seats. Also known as Ritz Theatre, Ritz Theatre Complex.",
+  "summary": "Majestic Cinemas is a cinema at Horton Street and Clarence Street, Port Macquarie, listed as operating. Recorded capacity: 850 seats. Also known as Ritz Theatre, Ritz Theatre Complex.",
   "noApprox": false
  },
  {
@@ -23958,7 +23973,7 @@
   "id": "fca-nsw-0610",
   "state": "NSW",
   "name": "Port Macquarie Drive-In",
-  "locality": "Port Macquarrie",
+  "locality": "Port Macquarie",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -23968,7 +23983,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Port Macquarie Drive-In was a drive-in at 160 Hastings River Drive, Port Macquarrie. Recorded capacity: 400 cars.",
+  "summary": "Port Macquarie Drive-In was a drive-in at 160 Hastings River Drive, Port Macquarie. Recorded capacity: 400 cars.",
   "noApprox": false
  },
  {
@@ -27080,7 +27095,7 @@
   "id": "fca-nsw-0689",
   "state": "NSW",
   "name": "Gothic Theatre",
-  "locality": "Willoughby",
+  "locality": "Willoughby North",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -27090,7 +27105,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Gothic Theatre was a cinema at 303 Penshurst Street, Willoughby North, Willoughby. Also known as Hoyts Willoughby Theatre.",
+  "summary": "Gothic Theatre was a cinema at 303 Penshurst Street, Willoughby North, Willoughby North. Also known as Hoyts Willoughby Theatre.",
   "noApprox": false
  },
  {
@@ -27541,7 +27556,12 @@
   "aliases": [],
   "address": "Pitt Street",
   "type": "",
-  "facts": [],
+  "facts": [
+   [
+    "Opened",
+    "1000 (first listing in CAARP, not verified)"
+   ]
+  ],
   "notes": [],
   "sources": [
    {
@@ -27568,7 +27588,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "News-Luxe was a cinema at Pitt Street, Sydney.",
+  "summary": "News-Luxe was a cinema at Pitt Street, Sydney. CAARP first lists it in 1000.",
   "noApprox": false
  },
  {
@@ -28592,45 +28612,6 @@
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "picture theatre was a cinema at 17 Bridge Street, Muswellbrook.",
-  "noApprox": false
- },
- {
-  "aliases": [],
-  "address": "669 Hunter Street",
-  "type": "",
-  "facts": [
-   [
-    "Heritage listing",
-    "Local heritage listing (NSW State Heritage Inventory)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
-    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-0735",
-  "candidateIds": [
-   "NSW State Heritage Inventory:SHI-127"
-  ],
-  "id": "fca-nsw-0735",
-  "state": "NSW",
-  "name": "Theatre Royal",
-  "locality": "Newcastle West",
-  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
-  "published": "27 November 2026",
-  "status": "repurposed",
-  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
-  "region": "Newcastle and Hunter Valley",
-  "postcode": "2302",
-  "level": "B",
-  "levelReason": "street address documented by a heritage listing or by two independent sources",
-  "review": "awaiting editorial review",
-  "summary": "Theatre Royal was a cinema at 669 Hunter Street, Newcastle West.",
   "noApprox": false
  },
  {
