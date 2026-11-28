@@ -1,0 +1,71 @@
+kind,a,a_name,b,b_name,locality,reason
+merged source rows,caarp:600,Merthyr Picture Palace,ct:22421,New Farm Six Cinemas,4005,same street address
+merged source rows,caarp:600,Merthyr Picture Palace,vhd:SHR-602101,Village Twin Cinemas,new farm,same street address
+merged source rows,caarp:676,Arcadia,ct:59945,Arcadia Theatre,4380,same street and name
+merged source rows,caarp:201,Rialto,ct:68150,Rialto Theatre,4101,same street and name
+merged source rows,caarp:1255,His Majesty's,ct:72019,Her Majesty's Theatre,4000,same street and name
+merged source rows,caarp:1256,Carlton Newsreel,ct:53152,Carlton Theatre,4000,same street and name
+merged source rows,caarp:1257,Lyceum,ct:37833,Tribal Theatre,4000,same street address
+merged source rows,caarp:1258,Metro,ct:1594,Brisbane City Cinemas,4000,same street and name
+merged source rows,caarp:1259,New Majestic,ct:53146,Odeon Theatre,4000,same street and name
+merged source rows,caarp:1260,Regent,ct:1593,Regent Theatre,4000,same street address
+merged source rows,caarp:1261,Empire,ct:53150,Paris Cinema,4000,same street and name
+merged source rows,caarp:1382,Forum,ct:52479,Forum Theatre,4000,same street and name
+merged source rows,caarp:1396,Civic,vhd:SHR-600531,Civic Theatre,goondiwindi,same street address
+merged source rows,ct:54218,BCC Strand Theatre,ct:54230,Crystal Palace Picture Gardens,4350,same street address
+merged source rows,ct:54218,BCC Strand Theatre,vhd:SHR-600849,Strand Theatre,toowoomba,"same street, nearby number, same name"
+merged source rows,ct:3102,Empire Theatre,vhd:SHR-600978,Empire Theatre,toowoomba,same street address
+merged source rows,ct:53230,Event Cinemas Townsville City,ct:69727,Townsville Twins,4810,same street address
+merged source rows,ct:56524,Galaxy Cinema,ct:53143,Stardust Drive-In,4807,same street address
+merged source rows,ct:53441,Gees Hall,ct:53440,Paragon Theatre,4660,same street address
+merged source rows,ct:53441,Gees Hall,vhd:SHR-601618,Paragon Theatre,childers,same street address
+merged source rows,ct:25631,Majestic Theatre,vhd:SHR-601743,Majestic Picture Theatre,malanda,same name and locality (no address to compare)
+merged source rows,ct:10455,Majestic Theatre,vhd:SHR-602696,Majestic Theatre,pomona,same street address
+merged source rows,ct:53202,World Theatre,vhd:SHR-600407,World Theatre,charters towers,same name and locality (no address to compare)
+already on the website,record:merthyr,Merthyr Picture Palace,CAARP:600; Cinema Treasures:22421; Queensland Heritage Register:SHR-602101,Merthyr Picture Palace,New Farm,same name and locality
+already on the website,record:rialto,Rialto Theatre,CAARP:201; Cinema Treasures:68150,Rialto,West End,same name and locality
+already on the website,record:carlton,Carlton Newsreel Theatrette,CAARP:1256; Cinema Treasures:53152,Carlton Newsreel,Brisbane,same name and locality
+already on the website,record:tribal,Lyceum Theatre,CAARP:1257; Cinema Treasures:37833,Lyceum,Brisbane,same name and locality
+already on the website,record:majestic-odeon,Majestic Theatre,CAARP:1259; Cinema Treasures:53146,New Majestic,Brisbane,same name and locality
+already on the website,record:regent,Regent Theatre,CAARP:1260; Cinema Treasures:1593,Regent,Brisbane,same name and locality
+already on the website,record:paris,Paris Cinema,CAARP:1261; Cinema Treasures:53150,Empire,Brisbane,same name and locality
+already on the website,record:forum,Forum Theatre,CAARP:1382; Cinema Treasures:52479,Forum,Brisbane,same name and locality
+already on the website,record:qhr-600531,Goondiwindi Civic Centre,CAARP:1396; Queensland Heritage Register:SHR-600531,Civic,Goondiwindi,same name and locality
+already on the website,record:qhr-600849,Strand Theatre,Cinema Treasures:54218; Cinema Treasures:54230; Queensland Heritage Register:SHR-600849,BCC Strand Theatre,Toowoomba,same name and locality
+already on the website,record:boomerang,Boomerang Theatre,Cinema Treasures:27055,Boomerang Theatre,,same name and locality
+already on the website,record:lead:qld-r2-v-0186,Bungalow first,Cinema Treasures:63204,Bungalow Theatre,Maryborough,same name and locality
+already on the website,record:lead:qld-r2-v-0285,Burdekin Queen first,Cinema Treasures:54470,Burdekin Delta Cinemas,Ayr,same name and locality
+already on the website,record:cooks,Cook's Picture Palace,Cinema Treasures:60048,Cook's Picture Palace,Fortitude Valley,same name and locality
+already on the website,record:elizabeth,Elizabeth Picture Theatre,Cinema Treasures:73188,Elizabeth Picture Theatre,Brisbane,same name and locality
+already on the website,record:qhr-600978,Empire Theatre (former),Cinema Treasures:3102; Queensland Heritage Register:SHR-600978,Empire Theatre,Toowoomba,same name and locality
+already on the website,record:qhr-601618,Paragon Theatre,Cinema Treasures:53441; Cinema Treasures:53440; Queensland Heritage Register:SHR-601618,Gees Hall,Childers,same name and locality
+already on the website,record:hawthorne,Hawthorne Cinemas,Cinema Treasures:37839,Hawthorne Cinema,Hawthorne,same name and locality
+already on the website,record:archive:fca-b06-r005,Kingaroy Drive-In,Cinema Treasures:53338,Kingaroy Drive-In,Kingaroy,same name and locality
+already on the website,record:majestic-wynnum,Majestic Cinemas,Cinema Treasures:65004,Majestic Cinemas,,same name and locality
+already on the website,record:qhr-601743,Majestic Picture Theatre,Cinema Treasures:25631; Queensland Heritage Register:SHR-601743,Majestic Theatre,Malanda,same name and locality
+already on the website,record:qhr-602696,Majestic Theatre,Cinema Treasures:10455; Queensland Heritage Register:SHR-602696,Majestic Theatre,Pomona,same name and locality
+already on the website,record:lead:qld-r2-v-0276,North Ward outdoor,Cinema Treasures:53229,North Ward Pictures,Townsville,same name and locality
+already on the website,record:odeon-annerley,Odeon Annerley,Cinema Treasures:65996,Odeon Annerley,Annerley,same name and locality
+already on the website,record:palace-centro,Palace Centro Cinemas,Cinema Treasures:37841,Palace Centro Cinemas,,same name and locality
+already on the website,record:pavilion,Pavilion Theatre,Cinema Treasures:1568,Pavilion Theatre,Brisbane,same name and locality
+already on the website,record:planet,Planet Theatre,Cinema Treasures:65995,Planet Theatre,,same name and locality
+already on the website,record:qhr-600353,Princess Theatre,Cinema Treasures:68307,Princess Theatre,Woolloongabba,same name and locality
+already on the website,record:red-hill,Red Hill Picture Pops Theatre,Cinema Treasures:55851,Red Hill Cinemas,Red Hill,same name and locality
+already on the website,record:regal-graceville,Regal Twin Cinemas,Cinema Treasures:73189,Regal Twin Cinema,Graceville,same name and locality
+already on the website,record:regal-graceville,Regal Twin Cinemas,Cinema Treasures:54789,Regal Twin Cinemas,Graceville,same name and locality
+already on the website,record:lead:qld-r2-v-0325,Royal replacement,Cinema Treasures:51599,Royal Outdoor Theatre,Winton,same name and locality
+already on the website,record:archive:fca-b08-r002,Wintergarden Theatre,Cinema Treasures:54983,Wintergarden Theatre,Bundaberg,same name and locality
+already on the website,record:wintergarden,Wintergarden Theatre,Cinema Treasures:53124,Winter Garden Theatre,Brisbane,same name and locality
+already on the website,record:qhr-600407,Australian Bank of Commerce (former) / The World Theatre,Cinema Treasures:53202; Queensland Heritage Register:SHR-600407,World Theatre,Charters Towers,same name and locality
+already on the website,record:archive:fca-b05-r017,Yatala Drive-In,Cinema Treasures:53234,Yatala Drive-In,Stapylton,same name and locality
+already on the website,record:regent,Regent Theatre,Queensland Heritage Register:SHR-600140,Regent Theatre,Brisbane City,same name and locality
+already on the website,record:qhr-600479,Community Centre (Yungaburra),Queensland Heritage Register:SHR-600479,Tivoli Picture Theatre,Yungaburra,same name and locality
+already on the website,record:qhr-600641,Goomeri Hall of Memory,Queensland Heritage Register:SHR-600641,Goomeri Hall of Memory,Goomeri,same name and locality
+already on the website,record:qhr-600768,Pine Rivers Shire Hall (former),Queensland Heritage Register:SHR-600768,Pine Rivers Shire Hall (former),Strathpine,same name and locality
+already on the website,record:qhr-600961,Warwick Town Hall,Queensland Heritage Register:SHR-600961,Warwick Town Hall,Warwick,same name and locality
+already on the website,record:plaza-paddington,Plaza Theatre,Queensland Heritage Register:SHR-601654,Plaza Theatre,Paddington,same name and locality
+already on the website,record:qhr-601689,Hibernian Hall,Queensland Heritage Register:SHR-601689,Hibernian Hall,Roma,same name and locality
+already on the website,record:qhr-601704,Cook Shire Hall,Queensland Heritage Register:SHR-601704,Cook Shire Hall,Cooktown,same name and locality
+already on the website,record:triumph,Triumph Cinema,Queensland Heritage Register:SHR-602214,Classic Cinema,East Brisbane,same name and locality
+already on the website,record:qhr-602352,Astor Theatre,Queensland Heritage Register:SHR-602352,Astor Theatre,Surat,same name and locality
+already on the website,record:qhr-602378,Nostalgic Queen's Theatre,Queensland Heritage Register:SHR-602378,Queen's Theatre,Wallumbilla,same name and locality

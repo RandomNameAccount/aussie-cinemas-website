@@ -13,16 +13,16 @@
    "palais-stkilda"
   ],
   "source_rows": {
-   "caarp": 492,
+   "caarp": 491,
    "ct": 544,
    "vhd": 112
   },
-  "caarp_details_collected": 492,
+  "caarp_details_collected": 491,
   "caarp_details_missing": [],
   "merges_between_source_rows": 396,
   "matched_existing_records": 6,
-  "unique_records": 730,
-  "new_unique_records": 724,
+  "unique_records": 729,
+  "new_unique_records": 723,
   "by_region": {
    "Metropolitan Melbourne": 418,
    "North East": 13,
@@ -34,28 +34,28 @@
    "Macedon Ranges and Central Victoria": 11,
    "Western District": 31,
    "Wimmera": 7,
-   "Melbourne CBD": 100
+   "Melbourne CBD": 99
   },
   "by_status": {
-   "closed": 564,
+   "closed": 563,
    "operating": 135,
    "repurposed": 25
   },
   "by_type": {
-   "cinema": 454,
+   "cinema": 453,
    "drive-in": 76,
    "open-air": 28,
    "hall": 150,
    "theatre": 16
   },
   "by_proposed_level": {
-   "C": 422,
+   "C": 421,
    "D": 30,
    "B": 264,
    "E": 8
   },
   "by_evidence": {
-   "single source": 430,
+   "single source": 429,
    "two independent sources agree": 266,
    "heritage register names the place": 28
   }
@@ -27990,53 +27990,6 @@
    "level_reason": "street address documented by a heritage listing or by two independent sources",
    "review": "awaiting editorial review",
    "fca_id": "FCA-VIC-0583"
-  },
-  {
-   "name": "Cinema City",
-   "aliases": [
-    "Hoyts 1-4"
-   ],
-   "locality": "Perth",
-   "locality_note": "",
-   "locality_repair": "",
-   "postcode": "3000",
-   "state": "VIC",
-   "region": "Melbourne CBD",
-   "address": "580 Hay Street",
-   "other_addresses": [],
-   "type": "cinema",
-   "first_listed": "",
-   "last_listed": "",
-   "dates_basis": "",
-   "status": "closed",
-   "status_label": "Closed or not stated",
-   "status_basis": "No source states the current status",
-   "capacity": "",
-   "screens": "4",
-   "operators": [],
-   "heritage": [],
-   "geocode_unverified": [
-    -31.953862,
-    115.861331
-   ],
-   "sources": [
-    {
-     "source": "CAARP",
-     "id": "1461",
-     "url": "https://caarp.com.au/venue/view/1461"
-    }
-   ],
-   "style": "",
-   "architects": "",
-   "photographs": "none cleared for use",
-   "caarp_note": "References Cinemaweb: http://www.ammpt.asn.au/CinemaWEB/SITE/view.php?rec_id=0000000066",
-   "caarp_refs": [],
-   "detail_collected": true,
-   "evidence": "single source",
-   "proposed_level": "C",
-   "level_reason": "provisional historical address from one source",
-   "review": "awaiting editorial review",
-   "fca_id": "FCA-VIC-0584"
   },
   {
    "name": "Waverley Cinema",

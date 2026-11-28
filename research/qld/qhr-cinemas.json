@@ -1,0 +1,275 @@
+{
+ "source": "Queensland Heritage Register export (heritage-register-2025.xml, data.qld.gov.au). Licence: CC BY 4.0, (c) State of Queensland (Department of the Environment, Tourism, Science and Innovation). Places whose name or history refers to cinema use; short history snippets kept only to review cinema use.",
+ "note": "Curated from qhr.json: places whose register history records cinema use. Live-only theatres (La Boite, Matchbox, Incinerator, Princess) and places that only mention a nearby cinema are left out.",
+ "items": [
+  {
+   "ref": "600140",
+   "name": "Regent Theatre",
+   "aliases": [
+    "Regent Building"
+   ],
+   "register_name": "Regent Building",
+   "address": "167 Queen Street",
+   "suburb": "Brisbane City",
+   "lga": "Brisbane City Council",
+   "entered": "1992-10-21",
+   "cinema_use": "purpose-built picture theatre"
+  },
+  {
+   "ref": "600407",
+   "name": "World Theatre",
+   "aliases": [
+    "Australian Bank of Commerce (former)"
+   ],
+   "register_name": "Australian Bank of Commerce (former)",
+   "address": "86 Mosman Street",
+   "suburb": "Charters Towers",
+   "lga": "Charters Towers Regional Council",
+   "entered": "1992-10-21",
+   "cinema_use": "former bank, now the World Theatre"
+  },
+  {
+   "ref": "600453",
+   "name": "Ravenswood School of Arts",
+   "aliases": [],
+   "register_name": "Ravenswood School of Arts",
+   "address": "Macrossan Street",
+   "suburb": "Ravenswood",
+   "lga": "Charters Towers Regional Council",
+   "entered": "1992-10-21",
+   "cinema_use": "the town's principal cinema"
+  },
+  {
+   "ref": "600479",
+   "name": "Tivoli Picture Theatre",
+   "aliases": [
+    "Yungaburra Hall",
+    "Community Centre"
+   ],
+   "register_name": "Community Centre",
+   "address": "19 Cedar Street",
+   "suburb": "Yungaburra",
+   "lga": "Tablelands Regional Council",
+   "entered": "1992-10-21",
+   "cinema_use": "hall used as a cinema"
+  },
+  {
+   "ref": "600531",
+   "name": "Civic Theatre",
+   "aliases": [
+    "Goondiwindi Town Hall",
+    "Goondiwindi Civic Centre"
+   ],
+   "register_name": "Goondiwindi Civic Centre",
+   "address": "100 Marshall Street",
+   "suburb": "Goondiwindi",
+   "lga": "Goondiwindi Regional Council",
+   "entered": "1993-07-09",
+   "cinema_use": "town hall used as a commercial cinema about 1950 to 1978"
+  },
+  {
+   "ref": "600641",
+   "name": "Goomeri Hall of Memory",
+   "aliases": [],
+   "register_name": "Goomeri Hall of Memory",
+   "address": "Boonara Street",
+   "suburb": "Goomeri",
+   "lga": "Gympie Regional Council",
+   "entered": "1992-10-21",
+   "cinema_use": "hall used for picture shows"
+  },
+  {
+   "ref": "600768",
+   "name": "Pine Rivers Shire Hall (former)",
+   "aliases": [],
+   "register_name": "Pine Rivers Shire Hall (former)",
+   "address": "238 Gympie Road",
+   "suburb": "Strathpine",
+   "lga": "Moreton Bay City Council",
+   "entered": "1992-10-21",
+   "cinema_use": "hall used as a picture theatre 1950 to 1952"
+  },
+  {
+   "ref": "600849",
+   "name": "Strand Theatre",
+   "aliases": [],
+   "register_name": "Strand Theatre",
+   "address": "159 - 167 Margaret Street",
+   "suburb": "Toowoomba",
+   "lga": "Toowoomba Regional Council",
+   "entered": "1992-10-21",
+   "cinema_use": "purpose-built picture theatre"
+  },
+  {
+   "ref": "600961",
+   "name": "Warwick Town Hall",
+   "aliases": [],
+   "register_name": "Warwick Town Hall",
+   "address": "72 Palmerin Street",
+   "suburb": "Warwick",
+   "lga": "Southern Downs Regional Council",
+   "entered": "1992-10-21",
+   "cinema_use": "town hall used for picture shows from 1906"
+  },
+  {
+   "ref": "600978",
+   "name": "Empire Theatre",
+   "aliases": [],
+   "register_name": "Empire Theatre (former)",
+   "address": "56 Neil Street",
+   "suburb": "Toowoomba",
+   "lga": "Toowoomba Regional Council",
+   "entered": "1994-05-31",
+   "cinema_use": "purpose-built picture theatre (1933)"
+  },
+  {
+   "ref": "601333",
+   "name": "Gladstone Town Hall",
+   "aliases": [
+    "Gladstone Regional Art Gallery and Museum"
+   ],
+   "register_name": "Gladstone Regional Art Gallery and Museum",
+   "address": "142-144 Goondoon Street",
+   "suburb": "Gladstone Central",
+   "lga": "Gladstone Regional Council",
+   "entered": "1998-07-07",
+   "cinema_use": "town hall where talkies were screened"
+  },
+  {
+   "ref": "601618",
+   "name": "Paragon Theatre",
+   "aliases": [],
+   "register_name": "Paragon Theatre",
+   "address": "75 Churchill Street",
+   "suburb": "Childers",
+   "lga": "Bundaberg Regional Council",
+   "entered": "2000-04-28",
+   "cinema_use": "purpose-built picture theatre (1927)"
+  },
+  {
+   "ref": "601654",
+   "name": "Plaza Theatre",
+   "aliases": [
+    "Paddington Antiques Centre"
+   ],
+   "register_name": "Paddington Antiques Centre",
+   "address": "163-169 Latrobe Terrace",
+   "suburb": "Paddington",
+   "lga": "Brisbane City Council",
+   "entered": "2003-03-28",
+   "cinema_use": "purpose-built picture theatre"
+  },
+  {
+   "ref": "601689",
+   "name": "Hibernian Hall",
+   "aliases": [],
+   "register_name": "Hibernian Hall",
+   "address": "38-44 Hawthorne Street",
+   "suburb": "Roma",
+   "lga": "Maranoa Regional Council",
+   "entered": "2001-04-27",
+   "cinema_use": "hall used for picture shows"
+  },
+  {
+   "ref": "601704",
+   "name": "Cook Shire Hall",
+   "aliases": [
+    "Standen's Hall"
+   ],
+   "register_name": "Cook Shire Hall",
+   "address": "42 Helen Street",
+   "suburb": "Cooktown",
+   "lga": "Cook Shire Council",
+   "entered": "1997-04-08",
+   "cinema_use": "hall that serves as Cooktown's cinema"
+  },
+  {
+   "ref": "601743",
+   "name": "Majestic Picture Theatre",
+   "aliases": [
+    "Majestic Theatre"
+   ],
+   "register_name": "Majestic Picture Theatre",
+   "address": "1 Eacham Place",
+   "suburb": "Malanda",
+   "lga": "Tablelands Regional Council",
+   "entered": "2010-02-05",
+   "cinema_use": "purpose-built picture theatre"
+  },
+  {
+   "ref": "602101",
+   "name": "Village Twin Cinemas",
+   "aliases": [
+    "Merthyr Picture Palace",
+    "Astor Theatre"
+   ],
+   "register_name": "Village Twin Cinemas",
+   "address": "701 Brunswick Street",
+   "suburb": "New Farm",
+   "lga": "Brisbane City Council",
+   "entered": "2000-03-24",
+   "cinema_use": "purpose-built picture theatre, later twin cinema"
+  },
+  {
+   "ref": "602214",
+   "name": "Classic Cinema",
+   "aliases": [
+    "Triumph Cinema",
+    "Elite Cinema",
+    "East Brisbane Picture Theatre"
+   ],
+   "register_name": "Classic Cinema",
+   "address": "963 Stanley Street",
+   "suburb": "East Brisbane",
+   "lga": "Brisbane City Council",
+   "entered": "2001-07-27",
+   "cinema_use": "purpose-built picture theatre (1927)"
+  },
+  {
+   "ref": "602352",
+   "name": "Astor Theatre",
+   "aliases": [],
+   "register_name": "Astor Theatre",
+   "address": "77 Burrowes Street",
+   "suburb": "Surat",
+   "lga": "Maranoa Regional Council",
+   "entered": "2002-09-27",
+   "cinema_use": "picture theatre"
+  },
+  {
+   "ref": "602378",
+   "name": "Queen's Theatre",
+   "aliases": [
+    "Nostalgic Queen's Theatre"
+   ],
+   "register_name": "Nostalgic Queen's Theatre",
+   "address": "George Street",
+   "suburb": "Wallumbilla",
+   "lga": "Maranoa Regional Council",
+   "entered": "2002-10-25",
+   "cinema_use": "picture theatre"
+  },
+  {
+   "ref": "602696",
+   "name": "Majestic Theatre",
+   "aliases": [],
+   "register_name": "Majestic Theatre",
+   "address": "3 Factory Street",
+   "suburb": "Pomona",
+   "lga": "Noosa Shire Council",
+   "entered": "2009-02-05",
+   "cinema_use": "country hall converted into a picture theatre"
+  },
+  {
+   "ref": "602828",
+   "name": "Woody Point Memorial Hall",
+   "aliases": [],
+   "register_name": "Woody Point Memorial Hall",
+   "address": "Hornibrook Esplanade",
+   "suburb": "Woody Point",
+   "lga": "Moreton Bay City Council",
+   "entered": "2014-03-14",
+   "cinema_use": "hall where talking pictures were shown 1930 to 1937"
+  }
+ ]
+}

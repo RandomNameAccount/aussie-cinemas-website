@@ -162,44 +162,6 @@
   "related": [],
   "nationalId": "",
   "candidateIds": [
-   "QLD-R2-V-0027"
-  ],
-  "id": "qld-r2-v-0027",
-  "state": "QLD",
-  "name": "Beach",
-  "locality": "Sandgate",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0028"
-  ],
-  "id": "qld-r2-v-0028",
-  "state": "QLD",
-  "name": "Bon Accord",
-  "locality": "Sandgate",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
    "QLD-R2-V-0029"
   ],
   "id": "qld-r2-v-0029",
@@ -244,25 +206,6 @@
   "state": "QLD",
   "name": "Flinders outdoor",
   "locality": "Sandgate",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0032"
-  ],
-  "id": "qld-r2-v-0032",
-  "state": "QLD",
-  "name": "Pier Open Air",
-  "locality": "Shorncliffe",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {
@@ -447,25 +390,6 @@
   "related": [],
   "nationalId": "",
   "candidateIds": [
-   "QLD-R2-V-0049"
-  ],
-  "id": "qld-r2-v-0049",
-  "state": "QLD",
-  "name": "Limelight",
-  "locality": "Morayfield",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
    "QLD-R2-V-0050"
   ],
   "id": "qld-r2-v-0050",
@@ -624,25 +548,6 @@
   "state": "QLD",
   "name": "Crystal Palace",
   "locality": "Windsor",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0083"
-  ],
-  "id": "qld-r2-v-0083",
-  "state": "QLD",
-  "name": "Wintergarden",
-  "locality": "Ipswich",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {
@@ -836,25 +741,6 @@
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {
-  "aliases": [],
-  "address": "",
-  "type": "drive-in",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0094"
-  ],
-  "id": "qld-r2-v-0094",
-  "state": "QLD",
-  "name": "Starline Drive-in",
-  "locality": "Raceview",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
   "aliases": [
    "Cineplex"
   ],
@@ -1028,122 +914,6 @@
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {
-  "aliases": [
-   "Regent"
-  ],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0109"
-  ],
-  "id": "qld-r2-v-0109",
-  "state": "QLD",
-  "name": "Regnant",
-  "locality": "Southport",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0110"
-  ],
-  "id": "qld-r2-v-0110",
-  "state": "QLD",
-  "name": "Pier Pavilion",
-  "locality": "Southport",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0111"
-  ],
-  "id": "qld-r2-v-0111",
-  "state": "QLD",
-  "name": "Savoy",
-  "locality": "Southport",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0112"
-  ],
-  "id": "qld-r2-v-0112",
-  "state": "QLD",
-  "name": "Sundale",
-  "locality": "Southport",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0113"
-  ],
-  "id": "qld-r2-v-0113",
-  "state": "QLD",
-  "name": "Event Australia Fair",
-  "locality": "Southport",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0114"
-  ],
-  "id": "qld-r2-v-0114",
-  "state": "QLD",
-  "name": "Dendy",
-  "locality": "Southport",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
   "aliases": [],
   "address": "",
   "type": "",
@@ -1230,68 +1000,11 @@
   "related": [],
   "nationalId": "",
   "candidateIds": [
-   "QLD-R2-V-0119"
-  ],
-  "id": "qld-r2-v-0119",
-  "state": "QLD",
-  "name": "Golden Cockerel",
-  "locality": "Palm Beach",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
    "QLD-R2-V-0120"
   ],
   "id": "qld-r2-v-0120",
   "state": "QLD",
   "name": "Diggers",
-  "locality": "Coolangatta",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0121"
-  ],
-  "id": "qld-r2-v-0121",
-  "state": "QLD",
-  "name": "Capitol",
-  "locality": "Coolangatta",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0122"
-  ],
-  "id": "qld-r2-v-0122",
-  "state": "QLD",
-  "name": "Regal",
   "locality": "Coolangatta",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
@@ -1802,25 +1515,6 @@
  {
   "aliases": [],
   "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0150"
-  ],
-  "id": "qld-r2-v-0150",
-  "state": "QLD",
-  "name": "Bigscreen",
-  "locality": "Caloundra",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
   "type": "drive-in",
   "facts": [],
   "notes": [],
@@ -2097,25 +1791,6 @@
   "related": [],
   "nationalId": "",
   "candidateIds": [
-   "QLD-R2-V-0169"
-  ],
-  "id": "qld-r2-v-0169",
-  "state": "QLD",
-  "name": "Arcadia",
-  "locality": "Stanthorpe",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
    "QLD-R2-V-0170"
   ],
   "id": "qld-r2-v-0170",
@@ -2179,44 +1854,6 @@
   "state": "QLD",
   "name": "Memorial School of Arts",
   "locality": "Wondai",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0174"
-  ],
-  "id": "qld-r2-v-0174",
-  "state": "QLD",
-  "name": "Rex",
-  "locality": "Miles",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0175"
-  ],
-  "id": "qld-r2-v-0175",
-  "state": "QLD",
-  "name": "Rex",
-  "locality": "Nanango",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {
@@ -2679,49 +2316,11 @@
   "related": [],
   "nationalId": "",
   "candidateIds": [
-   "QLD-R2-V-0202"
-  ],
-  "id": "qld-r2-v-0202",
-  "state": "QLD",
-  "name": "Wintergarden",
-  "locality": "Rockhampton",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
    "QLD-R2-V-0203"
   ],
   "id": "qld-r2-v-0203",
   "state": "QLD",
   "name": "Theatre Royal",
-  "locality": "Rockhampton",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0204"
-  ],
-  "id": "qld-r2-v-0204",
-  "state": "QLD",
-  "name": "Tivoli",
   "locality": "Rockhampton",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
@@ -2817,25 +2416,6 @@
   "id": "qld-r2-v-0209",
   "state": "QLD",
   "name": "Olympia Airdome",
-  "locality": "Rockhampton",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0210"
-  ],
-  "id": "qld-r2-v-0210",
-  "state": "QLD",
-  "name": "Victory",
   "locality": "Rockhampton",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
@@ -2983,44 +2563,6 @@
   "related": [],
   "nationalId": "",
   "candidateIds": [
-   "QLD-R2-V-0218"
-  ],
-  "id": "qld-r2-v-0218",
-  "state": "QLD",
-  "name": "Embassy",
-  "locality": "Gladstone",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0219"
-  ],
-  "id": "qld-r2-v-0219",
-  "state": "QLD",
-  "name": "Town Hall Pictures",
-  "locality": "Gladstone",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
    "QLD-R2-V-0220"
   ],
   "id": "qld-r2-v-0220",
@@ -3072,25 +2614,6 @@
  {
   "aliases": [],
   "address": "",
-  "type": "drive-in",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0223"
-  ],
-  "id": "qld-r2-v-0223",
-  "state": "QLD",
-  "name": "Glen Drive-in",
-  "locality": "Gladstone",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
   "type": "",
   "facts": [],
   "notes": [],
@@ -3104,25 +2627,6 @@
   "id": "qld-r2-v-0224",
   "state": "QLD",
   "name": "Gladstone Cinemas",
-  "locality": "Gladstone",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0225"
-  ],
-  "id": "qld-r2-v-0225",
-  "state": "QLD",
-  "name": "CQ Starlight",
   "locality": "Gladstone",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
@@ -3143,25 +2647,6 @@
   "state": "QLD",
   "name": "Drive-in",
   "locality": "Biloela",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "drive-in",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0227"
-  ],
-  "id": "qld-r2-v-0227",
-  "state": "QLD",
-  "name": "Central Highlands Drive-in",
-  "locality": "Emerald",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {
@@ -3357,44 +2842,6 @@
  {
   "aliases": [],
   "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0238"
-  ],
-  "id": "qld-r2-v-0238",
-  "state": "QLD",
-  "name": "BCC",
-  "locality": "Mackay",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0239"
-  ],
-  "id": "qld-r2-v-0239",
-  "state": "QLD",
-  "name": "Regal",
-  "locality": "North Mackay",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
   "type": "drive-in",
   "facts": [],
   "notes": [],
@@ -3428,44 +2875,6 @@
   "state": "QLD",
   "name": "Westline Drive-in",
   "locality": "Mackay district",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0242"
-  ],
-  "id": "qld-r2-v-0242",
-  "state": "QLD",
-  "name": "Summergarden",
-  "locality": "Bowen",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "drive-in",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0243"
-  ],
-  "id": "qld-r2-v-0243",
-  "state": "QLD",
-  "name": "Whitsunday Drive-in",
-  "locality": "Bowen",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {
@@ -3612,25 +3021,6 @@
   "related": [],
   "nationalId": "",
   "candidateIds": [
-   "QLD-R2-V-0251"
-  ],
-  "id": "qld-r2-v-0251",
-  "state": "QLD",
-  "name": "Wintergarden",
-  "locality": "Townsville",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
    "QLD-R2-V-0252"
   ],
   "id": "qld-r2-v-0252",
@@ -3740,28 +3130,6 @@
  },
  {
   "aliases": [
-   "Paramount",
-   "Roxy"
-  ],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0258"
-  ],
-  "id": "qld-r2-v-0258",
-  "state": "QLD",
-  "name": "City Pictures",
-  "locality": "Townsville",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [
    "Morrow",
    "South Townsville"
   ],
@@ -3783,44 +3151,6 @@
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0260"
-  ],
-  "id": "qld-r2-v-0260",
-  "state": "QLD",
-  "name": "Sun",
-  "locality": "Townsville",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0261"
-  ],
-  "id": "qld-r2-v-0261",
-  "state": "QLD",
-  "name": "North Ward",
-  "locality": "Townsville",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
   "aliases": [
    "Palm Court"
   ],
@@ -3838,27 +3168,6 @@
   "id": "qld-r2-v-0262",
   "state": "QLD",
   "name": "Minna's",
-  "locality": "Townsville",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [
-   "Regent"
-  ],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0263"
-  ],
-  "id": "qld-r2-v-0263",
-  "state": "QLD",
-  "name": "Hyde Park",
   "locality": "Townsville",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
@@ -4082,49 +3391,11 @@
   "related": [],
   "nationalId": "",
   "candidateIds": [
-   "QLD-R2-V-0275"
-  ],
-  "id": "qld-r2-v-0275",
-  "state": "QLD",
-  "name": "Omnimax",
-  "locality": "Townsville",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
    "QLD-R2-V-0276"
   ],
   "id": "qld-r2-v-0276",
   "state": "QLD",
   "name": "North Ward outdoor",
-  "locality": "Townsville",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "drive-in",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0277"
-  ],
-  "id": "qld-r2-v-0277",
-  "state": "QLD",
-  "name": "Norline Drive-in",
   "locality": "Townsville",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
@@ -4164,82 +3435,6 @@
   "state": "QLD",
   "name": "Range Drive-in",
   "locality": "Townsville",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0280"
-  ],
-  "id": "qld-r2-v-0280",
-  "state": "QLD",
-  "name": "Theatre Royal",
-  "locality": "Charters Towers",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0281"
-  ],
-  "id": "qld-r2-v-0281",
-  "state": "QLD",
-  "name": "Olympia",
-  "locality": "Charters Towers",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0282"
-  ],
-  "id": "qld-r2-v-0282",
-  "state": "QLD",
-  "name": "Regent",
-  "locality": "Charters Towers",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "drive-in",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0283"
-  ],
-  "id": "qld-r2-v-0283",
-  "state": "QLD",
-  "name": "Tors Drive-in",
-  "locality": "Charters Towers",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {
@@ -4369,25 +3564,6 @@
   "related": [],
   "nationalId": "",
   "candidateIds": [
-   "QLD-R2-V-0291"
-  ],
-  "id": "qld-r2-v-0291",
-  "state": "QLD",
-  "name": "Arcadian Garden",
-  "locality": "Magnetic Island",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
    "QLD-R2-V-0292"
   ],
   "id": "qld-r2-v-0292",
@@ -4471,88 +3647,12 @@
   "related": [],
   "nationalId": "",
   "candidateIds": [
-   "QLD-R2-V-0296"
-  ],
-  "id": "qld-r2-v-0296",
-  "state": "QLD",
-  "name": "Gaiety",
-  "locality": "Cairns",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0297"
-  ],
-  "id": "qld-r2-v-0297",
-  "state": "QLD",
-  "name": "Plaza",
-  "locality": "Cairns",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
    "QLD-R2-V-0298"
   ],
   "id": "qld-r2-v-0298",
   "state": "QLD",
   "name": "Odeon",
   "locality": "Cairns",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "drive-in",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0299"
-  ],
-  "id": "qld-r2-v-0299",
-  "state": "QLD",
-  "name": "Coral Twin Drive-in",
-  "locality": "Cairns",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "drive-in",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0301"
-  ],
-  "id": "qld-r2-v-0301",
-  "state": "QLD",
-  "name": "Rodeo Drive-in",
-  "locality": "Mareeba",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {
@@ -4744,25 +3844,6 @@
   "id": "qld-r2-v-0311",
   "state": "QLD",
   "name": "Beattie",
-  "locality": "Babinda",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0312"
-  ],
-  "id": "qld-r2-v-0312",
-  "state": "QLD",
-  "name": "Munro",
   "locality": "Babinda",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
@@ -4986,50 +4067,12 @@
   "related": [],
   "nationalId": "",
   "candidateIds": [
-   "QLD-R2-V-0324"
-  ],
-  "id": "qld-r2-v-0324",
-  "state": "QLD",
-  "name": "Royal Picture Show",
-  "locality": "Winton",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
    "QLD-R2-V-0325"
   ],
   "id": "qld-r2-v-0325",
   "state": "QLD",
   "name": "Royal replacement",
   "locality": "Winton",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0326"
-  ],
-  "id": "qld-r2-v-0326",
-  "state": "QLD",
-  "name": "Star",
-  "locality": "Longreach",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {
@@ -5068,25 +4111,6 @@
   "state": "QLD",
   "name": "Lyric",
   "locality": "Aramac",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0329"
-  ],
-  "id": "qld-r2-v-0329",
-  "state": "QLD",
-  "name": "Broadway",
-  "locality": "Jericho",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {
@@ -5239,63 +4263,6 @@
   "state": "QLD",
   "name": "Tropicaire Drive-in",
   "locality": "Mount Isa",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0338"
-  ],
-  "id": "qld-r2-v-0338",
-  "state": "QLD",
-  "name": "BSD Open Air",
-  "locality": "Mount Isa",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0339"
-  ],
-  "id": "qld-r2-v-0339",
-  "state": "QLD",
-  "name": "Silver City",
-  "locality": "Mount Isa",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0340"
-  ],
-  "id": "qld-r2-v-0340",
-  "state": "QLD",
-  "name": "Bio Talkies",
-  "locality": "Cloncurry",
   "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
  },
  {

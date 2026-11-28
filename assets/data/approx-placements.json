@@ -241,8 +241,8 @@
 },
 "fca-b05-r017": {
 "kind": "archive",
-"lat": -27.7337,
-"lon": 153.2386,
+"lat": -27.734,
+"lon": 153.239,
 "place": "Stapylton, QLD"
 },
 "fca-b05-r053": {
@@ -4426,6 +4426,1362 @@
 "lat": -33.8984,
 "lon": 150.9967,
 "place": "Bass Hill, NSW"
+},
+"fca-qld-0002": {
+"kind": "lead",
+"lat": -27.4489,
+"lon": 153.0337,
+"place": "postcode 4006 area, QLD"
+},
+"fca-qld-0003": {
+"kind": "lead",
+"lat": -27.4314,
+"lon": 153.166,
+"place": "postcode 4178 area, QLD"
+},
+"fca-qld-0004": {
+"kind": "lead",
+"lat": -27.4217,
+"lon": 153.0384,
+"place": "postcode 4030 area, QLD"
+},
+"fca-qld-0006": {
+"kind": "lead",
+"lat": -27.4612,
+"lon": 153.0463,
+"place": "postcode 4005 area, QLD"
+},
+"fca-qld-0009": {
+"kind": "lead",
+"lat": -27.3822,
+"lon": 152.5672,
+"place": "postcode 4064 area, QLD"
+},
+"fca-qld-0010": {
+"kind": "lead",
+"lat": -27.5027,
+"lon": 152.9769,
+"place": "postcode 4068 area, QLD"
+},
+"fca-qld-0011": {
+"kind": "lead",
+"lat": -27.5121,
+"lon": 153.0323,
+"place": "Annerley, QLD"
+},
+"fca-qld-0012": {
+"kind": "lead",
+"lat": -27.3654,
+"lon": 153.0169,
+"place": "Aspley, QLD"
+},
+"fca-qld-0013": {
+"kind": "lead",
+"lat": -19.5704,
+"lon": 147.4086,
+"place": "Ayr, QLD"
+},
+"fca-qld-0014": {
+"kind": "lead",
+"lat": -19.5704,
+"lon": 147.4086,
+"place": "Ayr, QLD"
+},
+"fca-qld-0015": {
+"kind": "lead",
+"lat": -17.3422,
+"lon": 145.9216,
+"place": "Babinda, QLD"
+},
+"fca-qld-0016": {
+"kind": "lead",
+"lat": -27.4571,
+"lon": 153.0659,
+"place": "Balmoral, QLD"
+},
+"fca-qld-0017": {
+"kind": "lead",
+"lat": -27.9895,
+"lon": 153.0034,
+"place": "Beaudesert, QLD"
+},
+"fca-qld-0018": {
+"kind": "lead",
+"lat": -27.9342,
+"lon": 153.4015,
+"place": "Biggera Waters, QLD"
+},
+"fca-qld-0019": {
+"kind": "lead",
+"lat": -27.9342,
+"lon": 153.4015,
+"place": "Biggera Waters, QLD"
+},
+"fca-qld-0020": {
+"kind": "lead",
+"lat": -24.3959,
+"lon": 150.5151,
+"place": "Biloela, QLD"
+},
+"fca-qld-0021": {
+"kind": "lead",
+"lat": -25.8149,
+"lon": 139.8666,
+"place": "Birdsville, QLD"
+},
+"fca-qld-0022": {
+"kind": "lead",
+"lat": -23.5747,
+"lon": 148.8819,
+"place": "Blackwater, QLD"
+},
+"fca-qld-0023": {
+"kind": "lead",
+"lat": -27.3514,
+"lon": 153.0616,
+"place": "Boondall, QLD"
+},
+"fca-qld-0024": {
+"kind": "lead",
+"lat": -20.0175,
+"lon": 148.2284,
+"place": "Bowen, QLD"
+},
+"fca-qld-0025": {
+"kind": "lead",
+"lat": -20.0175,
+"lon": 148.2284,
+"place": "Bowen, QLD"
+},
+"fca-qld-0026": {
+"kind": "lead",
+"lat": -27.029,
+"lon": 153.1485,
+"place": "Bribie Island, QLD"
+},
+"fca-qld-0027": {
+"kind": "lead",
+"lat": -27.029,
+"lon": 153.1485,
+"place": "Bribie Island, QLD"
+},
+"fca-qld-0028": {
+"kind": "lead",
+"lat": -27.029,
+"lon": 153.1485,
+"place": "Bribie Island, QLD"
+},
+"fca-qld-0029": {
+"kind": "lead",
+"lat": -27.4679,
+"lon": 153.0281,
+"place": "Brisbane, QLD"
+},
+"fca-qld-0031": {
+"kind": "lead",
+"lat": -27.4679,
+"lon": 153.0281,
+"place": "Brisbane, QLD"
+},
+"fca-qld-0035": {
+"kind": "lead",
+"lat": -27.4679,
+"lon": 153.0281,
+"place": "Brisbane, QLD"
+},
+"fca-qld-0036": {
+"kind": "lead",
+"lat": -27.4679,
+"lon": 153.0281,
+"place": "Brisbane, QLD"
+},
+"fca-qld-0038": {
+"kind": "lead",
+"lat": -27.4679,
+"lon": 153.0281,
+"place": "Brisbane, QLD"
+},
+"fca-qld-0039": {
+"kind": "lead",
+"lat": -27.4679,
+"lon": 153.0281,
+"place": "Brisbane, QLD"
+},
+"fca-qld-0043": {
+"kind": "lead",
+"lat": -27.4679,
+"lon": 153.0281,
+"place": "Brisbane, QLD"
+},
+"fca-qld-0044": {
+"kind": "lead",
+"lat": -27.4679,
+"lon": 153.0281,
+"place": "Brisbane, QLD"
+},
+"fca-qld-0045": {
+"kind": "lead",
+"lat": -27.4679,
+"lon": 153.0281,
+"place": "Brisbane, QLD"
+},
+"fca-qld-0046": {
+"kind": "lead",
+"lat": -27.4679,
+"lon": 153.0281,
+"place": "Brisbane, QLD"
+},
+"fca-qld-0047": {
+"kind": "lead",
+"lat": -27.4679,
+"lon": 153.0281,
+"place": "Brisbane, QLD"
+},
+"fca-qld-0049": {
+"kind": "lead",
+"lat": -27.4679,
+"lon": 153.0281,
+"place": "Brisbane, QLD"
+},
+"fca-qld-0051": {
+"kind": "lead",
+"lat": -28.0285,
+"lon": 153.4321,
+"place": "Broadbeach, QLD"
+},
+"fca-qld-0052": {
+"kind": "lead",
+"lat": -28.0288,
+"lon": 153.4193,
+"place": "Broadbeach Waters, QLD"
+},
+"fca-qld-0053": {
+"kind": "lead",
+"lat": -27.6613,
+"lon": 153.0551,
+"place": "Browns Plains, QLD"
+},
+"fca-qld-0054": {
+"kind": "lead",
+"lat": -24.8662,
+"lon": 152.3479,
+"place": "Bundaberg, QLD"
+},
+"fca-qld-0055": {
+"kind": "lead",
+"lat": -24.8662,
+"lon": 152.3479,
+"place": "Bundaberg, QLD"
+},
+"fca-qld-0057": {
+"kind": "lead",
+"lat": -28.0955,
+"lon": 153.4416,
+"place": "Burleigh Heads, QLD"
+},
+"fca-qld-0058": {
+"kind": "lead",
+"lat": -27.0708,
+"lon": 152.953,
+"place": "Caboolture, QLD"
+},
+"fca-qld-0059": {
+"kind": "lead",
+"lat": -16.9233,
+"lon": 145.7662,
+"place": "Cairns, QLD"
+},
+"fca-qld-0060": {
+"kind": "lead",
+"lat": -16.9233,
+"lon": 145.7662,
+"place": "Cairns, QLD"
+},
+"fca-qld-0061": {
+"kind": "lead",
+"lat": -16.9233,
+"lon": 145.7662,
+"place": "Cairns, QLD"
+},
+"fca-qld-0062": {
+"kind": "lead",
+"lat": -16.9233,
+"lon": 145.7662,
+"place": "Cairns, QLD"
+},
+"fca-qld-0063": {
+"kind": "lead",
+"lat": -16.9233,
+"lon": 145.7662,
+"place": "Cairns, QLD"
+},
+"fca-qld-0064": {
+"kind": "lead",
+"lat": -16.9233,
+"lon": 145.7662,
+"place": "Cairns, QLD"
+},
+"fca-qld-0065": {
+"kind": "lead",
+"lat": -26.8036,
+"lon": 153.1311,
+"place": "Caloundra, QLD"
+},
+"fca-qld-0066": {
+"kind": "lead",
+"lat": -26.8036,
+"lon": 153.1311,
+"place": "Caloundra, QLD"
+},
+"fca-qld-0067": {
+"kind": "lead",
+"lat": -19.9041,
+"lon": 138.1483,
+"place": "Camooweal, QLD"
+},
+"fca-qld-0068": {
+"kind": "lead",
+"lat": -27.4686,
+"lon": 153.0904,
+"place": "Cannon Hill, QLD"
+},
+"fca-qld-0069": {
+"kind": "lead",
+"lat": -27.5346,
+"lon": 153.1995,
+"place": "Capalaba, QLD"
+},
+"fca-qld-0070": {
+"kind": "lead",
+"lat": -27.5346,
+"lon": 153.1995,
+"place": "Capalaba, QLD"
+},
+"fca-qld-0071": {
+"kind": "lead",
+"lat": -27.511,
+"lon": 153.1116,
+"place": "Carindale, QLD"
+},
+"fca-qld-0072": {
+"kind": "lead",
+"lat": -20.0767,
+"lon": 146.2635,
+"place": "Charters Towers, QLD"
+},
+"fca-qld-0073": {
+"kind": "lead",
+"lat": -20.0767,
+"lon": 146.2635,
+"place": "Charters Towers, QLD"
+},
+"fca-qld-0074": {
+"kind": "lead",
+"lat": -20.0767,
+"lon": 146.2635,
+"place": "Charters Towers, QLD"
+},
+"fca-qld-0075": {
+"kind": "lead",
+"lat": -20.0767,
+"lon": 146.2635,
+"place": "Charters Towers, QLD"
+},
+"fca-qld-0076": {
+"kind": "lead",
+"lat": -20.0767,
+"lon": 146.2635,
+"place": "Charters Towers, QLD"
+},
+"fca-qld-0077": {
+"kind": "lead",
+"lat": -20.0767,
+"lon": 146.2635,
+"place": "Charters Towers, QLD"
+},
+"fca-qld-0079": {
+"kind": "lead",
+"lat": -27.3861,
+"lon": 153.0313,
+"place": "Chermside, QLD"
+},
+"fca-qld-0080": {
+"kind": "lead",
+"lat": -27.3861,
+"lon": 153.0313,
+"place": "Chermside, QLD"
+},
+"fca-qld-0082": {
+"kind": "lead",
+"lat": -25.2357,
+"lon": 152.2757,
+"place": "Childers, QLD"
+},
+"fca-qld-0083": {
+"kind": "lead",
+"lat": -26.7459,
+"lon": 150.6294,
+"place": "Chinchilla, QLD"
+},
+"fca-qld-0084": {
+"kind": "lead",
+"lat": -27.5647,
+"lon": 152.7873,
+"place": "Chuwar, QLD"
+},
+"fca-qld-0085": {
+"kind": "lead",
+"lat": -20.6971,
+"lon": 140.5041,
+"place": "Cloncurry, QLD"
+},
+"fca-qld-0086": {
+"kind": "lead",
+"lat": -20.6971,
+"lon": 140.5041,
+"place": "Cloncurry, QLD"
+},
+"fca-qld-0087": {
+"kind": "lead",
+"lat": -20.6971,
+"lon": 140.5041,
+"place": "Cloncurry, QLD"
+},
+"fca-qld-0088": {
+"kind": "lead",
+"lat": -19.3314,
+"lon": 146.7179,
+"place": "Condon, QLD"
+},
+"fca-qld-0090": {
+"kind": "lead",
+"lat": -28.1687,
+"lon": 153.5352,
+"place": "Coolangatta, QLD"
+},
+"fca-qld-0091": {
+"kind": "lead",
+"lat": -28.1687,
+"lon": 153.5352,
+"place": "Coolangatta, QLD"
+},
+"fca-qld-0092": {
+"kind": "lead",
+"lat": -28.1687,
+"lon": 153.5352,
+"place": "Coolangatta, QLD"
+},
+"fca-qld-0093": {
+"kind": "lead",
+"lat": -27.5669,
+"lon": 153.0388,
+"place": "Coopers Plains, QLD"
+},
+"fca-qld-0094": {
+"kind": "lead",
+"lat": -27.498,
+"lon": 153.06,
+"place": "Coorparoo, QLD"
+},
+"fca-qld-0095": {
+"kind": "lead",
+"lat": -27.498,
+"lon": 153.06,
+"place": "Coorparoo, QLD"
+},
+"fca-qld-0096": {
+"kind": "lead",
+"lat": -27.4097,
+"lon": 153.115,
+"place": "postcode 4008 area, QLD"
+},
+"fca-qld-0097": {
+"kind": "lead",
+"lat": -18.2037,
+"lon": 142.2447,
+"place": "Croydon, QLD"
+},
+"fca-qld-0098": {
+"kind": "lead",
+"lat": -28.0705,
+"lon": 145.6917,
+"place": "Cunnamulla, QLD"
+},
+"fca-qld-0099": {
+"kind": "lead",
+"lat": -19.2761,
+"lon": 146.7787,
+"place": "Currajong, QLD"
+},
+"fca-qld-0100": {
+"kind": "lead",
+"lat": -27.1831,
+"lon": 151.2634,
+"place": "Dalby, QLD"
+},
+"fca-qld-0101": {
+"kind": "lead",
+"lat": -16.9452,
+"lon": 145.7372,
+"place": "Earlville, QLD"
+},
+"fca-qld-0102": {
+"kind": "lead",
+"lat": -19.7597,
+"lon": 147.3486,
+"place": "postcode 4807 area, QLD"
+},
+"fca-qld-0104": {
+"kind": "lead",
+"lat": -27.5793,
+"lon": 153.0921,
+"place": "Eight Mile Plains, QLD"
+},
+"fca-qld-0105": {
+"kind": "lead",
+"lat": -23.5296,
+"lon": 148.1597,
+"place": "Emerald, QLD"
+},
+"fca-qld-0106": {
+"kind": "lead",
+"lat": -26.4678,
+"lon": 152.9544,
+"place": "Eumundi, QLD"
+},
+"fca-qld-0107": {
+"kind": "lead",
+"lat": -26.6846,
+"lon": 153.0118,
+"place": "Forest Glen, QLD"
+},
+"fca-qld-0109": {
+"kind": "lead",
+"lat": -21.1528,
+"lon": 148.751,
+"place": "Gargett, QLD"
+},
+"fca-qld-0110": {
+"kind": "lead",
+"lat": -27.5648,
+"lon": 152.2789,
+"place": "Gatton, QLD"
+},
+"fca-qld-0111": {
+"kind": "lead",
+"lat": -23.8485,
+"lon": 151.2577,
+"place": "Gladstone, QLD"
+},
+"fca-qld-0112": {
+"kind": "lead",
+"lat": -23.8485,
+"lon": 151.2577,
+"place": "Gladstone, QLD"
+},
+"fca-qld-0115": {
+"kind": "lead",
+"lat": -23.8485,
+"lon": 151.2577,
+"place": "Gladstone, QLD"
+},
+"fca-qld-0116": {
+"kind": "lead",
+"lat": -23.8485,
+"lon": 151.2577,
+"place": "Gladstone, QLD"
+},
+"fca-qld-0117": {
+"kind": "lead",
+"lat": -23.8431,
+"lon": 151.2541,
+"place": "Gladstone Central, QLD"
+},
+"fca-qld-0118": {
+"kind": "lead",
+"lat": -27.5642,
+"lon": 151.904,
+"place": "Glenvale, QLD"
+},
+"fca-qld-0121": {
+"kind": "lead",
+"lat": -28.5357,
+"lon": 150.3098,
+"place": "Goondiwindi, QLD"
+},
+"fca-qld-0123": {
+"kind": "lead",
+"lat": -27.522,
+"lon": 152.981,
+"place": "Graceville, QLD"
+},
+"fca-qld-0124": {
+"kind": "lead",
+"lat": -27.4387,
+"lon": 153.0676,
+"place": "Hamilton, QLD"
+},
+"fca-qld-0125": {
+"kind": "lead",
+"lat": -27.4387,
+"lon": 153.0676,
+"place": "Hamilton, QLD"
+},
+"fca-qld-0127": {
+"kind": "lead",
+"lat": -25.2885,
+"lon": 152.7991,
+"place": "Hervey Bay, QLD"
+},
+"fca-qld-0128": {
+"kind": "lead",
+"lat": -20.846,
+"lon": 144.1934,
+"place": "Hughenden, QLD"
+},
+"fca-qld-0129": {
+"kind": "lead",
+"lat": -27.5017,
+"lon": 152.9746,
+"place": "Indooroopilly, QLD"
+},
+"fca-qld-0130": {
+"kind": "lead",
+"lat": -27.6194,
+"lon": 152.7601,
+"place": "Ipswich, QLD"
+},
+"fca-qld-0131": {
+"kind": "lead",
+"lat": -27.6194,
+"lon": 152.7601,
+"place": "Ipswich, QLD"
+},
+"fca-qld-0132": {
+"kind": "lead",
+"lat": -27.6194,
+"lon": 152.7601,
+"place": "Ipswich, QLD"
+},
+"fca-qld-0133": {
+"kind": "lead",
+"lat": -27.6194,
+"lon": 152.7601,
+"place": "Ipswich, QLD"
+},
+"fca-qld-0134": {
+"kind": "lead",
+"lat": -23.5813,
+"lon": 146.1212,
+"place": "Jericho, QLD"
+},
+"fca-qld-0135": {
+"kind": "lead",
+"lat": -23.5813,
+"lon": 146.1212,
+"place": "Jericho, QLD"
+},
+"fca-qld-0136": {
+"kind": "lead",
+"lat": -23.3384,
+"lon": 150.51,
+"place": "Kawana, QLD"
+},
+"fca-qld-0137": {
+"kind": "lead",
+"lat": -27.4123,
+"lon": 152.9531,
+"place": "Keperra, QLD"
+},
+"fca-qld-0139": {
+"kind": "lead",
+"lat": -26.5379,
+"lon": 151.8427,
+"place": "Kingaroy, QLD"
+},
+"fca-qld-0140": {
+"kind": "lead",
+"lat": -27.225,
+"lon": 153.0841,
+"place": "Kippa-Ring, QLD"
+},
+"fca-qld-0141": {
+"kind": "lead",
+"lat": -27.225,
+"lon": 153.0841,
+"place": "Kippa-Ring, QLD"
+},
+"fca-qld-0142": {
+"kind": "lead",
+"lat": -27.6812,
+"lon": 153.1835,
+"place": "Loganholme, QLD"
+},
+"fca-qld-0143": {
+"kind": "lead",
+"lat": -23.4395,
+"lon": 144.221,
+"place": "Longreach, QLD"
+},
+"fca-qld-0144": {
+"kind": "lead",
+"lat": -26.1133,
+"lon": 152.4661,
+"place": "Lower Wonga, QLD"
+},
+"fca-qld-0145": {
+"kind": "lead",
+"lat": -27.4656,
+"lon": 152.5705,
+"place": "Lowood, QLD"
+},
+"fca-qld-0146": {
+"kind": "lead",
+"lat": -21.1491,
+"lon": 149.175,
+"place": "Mackay, QLD"
+},
+"fca-qld-0147": {
+"kind": "lead",
+"lat": -21.1491,
+"lon": 149.175,
+"place": "Mackay, QLD"
+},
+"fca-qld-0148": {
+"kind": "lead",
+"lat": -21.1491,
+"lon": 149.175,
+"place": "Mackay, QLD"
+},
+"fca-qld-0149": {
+"kind": "lead",
+"lat": -21.1491,
+"lon": 149.175,
+"place": "Mackay, QLD"
+},
+"fca-qld-0150": {
+"kind": "lead",
+"lat": -19.1551,
+"lon": 146.8485,
+"place": "Magnetic Island, QLD"
+},
+"fca-qld-0151": {
+"kind": "lead",
+"lat": -19.1551,
+"lon": 146.8485,
+"place": "Magnetic Island, QLD"
+},
+"fca-qld-0153": {
+"kind": "lead",
+"lat": -17.0023,
+"lon": 145.4298,
+"place": "Mareeba, QLD"
+},
+"fca-qld-0154": {
+"kind": "lead",
+"lat": -26.6548,
+"lon": 153.0861,
+"place": "Maroochydore, QLD"
+},
+"fca-qld-0155": {
+"kind": "lead",
+"lat": -26.6548,
+"lon": 153.0861,
+"place": "Maroochydore, QLD"
+},
+"fca-qld-0156": {
+"kind": "lead",
+"lat": -20.7552,
+"lon": 139.9459,
+"place": "Mary Kathleen, QLD"
+},
+"fca-qld-0157": {
+"kind": "lead",
+"lat": -25.5293,
+"lon": 152.6966,
+"place": "Maryborough, QLD"
+},
+"fca-qld-0158": {
+"kind": "lead",
+"lat": -28.048,
+"lon": 153.4364,
+"place": "Mermaid Beach, QLD"
+},
+"fca-qld-0159": {
+"kind": "lead",
+"lat": -26.6601,
+"lon": 150.1872,
+"place": "Miles, QLD"
+},
+"fca-qld-0160": {
+"kind": "lead",
+"lat": -26.2112,
+"lon": 152.6845,
+"place": "Monkland, QLD"
+},
+"fca-qld-0161": {
+"kind": "lead",
+"lat": -22.0022,
+"lon": 148.0516,
+"place": "Moranbah, QLD"
+},
+"fca-qld-0162": {
+"kind": "lead",
+"lat": -27.1187,
+"lon": 152.9468,
+"place": "Morayfield, QLD"
+},
+"fca-qld-0163": {
+"kind": "lead",
+"lat": -20.7109,
+"lon": 139.4929,
+"place": "Mount Isa, QLD"
+},
+"fca-qld-0164": {
+"kind": "lead",
+"lat": -20.7109,
+"lon": 139.4929,
+"place": "Mount Isa, QLD"
+},
+"fca-qld-0165": {
+"kind": "lead",
+"lat": -20.7109,
+"lon": 139.4929,
+"place": "Mount Isa, QLD"
+},
+"fca-qld-0166": {
+"kind": "lead",
+"lat": -26.6747,
+"lon": 151.9949,
+"place": "Nanango, QLD"
+},
+"fca-qld-0167": {
+"kind": "lead",
+"lat": -27.997,
+"lon": 153.3283,
+"place": "Nerang, QLD"
+},
+"fca-qld-0169": {
+"kind": "lead",
+"lat": -25.3175,
+"lon": 152.8257,
+"place": "Nikenbah, QLD"
+},
+"fca-qld-0170": {
+"kind": "lead",
+"lat": -26.4012,
+"lon": 153.0645,
+"place": "postcode 4566 area, QLD"
+},
+"fca-qld-0171": {
+"kind": "lead",
+"lat": -26.3967,
+"lon": 153.0878,
+"place": "Noosa Heads, QLD"
+},
+"fca-qld-0172": {
+"kind": "lead",
+"lat": -17.6947,
+"lon": 141.0717,
+"place": "Normanton, QLD"
+},
+"fca-qld-0173": {
+"kind": "lead",
+"lat": -17.6947,
+"lon": 141.0717,
+"place": "Normanton, QLD"
+},
+"fca-qld-0174": {
+"kind": "lead",
+"lat": -27.5943,
+"lon": 152.7608,
+"place": "North Ipswich, QLD"
+},
+"fca-qld-0175": {
+"kind": "lead",
+"lat": -27.2228,
+"lon": 153.0134,
+"place": "North Lakes, QLD"
+},
+"fca-qld-0176": {
+"kind": "lead",
+"lat": -21.1214,
+"lon": 149.1807,
+"place": "North Mackay, QLD"
+},
+"fca-qld-0177": {
+"kind": "lead",
+"lat": -21.1214,
+"lon": 149.1807,
+"place": "North Mackay, QLD"
+},
+"fca-qld-0178": {
+"kind": "lead",
+"lat": -23.3538,
+"lon": 150.5527,
+"place": "North Rockhampton, QLD"
+},
+"fca-qld-0179": {
+"kind": "lead",
+"lat": -27.4409,
+"lon": 151.721,
+"place": "Oakey, QLD"
+},
+"fca-qld-0180": {
+"kind": "lead",
+"lat": -19.295,
+"lon": 146.8155,
+"place": "Oonoonba, QLD"
+},
+"fca-qld-0181": {
+"kind": "lead",
+"lat": -27.9098,
+"lon": 153.3071,
+"place": "Oxenford, QLD"
+},
+"fca-qld-0182": {
+"kind": "lead",
+"lat": -27.5601,
+"lon": 152.9734,
+"place": "Oxley, QLD"
+},
+"fca-qld-0184": {
+"kind": "lead",
+"lat": -28.115,
+"lon": 153.466,
+"place": "Palm Beach, QLD"
+},
+"fca-qld-0185": {
+"kind": "lead",
+"lat": -28.115,
+"lon": 153.466,
+"place": "Palm Beach, QLD"
+},
+"fca-qld-0187": {
+"kind": "lead",
+"lat": -16.5034,
+"lon": 145.4655,
+"place": "Port Douglas, QLD"
+},
+"fca-qld-0188": {
+"kind": "lead",
+"lat": -26.6514,
+"lon": 144.2684,
+"place": "Quilpie, QLD"
+},
+"fca-qld-0189": {
+"kind": "lead",
+"lat": -27.639,
+"lon": 152.7765,
+"place": "Raceview, QLD"
+},
+"fca-qld-0191": {
+"kind": "lead",
+"lat": -27.2279,
+"lon": 153.1096,
+"place": "Redcliffe, QLD"
+},
+"fca-qld-0192": {
+"kind": "lead",
+"lat": -27.2279,
+"lon": 153.1096,
+"place": "Redcliffe, QLD"
+},
+"fca-qld-0193": {
+"kind": "lead",
+"lat": -27.5925,
+"lon": 152.9561,
+"place": "Richlands, QLD"
+},
+"fca-qld-0194": {
+"kind": "lead",
+"lat": -20.7329,
+"lon": 143.1489,
+"place": "Richmond, QLD"
+},
+"fca-qld-0195": {
+"kind": "lead",
+"lat": -20.7329,
+"lon": 143.1489,
+"place": "Richmond, QLD"
+},
+"fca-qld-0196": {
+"kind": "lead",
+"lat": -28.0724,
+"lon": 153.3945,
+"place": "Robina, QLD"
+},
+"fca-qld-0197": {
+"kind": "lead",
+"lat": -23.3803,
+"lon": 150.506,
+"place": "Rockhampton, QLD"
+},
+"fca-qld-0198": {
+"kind": "lead",
+"lat": -23.3803,
+"lon": 150.506,
+"place": "Rockhampton, QLD"
+},
+"fca-qld-0199": {
+"kind": "lead",
+"lat": -23.3803,
+"lon": 150.506,
+"place": "Rockhampton, QLD"
+},
+"fca-qld-0200": {
+"kind": "lead",
+"lat": -23.3803,
+"lon": 150.506,
+"place": "Rockhampton, QLD"
+},
+"fca-qld-0202": {
+"kind": "lead",
+"lat": -26.5706,
+"lon": 148.7861,
+"place": "Roma, QLD"
+},
+"fca-qld-0203": {
+"kind": "lead",
+"lat": -27.6739,
+"lon": 153.3822,
+"place": "Russell Island, QLD"
+},
+"fca-qld-0204": {
+"kind": "lead",
+"lat": -27.3169,
+"lon": 153.0663,
+"place": "Sandgate, QLD"
+},
+"fca-qld-0205": {
+"kind": "lead",
+"lat": -27.3169,
+"lon": 153.0663,
+"place": "Sandgate, QLD"
+},
+"fca-qld-0206": {
+"kind": "lead",
+"lat": -27.3169,
+"lon": 153.0663,
+"place": "Sandgate, QLD"
+},
+"fca-qld-0207": {
+"kind": "lead",
+"lat": -27.3169,
+"lon": 153.0663,
+"place": "Sandgate, QLD"
+},
+"fca-qld-0208": {
+"kind": "lead",
+"lat": -27.3169,
+"lon": 153.0663,
+"place": "Sandgate, QLD"
+},
+"fca-qld-0209": {
+"kind": "lead",
+"lat": -27.3264,
+"lon": 153.0812,
+"place": "Shorncliffe, QLD"
+},
+"fca-qld-0210": {
+"kind": "lead",
+"lat": -27.3264,
+"lon": 153.0812,
+"place": "Shorncliffe, QLD"
+},
+"fca-qld-0211": {
+"kind": "lead",
+"lat": -20.703,
+"lon": 139.4891,
+"place": "Soldiers Hill, QLD"
+},
+"fca-qld-0212": {
+"kind": "lead",
+"lat": -27.4755,
+"lon": 153.0174,
+"place": "South Brisbane, QLD"
+},
+"fca-qld-0213": {
+"kind": "lead",
+"lat": -27.9714,
+"lon": 153.4066,
+"place": "Southport, QLD"
+},
+"fca-qld-0214": {
+"kind": "lead",
+"lat": -27.9714,
+"lon": 153.4066,
+"place": "Southport, QLD"
+},
+"fca-qld-0215": {
+"kind": "lead",
+"lat": -27.9714,
+"lon": 153.4066,
+"place": "Southport, QLD"
+},
+"fca-qld-0216": {
+"kind": "lead",
+"lat": -27.9714,
+"lon": 153.4066,
+"place": "Southport, QLD"
+},
+"fca-qld-0217": {
+"kind": "lead",
+"lat": -27.9714,
+"lon": 153.4066,
+"place": "Southport, QLD"
+},
+"fca-qld-0218": {
+"kind": "lead",
+"lat": -27.9714,
+"lon": 153.4066,
+"place": "Southport, QLD"
+},
+"fca-qld-0219": {
+"kind": "lead",
+"lat": -27.6833,
+"lon": 152.9056,
+"place": "Springfield Central, QLD"
+},
+"fca-qld-0220": {
+"kind": "lead",
+"lat": -25.4887,
+"lon": 152.7088,
+"place": "St Helens, QLD"
+},
+"fca-qld-0221": {
+"kind": "lead",
+"lat": -27.4093,
+"lon": 153.0134,
+"place": "Stafford, QLD"
+},
+"fca-qld-0222": {
+"kind": "lead",
+"lat": -28.6565,
+"lon": 151.9346,
+"place": "Stanthorpe, QLD"
+},
+"fca-qld-0223": {
+"kind": "lead",
+"lat": -27.734,
+"lon": 153.239,
+"place": "Stapylton, QLD"
+},
+"fca-qld-0224": {
+"kind": "lead",
+"lat": -27.5001,
+"lon": 153.0458,
+"place": "Stones Corner, QLD"
+},
+"fca-qld-0225": {
+"kind": "lead",
+"lat": -27.3013,
+"lon": 152.9879,
+"place": "Strathpine, QLD"
+},
+"fca-qld-0227": {
+"kind": "lead",
+"lat": -19.3353,
+"lon": 146.8402,
+"place": "Stuart, QLD"
+},
+"fca-qld-0228": {
+"kind": "lead",
+"lat": -27.5774,
+"lon": 153.0601,
+"place": "Sunnybank, QLD"
+},
+"fca-qld-0230": {
+"kind": "lead",
+"lat": -28.0025,
+"lon": 153.4275,
+"place": "Surfers Paradise, QLD"
+},
+"fca-qld-0231": {
+"kind": "lead",
+"lat": -28.0025,
+"lon": 153.4275,
+"place": "Surfers Paradise, QLD"
+},
+"fca-qld-0232": {
+"kind": "lead",
+"lat": -19.3123,
+"lon": 146.7276,
+"place": "Thuringowa Central, QLD"
+},
+"fca-qld-0233": {
+"kind": "lead",
+"lat": -10.5811,
+"lon": 142.2206,
+"place": "Thursday Island, QLD"
+},
+"fca-qld-0234": {
+"kind": "lead",
+"lat": -27.4096,
+"lon": 153.0584,
+"place": "Toombul, QLD"
+},
+"fca-qld-0235": {
+"kind": "lead",
+"lat": -27.4833,
+"lon": 152.9891,
+"place": "Toowong, QLD"
+},
+"fca-qld-0236": {
+"kind": "lead",
+"lat": -27.5606,
+"lon": 151.9539,
+"place": "Toowoomba, QLD"
+},
+"fca-qld-0238": {
+"kind": "lead",
+"lat": -27.5606,
+"lon": 151.9539,
+"place": "Toowoomba, QLD"
+},
+"fca-qld-0240": {
+"kind": "lead",
+"lat": -27.5606,
+"lon": 151.9539,
+"place": "Toowoomba, QLD"
+},
+"fca-qld-0241": {
+"kind": "lead",
+"lat": -19.2664,
+"lon": 146.8057,
+"place": "Townsville, QLD"
+},
+"fca-qld-0242": {
+"kind": "lead",
+"lat": -19.2664,
+"lon": 146.8057,
+"place": "Townsville, QLD"
+},
+"fca-qld-0243": {
+"kind": "lead",
+"lat": -19.2664,
+"lon": 146.8057,
+"place": "Townsville, QLD"
+},
+"fca-qld-0244": {
+"kind": "lead",
+"lat": -19.2664,
+"lon": 146.8057,
+"place": "Townsville, QLD"
+},
+"fca-qld-0245": {
+"kind": "lead",
+"lat": -19.2664,
+"lon": 146.8057,
+"place": "Townsville, QLD"
+},
+"fca-qld-0246": {
+"kind": "lead",
+"lat": -19.2664,
+"lon": 146.8057,
+"place": "Townsville, QLD"
+},
+"fca-qld-0247": {
+"kind": "lead",
+"lat": -19.2664,
+"lon": 146.8057,
+"place": "Townsville, QLD"
+},
+"fca-qld-0248": {
+"kind": "lead",
+"lat": -19.2664,
+"lon": 146.8057,
+"place": "Townsville, QLD"
+},
+"fca-qld-0249": {
+"kind": "lead",
+"lat": -19.2664,
+"lon": 146.8057,
+"place": "Townsville, QLD"
+},
+"fca-qld-0250": {
+"kind": "lead",
+"lat": -27.5555,
+"lon": 153.0832,
+"place": "Upper Mount Gravatt, QLD"
+},
+"fca-qld-0251": {
+"kind": "lead",
+"lat": -27.5555,
+"lon": 153.0832,
+"place": "Upper Mount Gravatt, QLD"
+},
+"fca-qld-0253": {
+"kind": "lead",
+"lat": -27.306,
+"lon": 152.952,
+"place": "Warner, QLD"
+},
+"fca-qld-0254": {
+"kind": "lead",
+"lat": -28.2174,
+"lon": 152.0285,
+"place": "Warwick, QLD"
+},
+"fca-qld-0256": {
+"kind": "lead",
+"lat": -27.7093,
+"lon": 153.1513,
+"place": "Waterford, QLD"
+},
+"fca-qld-0257": {
+"kind": "lead",
+"lat": -12.6235,
+"lon": 141.8788,
+"place": "Weipa, QLD"
+},
+"fca-qld-0258": {
+"kind": "lead",
+"lat": -28.1124,
+"lon": 153.4405,
+"place": "West Burleigh, QLD"
+},
+"fca-qld-0260": {
+"kind": "lead",
+"lat": -22.3852,
+"lon": 143.0408,
+"place": "Winton, QLD"
+},
+"fca-qld-0261": {
+"kind": "lead",
+"lat": -27.256,
+"lon": 153.1037,
+"place": "Woody Point, QLD"
+},
+"fca-qld-0263": {
+"kind": "lead",
+"lat": -16.9588,
+"lon": 145.7429,
+"place": "Woree, QLD"
+},
+"fca-qld-0264": {
+"kind": "lead",
+"lat": -27.442,
+"lon": 153.1689,
+"place": "Wynnum, QLD"
+},
+"fca-qld-0265": {
+"kind": "lead",
+"lat": -23.1303,
+"lon": 150.7376,
+"place": "Yeppoon, QLD"
+},
+"fca-qld-0267": {
+"kind": "lead",
+"lat": -23.8485,
+"lon": 151.2577,
+"place": "Gladstone, QLD"
+},
+"fca-qld-0268": {
+"kind": "lead",
+"lat": -23.8485,
+"lon": 151.2577,
+"place": "Gladstone, QLD"
 },
 "fca-vic-0004": {
 "kind": "lead",
@@ -8891,18 +10247,6 @@
 "lon": 153.0313,
 "place": "Chermside, QLD"
 },
-"qld-r2-v-0027": {
-"kind": "lead",
-"lat": -27.3169,
-"lon": 153.0663,
-"place": "Sandgate, QLD"
-},
-"qld-r2-v-0028": {
-"kind": "lead",
-"lat": -27.3169,
-"lon": 153.0663,
-"place": "Sandgate, QLD"
-},
 "qld-r2-v-0029": {
 "kind": "lead",
 "lat": -27.3169,
@@ -8921,12 +10265,6 @@
 "lon": 153.0663,
 "place": "Sandgate, QLD"
 },
-"qld-r2-v-0032": {
-"kind": "lead",
-"lat": -27.3264,
-"lon": 153.0812,
-"place": "Shorncliffe, QLD"
-},
 "qld-r2-v-0033": {
 "kind": "lead",
 "lat": -27.3264,
@@ -8941,26 +10279,26 @@
 },
 "qld-r2-v-0038": {
 "kind": "lead",
-"lat": -27.2277,
+"lat": -27.2279,
 "lon": 153.1096,
 "place": "Redcliffe, QLD"
 },
 "qld-r2-v-0043": {
 "kind": "lead",
-"lat": -27.072,
-"lon": 152.9537,
+"lat": -27.0708,
+"lon": 152.953,
 "place": "Caboolture, QLD"
 },
 "qld-r2-v-0044": {
 "kind": "lead",
-"lat": -27.072,
-"lon": 152.9537,
+"lat": -27.0708,
+"lon": 152.953,
 "place": "Caboolture, QLD"
 },
 "qld-r2-v-0045": {
 "kind": "lead",
-"lat": -27.072,
-"lon": 152.9537,
+"lat": -27.0708,
+"lon": 152.953,
 "place": "Caboolture, QLD"
 },
 "qld-r2-v-0046": {
@@ -8977,20 +10315,14 @@
 },
 "qld-r2-v-0048": {
 "kind": "lead",
-"lat": -27.0149,
-"lon": 153.1446,
+"lat": -27.029,
+"lon": 153.1485,
 "place": "Bribie Island, QLD"
-},
-"qld-r2-v-0049": {
-"kind": "lead",
-"lat": -27.1175,
-"lon": 152.9463,
-"place": "Morayfield, QLD"
 },
 "qld-r2-v-0050": {
 "kind": "lead",
-"lat": -27.2225,
-"lon": 153.0136,
+"lat": -27.2228,
+"lon": 153.0134,
 "place": "North Lakes, QLD"
 },
 "qld-r2-v-0054": {
@@ -9041,21 +10373,15 @@
 "lon": 153.0307,
 "place": "Windsor, QLD"
 },
-"qld-r2-v-0083": {
-"kind": "lead",
-"lat": -27.6196,
-"lon": 152.7601,
-"place": "Ipswich, QLD"
-},
 "qld-r2-v-0084": {
 "kind": "lead",
-"lat": -27.6196,
+"lat": -27.6194,
 "lon": 152.7601,
 "place": "Ipswich, QLD"
 },
 "qld-r2-v-0085": {
 "kind": "lead",
-"lat": -27.6196,
+"lat": -27.6194,
 "lon": 152.7601,
 "place": "Ipswich, QLD"
 },
@@ -9106,12 +10432,6 @@
 "lat": -27.6329,
 "lon": 152.7405,
 "place": "One Mile, QLD"
-},
-"qld-r2-v-0094": {
-"kind": "lead",
-"lat": -27.6392,
-"lon": 152.7766,
-"place": "Raceview, QLD"
 },
 "qld-r2-v-0096": {
 "kind": "lead",
@@ -9167,42 +10487,6 @@
 "lon": 153.4008,
 "place": "Dunwich, QLD"
 },
-"qld-r2-v-0109": {
-"kind": "lead",
-"lat": -27.9717,
-"lon": 153.4072,
-"place": "Southport, QLD"
-},
-"qld-r2-v-0110": {
-"kind": "lead",
-"lat": -27.9717,
-"lon": 153.4072,
-"place": "Southport, QLD"
-},
-"qld-r2-v-0111": {
-"kind": "lead",
-"lat": -27.9717,
-"lon": 153.4072,
-"place": "Southport, QLD"
-},
-"qld-r2-v-0112": {
-"kind": "lead",
-"lat": -27.9717,
-"lon": 153.4072,
-"place": "Southport, QLD"
-},
-"qld-r2-v-0113": {
-"kind": "lead",
-"lat": -27.9717,
-"lon": 153.4072,
-"place": "Southport, QLD"
-},
-"qld-r2-v-0114": {
-"kind": "lead",
-"lat": -27.9717,
-"lon": 153.4072,
-"place": "Southport, QLD"
-},
 "qld-r2-v-0115": {
 "kind": "lead",
 "lat": -27.9461,
@@ -9227,25 +10511,7 @@
 "lon": 143.0257,
 "place": "Burleigh, QLD"
 },
-"qld-r2-v-0119": {
-"kind": "lead",
-"lat": -28.1151,
-"lon": 153.4659,
-"place": "Palm Beach, QLD"
-},
 "qld-r2-v-0120": {
-"kind": "lead",
-"lat": -28.1687,
-"lon": 153.5352,
-"place": "Coolangatta, QLD"
-},
-"qld-r2-v-0121": {
-"kind": "lead",
-"lat": -28.1687,
-"lon": 153.5352,
-"place": "Coolangatta, QLD"
-},
-"qld-r2-v-0122": {
 "kind": "lead",
 "lat": -28.1687,
 "lon": 153.5352,
@@ -9259,13 +10525,13 @@
 },
 "qld-r2-v-0124": {
 "kind": "lead",
-"lat": -28.0486,
-"lon": 153.4365,
+"lat": -28.048,
+"lon": 153.4364,
 "place": "Mermaid Beach, QLD"
 },
 "qld-r2-v-0125": {
 "kind": "lead",
-"lat": -28.0027,
+"lat": -28.0025,
 "lon": 153.4275,
 "place": "Surfers Paradise, QLD"
 },
@@ -9277,14 +10543,14 @@
 },
 "qld-r2-v-0127": {
 "kind": "lead",
-"lat": -28.0721,
-"lon": 153.3952,
+"lat": -28.0724,
+"lon": 153.3945,
 "place": "Robina, QLD"
 },
 "qld-r2-v-0128": {
 "kind": "lead",
-"lat": -27.9376,
-"lon": 153.4075,
+"lat": -27.9342,
+"lon": 153.4015,
 "place": "Biggera Waters, QLD"
 },
 "qld-r2-v-0129": {
@@ -9389,12 +10655,6 @@
 "lon": 153.1311,
 "place": "Caloundra, QLD"
 },
-"qld-r2-v-0150": {
-"kind": "lead",
-"lat": -26.8036,
-"lon": 153.1311,
-"place": "Caloundra, QLD"
-},
 "qld-r2-v-0151": {
 "kind": "lead",
 "lat": -26.8036,
@@ -9409,8 +10669,8 @@
 },
 "qld-r2-v-0153": {
 "kind": "lead",
-"lat": -26.4672,
-"lon": 152.9546,
+"lat": -26.4678,
+"lon": 152.9544,
 "place": "Eumundi, QLD"
 },
 "qld-r2-v-0154": {
@@ -9473,12 +10733,6 @@
 "lon": 152.0285,
 "place": "Warwick, QLD"
 },
-"qld-r2-v-0169": {
-"kind": "lead",
-"lat": -28.6565,
-"lon": 151.9346,
-"place": "Stanthorpe, QLD"
-},
 "qld-r2-v-0170": {
 "kind": "lead",
 "lat": -26.2397,
@@ -9493,8 +10747,8 @@
 },
 "qld-r2-v-0172": {
 "kind": "lead",
-"lat": -26.538,
-"lon": 151.8425,
+"lat": -26.5379,
+"lon": 151.8427,
 "place": "Kingaroy, QLD"
 },
 "qld-r2-v-0173": {
@@ -9502,18 +10756,6 @@
 "lat": -26.3173,
 "lon": 151.8695,
 "place": "Wondai, QLD"
-},
-"qld-r2-v-0174": {
-"kind": "lead",
-"lat": -26.6599,
-"lon": 150.1874,
-"place": "Miles, QLD"
-},
-"qld-r2-v-0175": {
-"kind": "lead",
-"lat": -26.6747,
-"lon": 151.9949,
-"place": "Nanango, QLD"
 },
 "qld-r2-v-0176": {
 "kind": "lead",
@@ -9637,8 +10879,8 @@
 },
 "qld-r2-v-0198": {
 "kind": "lead",
-"lat": -25.2894,
-"lon": 152.8288,
+"lat": -25.2885,
+"lon": 152.7991,
 "place": "Hervey Bay, QLD"
 },
 "qld-r2-v-0200": {
@@ -9653,19 +10895,7 @@
 "lon": 150.506,
 "place": "Rockhampton, QLD"
 },
-"qld-r2-v-0202": {
-"kind": "lead",
-"lat": -23.3803,
-"lon": 150.506,
-"place": "Rockhampton, QLD"
-},
 "qld-r2-v-0203": {
-"kind": "lead",
-"lat": -23.3803,
-"lon": 150.506,
-"place": "Rockhampton, QLD"
-},
-"qld-r2-v-0204": {
 "kind": "lead",
 "lat": -23.3803,
 "lon": 150.506,
@@ -9696,12 +10926,6 @@
 "place": "Rockhampton, QLD"
 },
 "qld-r2-v-0209": {
-"kind": "lead",
-"lat": -23.3803,
-"lon": 150.506,
-"place": "Rockhampton, QLD"
-},
-"qld-r2-v-0210": {
 "kind": "lead",
 "lat": -23.3803,
 "lon": 150.506,
@@ -9749,18 +10973,6 @@
 "lon": 151.2577,
 "place": "Gladstone, QLD"
 },
-"qld-r2-v-0218": {
-"kind": "lead",
-"lat": -23.8485,
-"lon": 151.2577,
-"place": "Gladstone, QLD"
-},
-"qld-r2-v-0219": {
-"kind": "lead",
-"lat": -23.8485,
-"lon": 151.2577,
-"place": "Gladstone, QLD"
-},
 "qld-r2-v-0220": {
 "kind": "lead",
 "lat": -23.8485,
@@ -9779,19 +10991,7 @@
 "lon": 151.2577,
 "place": "Gladstone, QLD"
 },
-"qld-r2-v-0223": {
-"kind": "lead",
-"lat": -23.8485,
-"lon": 151.2577,
-"place": "Gladstone, QLD"
-},
 "qld-r2-v-0224": {
-"kind": "lead",
-"lat": -23.8485,
-"lon": 151.2577,
-"place": "Gladstone, QLD"
-},
-"qld-r2-v-0225": {
 "kind": "lead",
 "lat": -23.8485,
 "lon": 151.2577,
@@ -9803,22 +11003,16 @@
 "lon": 150.5151,
 "place": "Biloela, QLD"
 },
-"qld-r2-v-0227": {
-"kind": "lead",
-"lat": -23.529,
-"lon": 148.1601,
-"place": "Emerald, QLD"
-},
 "qld-r2-v-0228": {
 "kind": "lead",
-"lat": -23.529,
-"lon": 148.1601,
+"lat": -23.5296,
+"lon": 148.1597,
 "place": "Emerald, QLD"
 },
 "qld-r2-v-0229": {
 "kind": "lead",
-"lat": -23.529,
-"lon": 148.1601,
+"lat": -23.5296,
+"lon": 148.1597,
 "place": "Emerald, QLD"
 },
 "qld-r2-v-0230": {
@@ -9869,40 +11063,16 @@
 "lon": 149.175,
 "place": "Mackay, QLD"
 },
-"qld-r2-v-0238": {
-"kind": "lead",
-"lat": -21.1491,
-"lon": 149.175,
-"place": "Mackay, QLD"
-},
-"qld-r2-v-0239": {
-"kind": "lead",
-"lat": -21.1214,
-"lon": 149.1807,
-"place": "North Mackay, QLD"
-},
 "qld-r2-v-0240": {
 "kind": "lead",
 "lat": -21.0945,
 "lon": 149.1842,
 "place": "Andergrove, QLD"
 },
-"qld-r2-v-0242": {
-"kind": "lead",
-"lat": -20.0175,
-"lon": 148.2282,
-"place": "Bowen, QLD"
-},
-"qld-r2-v-0243": {
-"kind": "lead",
-"lat": -20.0175,
-"lon": 148.2282,
-"place": "Bowen, QLD"
-},
 "qld-r2-v-0244": {
 "kind": "lead",
 "lat": -20.0175,
-"lon": 148.2282,
+"lon": 148.2284,
 "place": "Bowen, QLD"
 },
 "qld-r2-v-0245": {
@@ -9931,8 +11101,8 @@
 },
 "qld-r2-v-0249": {
 "kind": "lead",
-"lat": -22.0024,
-"lon": 148.0524,
+"lat": -22.0022,
+"lon": 148.0516,
 "place": "Moranbah, QLD"
 },
 "qld-r2-v-0250": {
@@ -9940,12 +11110,6 @@
 "lat": -21.6909,
 "lon": 148.7003,
 "place": "Nebo, QLD"
-},
-"qld-r2-v-0251": {
-"kind": "lead",
-"lat": -19.2664,
-"lon": 146.8057,
-"place": "Townsville, QLD"
 },
 "qld-r2-v-0252": {
 "kind": "lead",
@@ -9983,37 +11147,13 @@
 "lon": 146.8057,
 "place": "Townsville, QLD"
 },
-"qld-r2-v-0258": {
-"kind": "lead",
-"lat": -19.2664,
-"lon": 146.8057,
-"place": "Townsville, QLD"
-},
 "qld-r2-v-0259": {
 "kind": "lead",
 "lat": -19.2664,
 "lon": 146.8057,
 "place": "Townsville, QLD"
 },
-"qld-r2-v-0260": {
-"kind": "lead",
-"lat": -19.2664,
-"lon": 146.8057,
-"place": "Townsville, QLD"
-},
-"qld-r2-v-0261": {
-"kind": "lead",
-"lat": -19.2664,
-"lon": 146.8057,
-"place": "Townsville, QLD"
-},
 "qld-r2-v-0262": {
-"kind": "lead",
-"lat": -19.2664,
-"lon": 146.8057,
-"place": "Townsville, QLD"
-},
-"qld-r2-v-0263": {
 "kind": "lead",
 "lat": -19.2664,
 "lon": 146.8057,
@@ -10085,19 +11225,7 @@
 "lon": 146.8057,
 "place": "Townsville, QLD"
 },
-"qld-r2-v-0275": {
-"kind": "lead",
-"lat": -19.2664,
-"lon": 146.8057,
-"place": "Townsville, QLD"
-},
 "qld-r2-v-0276": {
-"kind": "lead",
-"lat": -19.2664,
-"lon": 146.8057,
-"place": "Townsville, QLD"
-},
-"qld-r2-v-0277": {
 "kind": "lead",
 "lat": -19.2664,
 "lon": 146.8057,
@@ -10114,30 +11242,6 @@
 "lat": -19.2664,
 "lon": 146.8057,
 "place": "Townsville, QLD"
-},
-"qld-r2-v-0280": {
-"kind": "lead",
-"lat": -20.0767,
-"lon": 146.2635,
-"place": "Charters Towers, QLD"
-},
-"qld-r2-v-0281": {
-"kind": "lead",
-"lat": -20.0767,
-"lon": 146.2635,
-"place": "Charters Towers, QLD"
-},
-"qld-r2-v-0282": {
-"kind": "lead",
-"lat": -20.0767,
-"lon": 146.2635,
-"place": "Charters Towers, QLD"
-},
-"qld-r2-v-0283": {
-"kind": "lead",
-"lat": -20.0767,
-"lon": 146.2635,
-"place": "Charters Towers, QLD"
 },
 "qld-r2-v-0285": {
 "kind": "lead",
@@ -10175,94 +11279,64 @@
 "lon": 147.4086,
 "place": "Ayr, QLD"
 },
-"qld-r2-v-0291": {
-"kind": "lead",
-"lat": -19.1551,
-"lon": 146.8485,
-"place": "Magnetic Island, QLD"
-},
 "qld-r2-v-0292": {
 "kind": "lead",
-"lat": -16.923,
-"lon": 145.7663,
+"lat": -16.9233,
+"lon": 145.7662,
 "place": "Cairns, QLD"
 },
 "qld-r2-v-0293": {
 "kind": "lead",
-"lat": -16.923,
-"lon": 145.7663,
+"lat": -16.9233,
+"lon": 145.7662,
 "place": "Cairns, QLD"
 },
 "qld-r2-v-0294": {
 "kind": "lead",
-"lat": -16.923,
-"lon": 145.7663,
+"lat": -16.9233,
+"lon": 145.7662,
 "place": "Cairns, QLD"
 },
 "qld-r2-v-0295": {
 "kind": "lead",
-"lat": -16.923,
-"lon": 145.7663,
-"place": "Cairns, QLD"
-},
-"qld-r2-v-0296": {
-"kind": "lead",
-"lat": -16.923,
-"lon": 145.7663,
-"place": "Cairns, QLD"
-},
-"qld-r2-v-0297": {
-"kind": "lead",
-"lat": -16.923,
-"lon": 145.7663,
+"lat": -16.9233,
+"lon": 145.7662,
 "place": "Cairns, QLD"
 },
 "qld-r2-v-0298": {
 "kind": "lead",
-"lat": -16.923,
-"lon": 145.7663,
+"lat": -16.9233,
+"lon": 145.7662,
 "place": "Cairns, QLD"
-},
-"qld-r2-v-0299": {
-"kind": "lead",
-"lat": -16.923,
-"lon": 145.7663,
-"place": "Cairns, QLD"
-},
-"qld-r2-v-0301": {
-"kind": "lead",
-"lat": -17.0024,
-"lon": 145.4296,
-"place": "Mareeba, QLD"
 },
 "qld-r2-v-0302": {
 "kind": "lead",
-"lat": -17.0024,
-"lon": 145.4296,
+"lat": -17.0023,
+"lon": 145.4298,
 "place": "Mareeba, QLD"
 },
 "qld-r2-v-0303": {
 "kind": "lead",
-"lat": -17.0024,
-"lon": 145.4296,
+"lat": -17.0023,
+"lon": 145.4298,
 "place": "Mareeba, QLD"
 },
 "qld-r2-v-0304": {
 "kind": "lead",
-"lat": -17.0024,
-"lon": 145.4296,
+"lat": -17.0023,
+"lon": 145.4298,
 "place": "Mareeba, QLD"
 },
 "qld-r2-v-0305": {
 "kind": "lead",
-"lat": -17.0024,
-"lon": 145.4296,
+"lat": -17.0023,
+"lon": 145.4298,
 "place": "Mareeba, QLD"
 },
 "qld-r2-v-0306": {
 "kind": "lead",
-"lat": -17.0024,
-"lon": 145.4296,
+"lat": -17.0023,
+"lon": 145.4298,
 "place": "Mareeba, QLD"
 },
 "qld-r2-v-0307": {
@@ -10290,12 +11364,6 @@
 "place": "Babinda, QLD"
 },
 "qld-r2-v-0311": {
-"kind": "lead",
-"lat": -17.3422,
-"lon": 145.9216,
-"place": "Babinda, QLD"
-},
-"qld-r2-v-0312": {
 "kind": "lead",
 "lat": -17.3422,
 "lon": 145.9216,
@@ -10345,14 +11413,14 @@
 },
 "qld-r2-v-0320": {
 "kind": "lead",
-"lat": -10.5809,
-"lon": 142.2232,
+"lat": -10.5811,
+"lon": 142.2206,
 "place": "Thursday Island, QLD"
 },
 "qld-r2-v-0321": {
 "kind": "lead",
-"lat": -10.5809,
-"lon": 142.2232,
+"lat": -10.5811,
+"lon": 142.2206,
 "place": "Thursday Island, QLD"
 },
 "qld-r2-v-0322": {
@@ -10363,32 +11431,20 @@
 },
 "qld-r2-v-0323": {
 "kind": "lead",
-"lat": -22.3853,
-"lon": 143.0408,
-"place": "Winton, QLD"
-},
-"qld-r2-v-0324": {
-"kind": "lead",
-"lat": -22.3853,
+"lat": -22.3852,
 "lon": 143.0408,
 "place": "Winton, QLD"
 },
 "qld-r2-v-0325": {
 "kind": "lead",
-"lat": -22.3853,
+"lat": -22.3852,
 "lon": 143.0408,
 "place": "Winton, QLD"
 },
-"qld-r2-v-0326": {
-"kind": "lead",
-"lat": -23.4391,
-"lon": 144.2524,
-"place": "Longreach, QLD"
-},
 "qld-r2-v-0327": {
 "kind": "lead",
-"lat": -23.4391,
-"lon": 144.2524,
+"lat": -23.4395,
+"lon": 144.221,
 "place": "Longreach, QLD"
 },
 "qld-r2-v-0328": {
@@ -10397,16 +11453,10 @@
 "lon": 145.2416,
 "place": "Aramac, QLD"
 },
-"qld-r2-v-0329": {
-"kind": "lead",
-"lat": -23.6019,
-"lon": 146.1266,
-"place": "Jericho, QLD"
-},
 "qld-r2-v-0330": {
 "kind": "lead",
-"lat": -23.6019,
-"lon": 146.1266,
+"lat": -23.5813,
+"lon": 146.1212,
 "place": "Jericho, QLD"
 },
 "qld-r2-v-0331": {
@@ -10441,33 +11491,15 @@
 },
 "qld-r2-v-0336": {
 "kind": "lead",
-"lat": -20.7219,
-"lon": 139.4894,
+"lat": -20.7109,
+"lon": 139.4929,
 "place": "Mount Isa, QLD"
 },
 "qld-r2-v-0337": {
 "kind": "lead",
-"lat": -20.7219,
-"lon": 139.4894,
+"lat": -20.7109,
+"lon": 139.4929,
 "place": "Mount Isa, QLD"
-},
-"qld-r2-v-0338": {
-"kind": "lead",
-"lat": -20.7219,
-"lon": 139.4894,
-"place": "Mount Isa, QLD"
-},
-"qld-r2-v-0339": {
-"kind": "lead",
-"lat": -20.7219,
-"lon": 139.4894,
-"place": "Mount Isa, QLD"
-},
-"qld-r2-v-0340": {
-"kind": "lead",
-"lat": -20.699,
-"lon": 140.5043,
-"place": "Cloncurry, QLD"
 },
 "qld-r2-v-0341": {
 "kind": "lead",
@@ -10501,8 +11533,8 @@
 },
 "qld-r2-v-0346": {
 "kind": "lead",
-"lat": -27.4737,
-"lon": 153.0169,
+"lat": -27.4755,
+"lon": 153.0174,
 "place": "South Brisbane, QLD"
 },
 "sa-r-0005": {

@@ -26,3 +26,14 @@ for p in glob.glob("**/*.html", recursive=True):
     if t != s:
         open(p, "w", encoding="utf-8").write(t); n += 1
 print(f"map files stamped v={v}; {n} pages updated")
+
+# the site script and stylesheet: each stamped with a fingerprint of its own contents
+for f, pat in (("assets/app.js", r"(app\.js)\?v=[0-9a-z]+"), ("assets/styles.css", r"(styles\.css)\?v=[0-9a-z]+")):
+    fv = hashlib.sha256(open(f, "rb").read()).hexdigest()[:10]
+    n = 0
+    for p_ in glob.glob("**/*.html", recursive=True):
+        s_ = open(p_, encoding="utf-8").read()
+        t_ = re.sub(pat, rf"\1?v={fv}", s_)
+        if t_ != s_:
+            open(p_, "w", encoding="utf-8").write(t_); n += 1
+    print(f"{f} stamped v={fv}; {n} pages updated")
