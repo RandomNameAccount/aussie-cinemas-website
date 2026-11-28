@@ -130,6 +130,7 @@ for f in os.listdir("leads"):
 # merged leads: keep their old addresses working (assets/data/lead-redirects.json, old id -> new id)
 REDIRECTS = json.load(open("assets/data/lead-redirects.json", encoding="utf-8")) if os.path.exists("assets/data/lead-redirects.json") else {}
 for old, new in REDIRECTS.items():
+    new = new[:-5] if new.endswith(".html") else new
     with open(f"leads/{old}.html", "w", encoding="utf-8") as f:
         f.write(f'<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex">'
                 f'<link rel="canonical" href="{new}.html"><meta http-equiv="refresh" content="0; url={new}.html"></head>'

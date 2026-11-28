@@ -72,3 +72,9 @@ Searchable by name, former name, suburb, postcode and region; region filter with
 ## Update, 28 November 2026: CAARP NSW venue pages added
 
 236 of 251 CAARP NSW venue pages collected (15 did not respond and can be retried). NSW expansion now **597** new leads (two pairs merged using CAARP's recorded name changes: Windsor Theatre/Canterbury Cinema, Canterbury; Stanmore Odeon/Odeon, Stanmore; their old pages redirect to the merged entries). Coverage: opening dates 145, closing dates 94, capacity 325. Proposed levels: B 71, C 495, D 27, E 4. Updated NSW total on the site: 691. Tests 26/26, integrity 17/17.
+
+## Update, 28 November 2026 (evening): NSW State Heritage Inventory added
+
+Source: NSW State Heritage Inventory, advanced search by item category Cinema, Drive In Cinema and Theatre: 133 heritage-listed places (20 State Heritage Register, 113 local listings). Licence CC BY 4.0, © State Government of NSW and Heritage NSW; names, addresses, council and listing only. Live-theatre venues with no sign of film exhibition (Ensemble, Roslyn Packer, The Independent, Federation Hall) and non-cinema buildings were left out.
+
+Result: **625** NSW expansion leads (35 new, mostly regional and Hunter: Cessnock Regent, Muswellbrook, Bowral Empire, Griffith Lyceum, Orange Strand, Kyogle Roxy, Sawtell Cinema, Woonona Vista, Long Jetty and New Lambton Savoy and others). 79 leads now carry a heritage listing; level B rose to 138. Matching also improved (same register number; same street address across suburb names such as Granville/South Granville and Haymarket/Sydney), which merged 9 NSW and 11 Victorian duplicates; their old pages redirect to the right record (`assets/data/lead-redirects.json`). NSW total on the site: 719. Regions: Newcastle and Hunter Valley now 31, Regional and rural NSW 146. Tests 26/26, integrity 17/17.

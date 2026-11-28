@@ -1,11 +1,13 @@
 kind,a,a_name,b,b_name,locality,reason
 merged source rows,caarp:202,Petersham Picture Show,ct:32255,Odeon Petersham,2049,"same street number, street name spelt differently"
+merged source rows,caarp:202,Petersham Picture Show,vhd:SHI-128,Vaudeville Theatre,2049,"same street number, street name spelt differently"
 merged source rows,caarp:262,Summer Hill Theatre,ct:35289,Summer Hill Theatre,2130,same street address
 merged source rows,caarp:714,Empire,ct:40784,Empire Theatre,2019,same street and name
 merged source rows,caarp:727,Olympia/West's Olympia/Odeon/Mandala/Academy,ct:1281,Academy Twin Cinemas,2021,same street address
 merged source rows,caarp:786,Five Ways,ct:43191,Five Ways Picture Palace,2021,"same street, nearby number, same name"
 merged source rows,ct:32283,Hoyts Entertainment Quarter,ct:61057,Outdoor Bed Cinema,2021,same street address
 merged source rows,caarp:731,Metro,ct:11400,Metro King's Cross,2011,same street address
+merged source rows,caarp:731,Metro,vhd:SHI-90,Metro,2011,"same street, nearby number, same name"
 merged source rows,caarp:739,Annandale,ct:39513,Annandale Royal Theatre,2038,"same street number, street name spelt differently"
 merged source rows,caarp:1438,Kings,ct:35288,Ashfield Kings Theatre,2131,same street and name
 merged source rows,caarp:742,Hoyts Civic,ct:37774,Hoyts Civic Theatre,2144,same name and locality (no address to compare)
@@ -18,6 +20,9 @@ merged source rows,caarp:748,Palatial,b01:FCA-NSW-D01-009,Palatial Cinema,burwoo
 merged source rows,ct:38062,Hoyts Astor Burwood,b01:FCA-NSW-D01-008,Astor Cinema,burwood,same name and locality (no address to compare)
 merged source rows,caarp:749,Carlton Theatre,ct:40473,Odeon Carlton,2218,same street address
 merged source rows,caarp:750,Hoyts Arcadia,ct:35299,Hoyts Arcadia Theatre,2057,same street and name
+merged source rows,caarp:2133,Ritz,ct:22329,Ritz Cinema,2031,same street address
+merged source rows,caarp:2133,Ritz,vhd:SHI-103,Ritz Cinema,2031,same street address
+merged source rows,ct:37776,Clovelly Kings Theatre,vhd:SHI-43,Clovelly RSL and Air Force Club,2031,same street address
 merged source rows,caarp:753,Ritz,ct:32290,Hoyts Ritz Concord Central,2137,same street address
 merged source rows,caarp:753,Ritz,b01:FCA-NSW-D01-010,Ritz Cinema,concord,same name and locality (no address to compare)
 merged source rows,caarp:754,Boomerang,ct:40504,Boomerang Theatre,2034,same name and locality (no address to compare)
@@ -46,23 +51,31 @@ merged source rows,caarp:1136,Majestic,ct:41276,Elizabethan Theatre,2042,same st
 merged source rows,caarp:785,Northbridge Theatre,ct:48976,Northbridge Theatre,2063,same street and name
 merged source rows,caarp:788,Roxy,b01:FCA-NSW-D01-039,Roxy Cinema,parramatta,same name and locality (no address to compare)
 merged source rows,caarp:2197,Astra Theatre,b01:FCA-NSW-D01-037,Astra Cinema,parramatta,same name and locality (no address to compare)
+merged source rows,b01:FCA-NSW-D01-038,Civic Theatre,vhd:SHI-39,Civic Arcade,parramatta,same name and locality (no address to compare)
+merged source rows,b01:FCA-NSW-D01-039,Roxy Cinema,vhd:SHI-108,Roxy Cinema,parramatta,same name and locality (no address to compare)
 merged source rows,caarp:793,Wintergarden,ct:1275,Wintergarden Theatre,2029,"same street, nearby number, same name"
 merged source rows,caarp:1443,Kings,ct:38261,Rose Bay North Kings Theatre,2029,same street and name
+merged source rows,ct:38261,Rose Bay North Kings Theatre,vhd:SHI-18,Building,2029,same street address
+merged source rows,ct:38261,Rose Bay North Kings Theatre,vhd:SHI-28,Building,2029,same street address
 merged source rows,caarp:796,Stanmore,ct:44004,Stanmore Odeon,2048,same street and name
 merged source rows,ct:35281,Hoyts Melba Strathfield,b01:FCA-NSW-D01-041,Melba Cinema,strathfield,same name and locality (no address to compare)
 merged source rows,caarp:799,Royal,ct:37537,Royal Theatre,2068,same name and locality (no address to compare)
 merged source rows,caarp:803,Empress,ct:37927,Rapallo Theatre,2000,"same street, nearby number, same name"
 merged source rows,caarp:806,Regent,ct:6594,Regent Theatre,2000,same street address
 merged source rows,caarp:838,Capitol,ct:1284,Capitol Theatre,2000,same street address
+merged source rows,caarp:838,Capitol,vhd:SHR-00391,Capitol Theatre,2000,"same street, nearby number, same name"
+merged source rows,caarp:838,Capitol,vhd:SHI-30,Capitol Theatre,2000,"same street, nearby number, same name"
 merged source rows,caarp:839,Haymarket,ct:37763,Barclay Theatre,2000,same street and name
 merged source rows,caarp:841,Grand,ct:40440,Liberty Theatre,2000,same street and name
 merged source rows,caarp:842,Lyceum,ct:37916,Lyceum Theatre,2000,same street and name
 merged source rows,caarp:843,Lyric,ct:37767,Forum Theatre,2000,same street and name
 merged source rows,caarp:844,Mayfair,ct:34474,Mayfair Theatre,2000,same street and name
 merged source rows,caarp:845,Atheneum Hall,ct:7065,Plaza Theatre,2000,same street and name
+merged source rows,caarp:845,Atheneum Hall,vhd:SHI-65,Plaza Theatre Building,2000,same street and name
 merged source rows,caarp:846,Prince Edward,ct:4065,Prince Edward Theatre,2000,same street and name
 merged source rows,caarp:847,St James,ct:4510,St. James Theatre,2000,same street and name
 merged source rows,caarp:848,State Theatre,ct:1285,State Theatre,2000,same street and name
+merged source rows,caarp:848,State Theatre,vhd:SHI-117,State Theatre and former State Shopping Block,2000,same street and name
 merged source rows,caarp:850,Crystal Palace,ct:7071,Century Theatre,2000,same street and name
 merged source rows,caarp:852,Globe,ct:40430,Globe Newsreel Theatre,2000,same street and name
 merged source rows,caarp:854,Empire,ct:38094,Her Majesty's Theatre,2000,same street and name
@@ -79,6 +92,7 @@ merged source rows,caarp:2185,Mandarin Cinema,ct:35344,Mandolin Cinema,2000,same
 merged source rows,caarp:2196,Ascot Theatre,ct:40246,Ascot Theatre,2000,"same street, nearby number, same name"
 merged source rows,caarp:2198,Australia Cinema,ct:63712,Australia Theatre,2000,same street address
 merged source rows,ct:1285,State Theatre,ct:40423,State Newsreel Theatrette,2000,same street address
+merged source rows,ct:58028,Sydney Opera House,vhd:SHI-122,Sydney Opera House,2000,same name and locality (no address to compare)
 merged source rows,ct:32254,Greater Union Pitt Centre,ct:40440,Liberty Theatre,2000,same street address
 merged source rows,ct:44071,Paramount Theatre,ct:37927,Rapallo Theatre,2000,same street address
 merged source rows,caarp:858,Australian Picture Palace,b01:FCA-NSW-D01-047,Park,sydney,same name and locality (no address to compare)
@@ -86,12 +100,18 @@ merged source rows,ct:40254,Palace Theatre,b01:FCA-NSW-D01-046,Palace Theatre,sy
 merged source rows,ct:6594,Regent Theatre,b01:FCA-NSW-D01-048,Regent Theatre,sydney,same name and locality (no address to compare)
 merged source rows,ct:40432,Wynyard Newsreel Theatre,b01:FCA-NSW-D01-060,Wynyard Newsreel Theatre,sydney,same name and locality (no address to compare)
 merged source rows,caarp:807,Capitol,ct:32387,Capitol Theatre,2650,same street and name
+merged source rows,ct:32385,Plaza Twin Cinema,vhd:SHI-97,Plaza Theatre,2650,same street address
 merged source rows,caarp:807,Capitol,b01:FCA-NSW-D01-050,Capitol Theatre,wagga wagga,same name and locality (no address to compare)
 merged source rows,ct:32385,Plaza Twin Cinema,b01:FCA-NSW-D01-051,Plaza Cinema,wagga wagga,same name and locality (no address to compare)
 merged source rows,ct:53378,Sturt Drive-In,b01:FCA-NSW-D01-073,Sturt Drive-in,wagga wagga,drive-in with the same name in the same locality
 merged source rows,caarp:875,Hoyts Enmore,ct:32315,Enmore Theatre,enmore,same name and locality (no address to compare)
 merged source rows,caarp:876,Marina,ct:32359,Rosebery Cinema,2018,"same street number, street name spelt differently"
+merged source rows,caarp:876,Marina,vhd:SHI-89,Marina Theatre,2018,"same street number, street name spelt differently"
 merged source rows,caarp:878,Chelsea,ct:35322,Atlas Theatre,2206,same street address
+merged source rows,caarp:879,Lyric,vhd:SHI-61,Masonic Hall and former Lyrique Theatre,2300,same street address
+merged source rows,ct:32257,Civic Theatre,vhd:SHR-01883,Civic Theatre,2300,"same street, nearby number, same name"
+merged source rows,ct:32257,Civic Theatre,vhd:SHI-41,Civic Theatre,2300,"same street, nearby number, same name"
+merged source rows,ct:13949,Victoria Theatre,vhd:SHI-129,Victoria Theatre,2300,same street address
 merged source rows,ct:32257,Civic Theatre,b01:FCA-NSW-D01-034,Civic Theatre,newcastle,same name and locality (no address to compare)
 merged source rows,ct:68084,Strand Theatre,b01:FCA-NSW-D01-074,Strand Theatre,newcastle,same name and locality (no address to compare)
 merged source rows,ct:1512,Theatre Royal,b01:FCA-NSW-D01-035,Royal Cinema,newcastle,same name and locality (no address to compare)
@@ -99,29 +119,53 @@ merged source rows,ct:13949,Victoria Theatre,b01:FCA-NSW-D01-036,Victoria Cinema
 merged source rows,caarp:880,Regent,ct:39567,Hoyts Bankstown,2200,same name and locality (no address to compare)
 merged source rows,caarp:2176,Civic Theatre,b01:FCA-NSW-D01-003,Civic Theatre,bankstown,same name and locality (no address to compare)
 merged source rows,caarp:881,Regent,ct:26994,Regent Cinemas,2640,same street address
+merged source rows,caarp:881,Regent,vhd:SHI-37,Cinema Centre,2640,same street address
+merged source rows,ct:71781,Capitol Theatre,vhd:SHI-70,Theatre Royal,2350,same street address
+merged source rows,caarp:1157,De-Luxe Olympia,vhd:SHI-93,Olympia Theatre,2632,same street and name
 merged source rows,caarp:1195,Sussex Cinema,ct:63945,Inlet Cinema,2540,same street and name
+merged source rows,ct:63945,Inlet Cinema,vhd:SHI-98,Post-war fibre cement Community Hall / Sussex Inlet Picture Theatre,2540,same street address
 merged source rows,caarp:1180,Crown Theatre,ct:52925,West's Theatre,2541,same street and name
 merged source rows,caarp:1181,Roxy Theatre,ct:41680,Roxy Theatre,2541,same street address
+merged source rows,caarp:1181,Roxy Theatre,vhd:SHI-13,"""Roxy Theatre""",2541,same street address
+merged source rows,caarp:1181,Roxy Theatre,vhd:SHI-23,"""Roxy Theatre""",2541,same street address
 merged source rows,caarp:1182,Southline Drive-in Theatre/Starline Drive-in,ct:61023,Starline Drive-In,2541,drive-in with the same name in the same locality
 merged source rows,caarp:1178,West's Crown Theatre,b01:FCA-NSW-D01-065,West's Theatre,nowra,same name and locality (no address to compare)
+merged source rows,caarp:832,Crown Picture Palace,ct:55988,Crown Theatre,2500,same name and locality (no address to compare)
 merged source rows,caarp:1197,Wollongong Town Hall (Annex),ct:42149,Civic Theatre,2500,same name and locality (no address to compare)
 merged source rows,caarp:1199,Savoy Theatre,ct:43207,Savoy Theatre,2500,same street and name
 merged source rows,caarp:1200,Regent Theatre,ct:2894,Regent Theatre,2500,same street and name
+merged source rows,caarp:1200,Regent Theatre,vhd:SHR-01735,Regent Theatre,2500,same street and name
+merged source rows,caarp:1200,Regent Theatre,vhd:SHI-100,Regent Theatre,2500,same street and name
 merged source rows,caarp:1201,Greater Union Town,ct:32123,Event Cinemas Wollongong,2500,same street and name
 merged source rows,caarp:877,Whiteway,ct:55983,Whiteway Theatre,2505,same street and name
 merged source rows,caarp:877,Whiteway,b01:FCA-NSW-D01-062,Whiteway Theatre,port kembla,same name and locality (no address to compare)
 merged source rows,caarp:1193,Arcadia Twin Cinemas,ct:25933,Arcadia Twin Cinemas,2539,same street and name
 merged source rows,caarp:1191,Milton School of Arts,ct:28242,Milton Theatre,2538,same street and name
+merged source rows,ct:28242,Milton Theatre,vhd:SHI-78,Inter-war Rendered Masonry and Fibro Hall,2538,same street address
 merged source rows,caarp:1202,Odeon Theatre,ct:33616,Gala Cinema,2502,same street address
 merged source rows,caarp:2158,Hoyts 6 Cinecentre,ct:54376,Hoyts Warrawong,2502,same name and locality (no address to compare)
 merged source rows,caarp:1203,Empire Theatre,ct:20667,Empire Theatre,2508,same street and name
+merged source rows,ct:32282,Anita's Theatre,vhd:SHI-60,Kings Theatre,2515,same street address
+merged source rows,caarp:1221,Kings Theatre,vhd:SHI-19,Building Kings Cinema former,2550,same street and name
+merged source rows,caarp:1221,Kings Theatre,vhd:SHI-29,Building Kings Cinema former,2550,same street and name
 merged source rows,caarp:1234,Panoramic Drive-In,ct:53409,Panoramic Drive-In,2549,drive-in with the same name in the same locality
 merged source rows,caarp:2070,Castle,ct:37817,Hoyts Castle Theatre,2142,same street and name
+merged source rows,ct:25788,Crest Theatre,vhd:SHR-01664,Crest Theatre,2142,same street address
+merged source rows,ct:25788,Crest Theatre,vhd:SHI-51,Crest,2142,same street address
 merged source rows,caarp:2070,Castle,b01:FCA-NSW-D01-017,Castle Open Air Cinema,granville,same name and locality (no address to compare)
+merged source rows,caarp:804,Six Ways,ct:41065,Hoyts Bondi Beach Six Ways Theatre,2026,same name and locality (no address to compare)
+merged source rows,caarp:1247,Moruya Amusu Theatre,vhd:SHI-16,Amusu Theatre,2537,same street and name
+merged source rows,caarp:1247,Moruya Amusu Theatre,vhd:SHI-26,Amusu Theatre,2537,same street and name
 merged source rows,caarp:1446,Orpheum,ct:848,Hayden Orpheum Picture Palace,2090,same street and name
+merged source rows,caarp:1446,Orpheum,vhd:SHR-02087,Hayden Orpheum Picture Palace,2090,same street and name
+merged source rows,caarp:1446,Orpheum,vhd:SHI-75,Hayden Orpheum Picture Palace,2090,same street and name
 merged source rows,caarp:49,Johnsons,ct:56253,Silver City Cinema,2880,"same street, nearby number, same name"
+merged source rows,caarp:49,Johnsons,vhd:SHI-116,Silver City Cinema Complex,2880,same street address
+merged source rows,caarp:2040,Roxy Garden Theatre,ct:41710,Balmain Kings Theatre,2041,same street and name
 merged source rows,caarp:2060,Premier Theatre,ct:37908,Premier Theatre,2010,same street address
+merged source rows,caarp:2060,Premier Theatre,vhd:SHI-66,Premier Picture Theatre,2010,"same street, nearby number, same name"
 merged source rows,caarp:1386,Roxy,ct:15628,Roxy Community Theatre,2705,same street address
+merged source rows,caarp:1386,Roxy,vhd:SHI-109,Roxy Theatre,2705,same street address
 merged source rows,caarp:1386,Roxy,b01:FCA-NSW-D01-027,Roxy Cinema,leeton,same name and locality (no address to compare)
 merged source rows,caarp:2141,Strand Theatre,ct:55987,Strand Theatre,2518,same street and name
 merged source rows,caarp:2141,Strand Theatre,b01:FCA-NSW-D01-075,Strand Theatre,corrimal,same name and locality (no address to compare)
@@ -129,78 +173,127 @@ merged source rows,caarp:2152,Southline Drive-In Theatre,ct:53125,Southline Driv
 merged source rows,caarp:2157,Lakeline Drive-In Theatre,ct:53396,Lakeline Drive-In,2530,drive-in with the same name in the same locality
 merged source rows,caarp:2174,Canterbury Cinema,ct:32288,Windsor Theatre,2193,"same street, nearby number, same name"
 merged source rows,caarp:2177,Cronulla Theatre,ct:35269,Hoyts Cinemas Cronulla,2230,same street address
+merged source rows,caarp:2177,Cronulla Theatre,vhd:SHI-11,"""Cronulla Theatre""",2230,same street address
+merged source rows,caarp:2177,Cronulla Theatre,vhd:SHI-21,"""Cronulla Theatre""",2230,same street address
 merged source rows,caarp:2184,Kingsford Odeon Theatre,ct:41651,Kingsford Odeon,2032,same street address
 merged source rows,caarp:2193,Amusu Theatre,ct:39559,Amusu Theatre,2035,"same street, nearby number, same name"
 merged source rows,caarp:2197,Astra Theatre,ct:35319,Astra Theatre,2150,same name and locality (no address to compare)
 merged source rows,ct:35319,Astra Theatre,ct:62036,Greater Union Movies 3,2150,same street address
+merged source rows,ct:36470,Civic Theatre,vhd:SHI-39,Civic Arcade,2150,same street address
+merged source rows,ct:1286,Roxy Theatre,vhd:SHI-108,Roxy Cinema,2150,same street address
 merged source rows,caarp:2190,St James Theatre,ct:35270,Event Cinemas GU Film House Sydney,2209,"same street number, street name spelt differently"
+merged source rows,ct:15554,Amusu Theatre,vhd:SHR-01308,Amusu Theatre,2865,same street address
+merged source rows,ct:15554,Amusu Theatre,vhd:SHI-15,Amusu Theatre,2865,same street and name
+merged source rows,ct:15554,Amusu Theatre,vhd:SHI-25,Amusu Theatre,2865,same street and name
+merged source rows,ct:73061,Jetty Memorial Theatre,vhd:SHI-80,Jetty Memorial Theatre,2450,same street address
 merged source rows,ct:48700,Tasma Theatre,b01:FCA-NSW-D01-071,Tasma Theatre,coffs harbour,same name and locality (no address to compare)
+merged source rows,ct:63596,Chapel Theatre,vhd:SHI-31,Chapel Theatre,2370,same street and name
+merged source rows,ct:27124,Roxy Theatre,vhd:SHI-48,Commercial Building: Roxy Theatre,2370,same street and name
+merged source rows,ct:37899,Dungog Theatre,vhd:SHI-52,Dungog Picture Theatre,2420,same street address
+merged source rows,ct:41447,Regent Cinemas,vhd:SHI-99,Regent Cinema,2340,same street address
+merged source rows,ct:57349,Lilac City Cinema,vhd:SHI-86,Lilac City Cinema,2580,same street address
 merged source rows,ct:41659,Hoyts Goulburn,b01:FCA-NSW-D01-016,Ritz Cinema,goulburn,same name and locality (no address to compare)
+merged source rows,ct:56828,Majestic Cinemas,vhd:SHI-104,Ritz Theatre Complex,2444,same street and name
+merged source rows,ct:56828,Majestic Cinemas,vhd:SHI-105,Ritz Theatre Complex,2444,same street and name
+merged source rows,ct:14339,Montreal Community Theatre,vhd:SHR-01909,Montreal Community Theatre,2720,"same street, nearby number, same name"
+merged source rows,ct:14339,Montreal Community Theatre,vhd:SHI-91,Montreal Community Theatre,2720,same street address
 merged source rows,ct:53128,Village Orange Drive-In,b01:FCA-NSW-D01-068,Village Orange Drive-in,orange,drive-in with the same name in the same locality
 merged source rows,ct:51977,Westview Drive-In,b01:FCA-NSW-D01-064,Westview Drive-in,dubbo,drive-in with the same name in the same locality
+merged source rows,ct:14886,Regent Cinema,vhd:SHI-49,Commercial Premises former Regent Theatre,2484,"same street, nearby number, same name"
+merged source rows,ct:24531,Richmond Regent Twin Cinema,vhd:SHI-101,Regent Theatre,2753,same street address
+merged source rows,ct:22386,Roseville Cinemas,vhd:SHI-106,Roseville Cinema,2069,same street address
+merged source rows,ct:25930,Saraton Theatre,vhd:SHI-110,Saraton Theatre,2460,"same street, nearby number, same name"
+merged source rows,ct:41691,Savoy Theatre,vhd:SHI-113,Savoy Theatre,2305,same street address
 merged source rows,ct:66739,Tivoli Cinema,b01:FCA-NSW-D01-070,Tivoli Theatre,west wyalong,same name and locality (no address to compare)
 merged source rows,ct:60971,Westway Drive-In,b01:FCA-NSW-D01-063,Westway Drive-in,west wyalong,drive-in with the same name in the same locality
+merged source rows,ct:36461,Embassy Cinema,vhd:SHI-59,Embassy Theatre and interiors,2780,same street address
 merged source rows,ct:51952,Warriewood Skyline Drive-In,b01:FCA-NSW-D01-067,Skyline Drive-in,warriewood,drive-in with the same name in the same locality
+merged source rows,ct:32089,Rex Theatre,vhd:SHI-92,Old Rex Cinema,2646,"same street, nearby number, same name"
+merged source rows,ct:32289,Orion Theatre,vhd:SHI-77,Inter war theatre,2194,"same street, nearby number, same name"
 merged source rows,ct:63404,Suttons Broadway Picture Theatre,b01:FCA-NSW-D01-072,Suttons Broadway Picture Theatre,drummoyne,same name and locality (no address to compare)
+merged source rows,ct:49533,Civic Theatre,vhd:SHI-115,Scone Civic Theatre,2337,same street address
+merged source rows,ct:56827,Civic Theatre,vhd:SHI-10,"""Civic Theatre"", Theatre",2850,same street address
+merged source rows,ct:56827,Civic Theatre,vhd:SHI-20,"""Civic Theatre"", Theatre",2850,same street address
+merged source rows,ct:14054,Regent Theatre,vhd:SHR-02035,Regent Theatre,2850,"same street, nearby number, same name"
+merged source rows,ct:14054,Regent Theatre,vhd:SHI-12,"""Regent Theatre""",2850,"same street, nearby number, same name"
+merged source rows,ct:14054,Regent Theatre,vhd:SHI-22,"""Regent Theatre""",2850,"same street, nearby number, same name"
+merged source rows,ct:37890,Theatre Royal,vhd:SHI-126,Theatre Royal,2790,same street address
 merged source rows,ct:39536,Guildford Regent Theatre,b01:FCA-NSW-D01-021,Regent Cinema,guildford,same name and locality (no address to compare)
 merged source rows,ct:38056,Hoyts Crescent Fairfield,b01:FCA-NSW-D01-015,Crescent Cinema,fairfield,same name and locality (no address to compare)
 merged source rows,ct:32253,Manly Cinemas,ct:1277,Odeon Manly,2095,same street address
+merged source rows,ct:32269,Olympic Theatre,vhd:SHI-45,Commercial and residential building,2095,same street address
 merged source rows,ct:38104,Merrylands Hoyts Kinema,b01:FCA-NSW-D01-031,Kinema,merrylands,same name and locality (no address to compare)
+merged source rows,ct:1513,Hoyts Regent Theatre,vhd:SHI-67,Regent Picture Theatre,2296,same street address
 merged source rows,ct:1513,Hoyts Regent Theatre,b01:FCA-NSW-D01-024,Regent Cinema,islington,same name and locality (no address to compare)
+merged source rows,ct:39574,Hoyts Strand Theatre,vhd:SHI-121,Strand Theatre,2594,same street and name
 merged source rows,ct:39574,Hoyts Strand Theatre,b01:FCA-NSW-D01-052,Strand Cinema,young,same name and locality (no address to compare)
+merged source rows,ct:57352,Liberty Theatre,vhd:SHI-84,Liberty Theatre,2582,"same street, nearby number, same name"
+merged source rows,ct:69668,Majestic Theatre,vhd:SHI-88,Majestic Theatre,gloucester,same name and locality (no address to compare)
 merged source rows,ct:36440,New Rex Theatre,ct:37960,Village Cinema,2030,same street address
+merged source rows,ct:73502,Regal Cinema,vhd:SHI-124,The Regal Cinema,2287,same street address
+merged source rows,ct:56313,Plaza Theatre,vhd:SHI-64,Plaza Theatre,2700,same street and name
+merged source rows,ct:68096,Savoy Theatre,vhd:SHI-111,Savoy Picture Theatre,2295,same street address
 merged source rows,ct:53404,Skyline Drive-In,b01:FCA-NSW-D01-025,Skyline Drive-in,lambton,drive-in with the same name in the same locality
+merged source rows,ct:57547,Strand Theatre,vhd:SHI-119,Strand Cinema,2804,same street address
 merged source rows,ct:35289,Summer Hill Theatre,b01:FCA-NSW-D01-042,Grosvenor Cinema,summer hill,same name and locality (no address to compare)
+merged source rows,ct:25662,Valhalla Cinema,vhd:SHI-71,Valhalla Cinema and Shops,2037,same street address
 merged source rows,ct:53385,Victory Drive-In,b01:FCA-NSW-D01-069,Victory Drive-in,alstonville,drive-in with the same name in the same locality
+merged source rows,ct:37891,Victory Theatre,vhd:SHI-72,Victory Theatre and interiors,2785,same street address
+merged source rows,ct:39577,Western Monarch Theatre,vhd:SHI-130,Western Monarch Theatre,2827,same street address
 merged source rows,ct:39577,Western Monarch Theatre,b01:FCA-NSW-D01-056,Western Monarch Theatre,gilgandra,same name and locality (no address to compare)
 merged source rows,ct:49534,Woy Woy Cinema,b01:FCA-NSW-D01-061,Woy Woy Cinema,woy woy,same name and locality (no address to compare)
+merged source rows,b01:FCA-NSW-D01-020,Crest Cinema,vhd:SHR-01664,Crest Theatre,south granville,same name and locality (no address to compare)
+merged source rows,vhd:SHI-14,Adelonia Theatre,vhd:SHI-24,Adelonia Theatre,2729,same street address
+merged source rows,vhd:SHI-17,Bandbox Theatre,vhd:SHI-27,Bandbox Theatre,2440,same street address
 already on the website,record:lead:fca-nsw-d01-042,Grosvenor Cinema,CAARP:262; Cinema Treasures:35289; NSW discovery batch 01:FCA-NSW-D01-042,Grosvenor,Summer Hill,same name and locality
+already on the website,record:shr-02049,The Metro Theatre (formerly Minerva Theatre),CAARP:731; Cinema Treasures:11400; NSW State Heritage Inventory:SHI-90,Metro,Kings Cross,same name and locality
 already on the website,record:lead:fca-nsw-d01-002,Civic Theatre,CAARP:742; Cinema Treasures:37774; NSW discovery batch 01:FCA-NSW-D01-002,Hoyts Civic,Auburn,same name and locality
 already on the website,record:lead:fca-nsw-d01-009,Palatial Cinema,CAARP:748; NSW discovery batch 01:FCA-NSW-D01-009,Palatial,Burwood,same name and locality
 already on the website,record:lead:fca-nsw-d01-010,Ritz Cinema,CAARP:753; Cinema Treasures:32290; NSW discovery batch 01:FCA-NSW-D01-010,Ritz,Concord,same name and locality
 already on the website,record:lead:fca-nsw-d01-023,Vogue Cinema,CAARP:766; Cinema Treasures:32256; NSW discovery batch 01:FCA-NSW-D01-023,Homebush Cinema/ Vogue,Homebush,same name and locality
 already on the website,record:lead:fca-nsw-d01-028,Arcadia Cinema,CAARP:773; NSW discovery batch 01:FCA-NSW-D01-028,Arcadia,Lidcombe,same name and locality
-already on the website,record:roxy-parramatta,Roxy Theatre,CAARP:788; NSW discovery batch 01:FCA-NSW-D01-039,Roxy,Parramatta,same name and locality
+already on the website,record:roxy-parramatta,Roxy Theatre,CAARP:788; Cinema Treasures:1286; NSW State Heritage Inventory:SHI-108; NSW discovery batch 01:FCA-NSW-D01-039,Roxy,Parramatta,same name and locality
 already on the website,record:lead:fca-nsw-d01-048,Regent Theatre,CAARP:806; Cinema Treasures:6594; NSW discovery batch 01:FCA-NSW-D01-048,Regent,Sydney,same name and locality
 already on the website,record:lead:fca-nsw-d01-050,Capitol Theatre,CAARP:807; Cinema Treasures:32387; NSW discovery batch 01:FCA-NSW-D01-050,Capitol,Wagga Wagga,same name and locality
-already on the website,record:capitol-sydney,Capitol Theatre,CAARP:838; Cinema Treasures:1284,Capitol,Sydney,same name and locality
+already on the website,record:capitol-sydney,Capitol Theatre,CAARP:838; Cinema Treasures:1284; NSW State Heritage Inventory:SHR-00391; NSW State Heritage Inventory:SHI-30,Capitol,Sydney,same name and locality
 already on the website,record:lead:fca-nsw-d01-043,Embassy Cinema,CAARP:840,Embassy,Sydney,same name and locality
-already on the website,record:state-sydney,State Theatre,CAARP:848; CAARP:857; Cinema Treasures:1285; Cinema Treasures:40423,State Theatre,Sydney,same name and locality
+already on the website,record:state-sydney,State Theatre,CAARP:848; CAARP:857; Cinema Treasures:1285; Cinema Treasures:40423; NSW State Heritage Inventory:SHI-117,State Theatre,Sydney,same name and locality
 already on the website,record:lead:fca-nsw-d01-060,Wynyard Newsreel Theatre,CAARP:862; Cinema Treasures:40432; NSW discovery batch 01:FCA-NSW-D01-060,Wynyard,Sydney,same name and locality
 already on the website,record:lead:fca-nsw-d01-065,West's Theatre,CAARP:1178; NSW discovery batch 01:FCA-NSW-D01-065,West's Crown Theatre,Nowra,same name and locality
 already on the website,record:lead:fca-nsw-d01-062,Whiteway Theatre,CAARP:877; Cinema Treasures:55983; NSW discovery batch 01:FCA-NSW-D01-062,Whiteway,Port Kembla,same name and locality
-already on the website,record:shr-01735,Regent Theatre,CAARP:1200; Cinema Treasures:2894,Regent Theatre,Wollongong,same name and locality
+already on the website,record:shr-01735,Regent Theatre,CAARP:1200; Cinema Treasures:2894; NSW State Heritage Inventory:SHR-01735; NSW State Heritage Inventory:SHI-100,Regent Theatre,Wollongong,same name and locality
 already on the website,record:lead:fca-nsw-d01-047,Park / Paris Cinema,CAARP:858; Cinema Treasures:1282; NSW discovery batch 01:FCA-NSW-D01-047,Australian Picture Palace,Sydney,same name and locality
-already on the website,record:orpheum-cremorne,Hayden Orpheum Picture Palace,CAARP:1446; Cinema Treasures:848,Orpheum,Cremorne,same name and locality
+already on the website,record:orpheum-cremorne,Hayden Orpheum Picture Palace,CAARP:1446; Cinema Treasures:848; NSW State Heritage Inventory:SHR-02087; NSW State Heritage Inventory:SHI-75,Orpheum,Cremorne,same name and locality
 already on the website,record:lead:fca-nsw-d01-017,Castle Open Air Cinema,CAARP:2070; Cinema Treasures:37817; NSW discovery batch 01:FCA-NSW-D01-017,Castle,Granville,same name and locality
-already on the website,record:shr-01747,Roxy Community Theatre,CAARP:1386; Cinema Treasures:15628; NSW discovery batch 01:FCA-NSW-D01-027,Roxy,Leeton,same name and locality
-already on the website,record:ritz-randwick,Ritz Theatre,CAARP:2133,Ritz,Randwick,same name and locality
+already on the website,record:shr-01747,Roxy Community Theatre,CAARP:1386; Cinema Treasures:15628; NSW State Heritage Inventory:SHI-109; NSW discovery batch 01:FCA-NSW-D01-027,Roxy,Leeton,same name and locality
+already on the website,record:ritz-randwick,Ritz Theatre,CAARP:2133; Cinema Treasures:22329; NSW State Heritage Inventory:SHI-103,Ritz,Randwick,same name and locality
 already on the website,record:lead:fca-nsw-d01-075,Strand Theatre,CAARP:2141; Cinema Treasures:55987; NSW discovery batch 01:FCA-NSW-D01-075,Strand Theatre,Corrimal,same name and locality
 already on the website,record:lead:fca-nsw-d01-003,Civic Theatre,CAARP:2176; NSW discovery batch 01:FCA-NSW-D01-003,Civic Theatre,Bankstown,same name and locality
 already on the website,record:lead:fca-nsw-d01-037,Astra Cinema,CAARP:2197; Cinema Treasures:35319; Cinema Treasures:62036; NSW discovery batch 01:FCA-NSW-D01-037,Astra Theatre,Parramatta,same name and locality
-already on the website,record:shr-01308,Amusu Theatre,Cinema Treasures:15554,Amusu Theatre,Manildra,same name and locality
-already on the website,record:lead:fca-nsw-d01-034,Civic Theatre,Cinema Treasures:32257; NSW discovery batch 01:FCA-NSW-D01-034,Civic Theatre,Newcastle,same name and locality
-already on the website,record:shr-01909,Montreal Community Theatre,Cinema Treasures:14339,Montreal Community Theatre,Tumut,same name and locality
+already on the website,record:shr-01308,Amusu Theatre,Cinema Treasures:15554; NSW State Heritage Inventory:SHR-01308; NSW State Heritage Inventory:SHI-15; NSW State Heritage Inventory:SHI-25,Amusu Theatre,Manildra,same name and locality
+already on the website,record:lead:fca-nsw-d01-034,Civic Theatre,Cinema Treasures:32257; NSW State Heritage Inventory:SHR-01883; NSW State Heritage Inventory:SHI-41; NSW discovery batch 01:FCA-NSW-D01-034,Civic Theatre,Newcastle,same name and locality
+already on the website,record:shr-01909,Montreal Community Theatre,Cinema Treasures:14339; NSW State Heritage Inventory:SHR-01909; NSW State Heritage Inventory:SHI-91,Montreal Community Theatre,Tumut,same name and locality
 already on the website,record:shr-01990,Roxy Theatre and Peters Greek Cafe Complex,Cinema Treasures:38531,Roxy Theatre,Bingara,same name and locality
-already on the website,record:shr-01401,Saraton Theatre,Cinema Treasures:25930,Saraton Theatre,Grafton,same name and locality
+already on the website,record:shr-01401,Saraton Theatre,Cinema Treasures:25930; NSW State Heritage Inventory:SHI-110,Saraton Theatre,Grafton,same name and locality
 already on the website,record:lead:fca-nsw-d01-070,Tivoli Theatre,Cinema Treasures:66739; NSW discovery batch 01:FCA-NSW-D01-070,Tivoli Cinema,West Wyalong,same name and locality
-already on the website,record:shr-01660,Scone Civic Theatre,Cinema Treasures:49533,Civic Theatre,Scone,same name and locality
-already on the website,record:lead:fca-nsw-d01-038,Civic Theatre,Cinema Treasures:36470,Civic Theatre,Parramatta,same name and locality
+already on the website,record:shr-01660,Scone Civic Theatre,Cinema Treasures:49533; NSW State Heritage Inventory:SHI-115,Civic Theatre,Scone,same name and locality
+already on the website,record:lead:fca-nsw-d01-038,Civic Theatre,Cinema Treasures:36470; NSW State Heritage Inventory:SHI-39; NSW discovery batch 01:FCA-NSW-D01-038,Civic Theatre,Parramatta,same name and locality
+already on the website,record:shr-01664,Crest Theatre,Cinema Treasures:25788; NSW State Heritage Inventory:SHR-01664; NSW State Heritage Inventory:SHI-51; NSW discovery batch 01:FCA-NSW-D01-020,Crest Theatre,South Granville,same name and locality
 already on the website,record:lead:fca-nsw-d01-043,Embassy Cinema,Cinema Treasures:6603,Embassy Theatre,Sydney,same name and locality
 already on the website,record:lead:fca-nsw-d01-021,Regent Cinema,Cinema Treasures:39536; NSW discovery batch 01:FCA-NSW-D01-021,Guildford Regent Theatre,Guildford,same name and locality
 already on the website,record:lead:fca-nsw-d01-008,Astor Cinema,Cinema Treasures:38062; NSW discovery batch 01:FCA-NSW-D01-008,Hoyts Astor Burwood,Burwood,same name and locality
 already on the website,record:lead:fca-nsw-d01-015,Crescent Cinema,Cinema Treasures:38056; NSW discovery batch 01:FCA-NSW-D01-015,Hoyts Crescent Fairfield,Fairfield,same name and locality
 already on the website,record:lead:fca-nsw-d01-016,Ritz Cinema,Cinema Treasures:41659; NSW discovery batch 01:FCA-NSW-D01-016,Hoyts Goulburn,Goulburn,same name and locality
 already on the website,record:lead:fca-nsw-d01-041,Melba Cinema,Cinema Treasures:35281; NSW discovery batch 01:FCA-NSW-D01-041,Hoyts Melba Strathfield,Strathfield,same name and locality
-already on the website,record:lead:fca-nsw-d01-024,Regent Cinema,Cinema Treasures:1513; NSW discovery batch 01:FCA-NSW-D01-024,Hoyts Regent Theatre,Islington,same name and locality
+already on the website,record:lead:fca-nsw-d01-024,Regent Cinema,Cinema Treasures:1513; NSW State Heritage Inventory:SHI-67; NSW discovery batch 01:FCA-NSW-D01-024,Hoyts Regent Theatre,Islington,same name and locality
 already on the website,record:lead:fca-nsw-d01-013,Savoy Cinema,Cinema Treasures:35280,Hoyts Savoy Theatre,Enfield,same name and locality
-already on the website,record:lead:fca-nsw-d01-052,Strand Cinema,Cinema Treasures:39574; NSW discovery batch 01:FCA-NSW-D01-052,Hoyts Strand Theatre,Young,same name and locality
+already on the website,record:lead:fca-nsw-d01-052,Strand Cinema,Cinema Treasures:39574; NSW State Heritage Inventory:SHI-121; NSW discovery batch 01:FCA-NSW-D01-052,Hoyts Strand Theatre,Young,same name and locality
 already on the website,record:lead:fca-nsw-d01-031,Kinema,Cinema Treasures:38104; NSW discovery batch 01:FCA-NSW-D01-031,Merrylands Hoyts Kinema,Merrylands,same name and locality
 already on the website,record:archive:fca-b02-r015,Nepean Open-Air,Cinema Treasures:38074,Nepean Theatre,Penrith,same name and locality
 already on the website,record:lead:fca-nsw-d01-046,Palace Theatre,Cinema Treasures:40254; NSW discovery batch 01:FCA-NSW-D01-046,Palace Theatre,Sydney,same name and locality
 already on the website,record:lead:fca-nsw-d01-009,Palatial Cinema,Cinema Treasures:22277,Palatial Cinema,Burwood,same name and locality
-already on the website,record:lead:fca-nsw-d01-051,Plaza Cinema,Cinema Treasures:32385; NSW discovery batch 01:FCA-NSW-D01-051,Plaza Twin Cinema,Wagga Wagga,same name and locality
-already on the website,record:shr-2035,Regent Theatre,Cinema Treasures:14054,Regent Theatre,Mudgee,same name and locality
+already on the website,record:lead:fca-nsw-d01-051,Plaza Cinema,Cinema Treasures:32385; NSW State Heritage Inventory:SHI-97; NSW discovery batch 01:FCA-NSW-D01-051,Plaza Twin Cinema,Wagga Wagga,same name and locality
+already on the website,record:shr-2035,Regent Theatre,Cinema Treasures:14054; NSW State Heritage Inventory:SHR-02035; NSW State Heritage Inventory:SHI-12; NSW State Heritage Inventory:SHI-22,Regent Theatre,Mudgee,same name and locality
 already on the website,record:archive:fca-b02-r003,Salon Lumière,Cinema Treasures:63633,Salon Cinematographe,Sydney,same name and locality
 already on the website,record:lead:fca-nsw-d01-025,Skyline Drive-in,Cinema Treasures:53404; NSW discovery batch 01:FCA-NSW-D01-025,Skyline Drive-In,Lambton,same name and locality
 already on the website,record:lead:fca-nsw-d01-074,Strand Theatre,Cinema Treasures:68084; NSW discovery batch 01:FCA-NSW-D01-074,Strand Theatre,Newcastle,same name and locality
@@ -209,11 +302,11 @@ already on the website,record:lead:fca-nsw-d01-072,Suttons Broadway Picture Thea
 already on the website,record:lead:fca-nsw-d01-071,Tasma Theatre,Cinema Treasures:48700; NSW discovery batch 01:FCA-NSW-D01-071,Tasma Theatre,Coffs Harbour,same name and locality
 already on the website,record:lead:fca-nsw-d01-035,Royal Cinema,Cinema Treasures:1512; NSW discovery batch 01:FCA-NSW-D01-035,Theatre Royal,Newcastle,same name and locality
 already on the website,record:lead:fca-nsw-d01-070,Tivoli Theatre,Cinema Treasures:66740,Tivoli Theatre,West Wyalong,same name and locality
-already on the website,record:shr-01301,Victoria Theatre (former),Cinema Treasures:13949; NSW discovery batch 01:FCA-NSW-D01-036,Victoria Theatre,Newcastle,same name and locality
+already on the website,record:shr-01301,Victoria Theatre (former),Cinema Treasures:13949; NSW State Heritage Inventory:SHI-129; NSW discovery batch 01:FCA-NSW-D01-036,Victoria Theatre,Newcastle,same name and locality
 already on the website,record:lead:fca-nsw-d01-069,Victory Drive-in,Cinema Treasures:53385; NSW discovery batch 01:FCA-NSW-D01-069,Victory Drive-In,Alstonville,same name and locality
 already on the website,record:lead:fca-nsw-d01-068,Village Orange Drive-in,Cinema Treasures:53128; NSW discovery batch 01:FCA-NSW-D01-068,Village Orange Drive-In,Orange,same name and locality
 already on the website,record:lead:fca-nsw-d01-067,Skyline Drive-in,Cinema Treasures:51952; NSW discovery batch 01:FCA-NSW-D01-067,Warriewood Skyline Drive-In,Warriewood,same name and locality
-already on the website,record:lead:fca-nsw-d01-056,Western Monarch Theatre,Cinema Treasures:39577; NSW discovery batch 01:FCA-NSW-D01-056,Western Monarch Theatre,Gilgandra,same name and locality
+already on the website,record:lead:fca-nsw-d01-056,Western Monarch Theatre,Cinema Treasures:39577; NSW State Heritage Inventory:SHI-130; NSW discovery batch 01:FCA-NSW-D01-056,Western Monarch Theatre,Gilgandra,same name and locality
 already on the website,record:lead:fca-nsw-d01-064,Westview Drive-in,Cinema Treasures:51977; NSW discovery batch 01:FCA-NSW-D01-064,Westview Drive-In,Dubbo,same name and locality
 already on the website,record:lead:fca-nsw-d01-063,Westway Drive-in,Cinema Treasures:60971; NSW discovery batch 01:FCA-NSW-D01-063,Westway Drive-In,West Wyalong,same name and locality
 already on the website,record:lead:fca-nsw-d01-061,Woy Woy Cinema,Cinema Treasures:49534; NSW discovery batch 01:FCA-NSW-D01-061,Woy Woy Cinema,Woy Woy,same name and locality
@@ -228,14 +321,12 @@ already on the website,record:lead:fca-nsw-d01-013,Savoy Cinema,NSW discovery ba
 already on the website,record:lead:fca-nsw-d01-014,Epping Cinema,NSW discovery batch 01:FCA-NSW-D01-014,Epping Cinema,Epping,same name and locality
 already on the website,record:lead:fca-nsw-d01-018,Castle Cinema,NSW discovery batch 01:FCA-NSW-D01-018,Castle Cinema,Granville,same name and locality
 already on the website,record:lead:fca-nsw-d01-019,The Cinema,NSW discovery batch 01:FCA-NSW-D01-019,The Cinema,Granville,same name and locality
-already on the website,record:lead:fca-nsw-d01-020,Crest Cinema,NSW discovery batch 01:FCA-NSW-D01-020,Crest Cinema,South Granville,same name and locality
 already on the website,record:lead:fca-nsw-d01-022,Roxy Cinema,NSW discovery batch 01:FCA-NSW-D01-022,Roxy Cinema,Hamilton,same name and locality
 already on the website,record:lead:fca-nsw-d01-026,Savoy Cinema,NSW discovery batch 01:FCA-NSW-D01-026,Savoy Cinema,Lambton,same name and locality
 already on the website,record:lead:fca-nsw-d01-029,Hoyts Cinema,NSW discovery batch 01:FCA-NSW-D01-029,Hoyts Cinema,Mayfield,same name and locality
 already on the website,record:lead:fca-nsw-d01-030,Star Cinema,NSW discovery batch 01:FCA-NSW-D01-030,Star Cinema,Merewether,same name and locality
 already on the website,record:lead:fca-nsw-d01-032,Capitol Cinema,NSW discovery batch 01:FCA-NSW-D01-032,Capitol Cinema,Moree,same name and locality
 already on the website,record:lead:fca-nsw-d01-033,Capitol Gardens,NSW discovery batch 01:FCA-NSW-D01-033,Capitol Gardens,Moree,same name and locality
-already on the website,record:lead:fca-nsw-d01-038,Civic Theatre,NSW discovery batch 01:FCA-NSW-D01-038,Civic Theatre,Parramatta,same name and locality
 already on the website,record:lead:fca-nsw-d01-040,Astoria Cinema,NSW discovery batch 01:FCA-NSW-D01-040,Astoria Cinema,Punchbowl,same name and locality
 already on the website,record:lead:fca-nsw-d01-043,Embassy Cinema,NSW discovery batch 01:FCA-NSW-D01-043,Embassy Cinema,Sydney,same name and locality
 already on the website,record:lead:fca-nsw-d01-044,Liberty Cinema,NSW discovery batch 01:FCA-NSW-D01-044,Liberty Cinema,Sydney,same name and locality
@@ -249,3 +340,4 @@ already on the website,record:lead:fca-nsw-d01-058,Australian Pictures open air,
 already on the website,record:lead:fca-nsw-d01-059,Young Drive-in,NSW discovery batch 01:FCA-NSW-D01-059,Young Drive-in,Young,same name and locality
 already on the website,record:lead:fca-nsw-d01-066,West's Pictures,NSW discovery batch 01:FCA-NSW-D01-066,West's Pictures,Sydney,same name and locality
 already on the website,record:lead:fca-nsw-d01-076,Bass Hill Drive-in,NSW discovery batch 01:FCA-NSW-D01-076,Bass Hill Drive-in,Bass Hill,same name and locality
+already on the website,record:shr-01687,Jadda Centre (former Athenium Theatre),NSW State Heritage Inventory:SHR-01687,Athenium Theatre,Junee,same name and locality

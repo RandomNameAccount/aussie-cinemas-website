@@ -398,6 +398,10 @@
    [
     "Operators",
     "Hoyts Theatres, Village Theatres (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -409,6 +413,10 @@
    {
     "label": "Cinema Treasures theatre 26994",
     "url": "https://cinematreasures.org/theaters/26994"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
@@ -416,13 +424,14 @@
   "nationalId": "FCA-NSW-0010",
   "candidateIds": [
    "CAARP:881",
-   "Cinema Treasures:26994"
+   "Cinema Treasures:26994",
+   "NSW State Heritage Inventory:SHI-37"
   ],
   "id": "fca-nsw-0010",
   "state": "NSW",
   "name": "Regent",
   "locality": "Albury",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
@@ -852,7 +861,9 @@
   "aliases": [
    "Kings",
    "Roxy Gardens",
-   "King's"
+   "King's",
+   "Balmain Kings Theatre",
+   "Sewell's Picture Show"
   ],
   "address": "Darling Street",
   "type": "open-air",
@@ -860,6 +871,22 @@
    [
     "Capacity",
     "1000 seats (as recorded by CAARP)"
+   ],
+   [
+    "Architectural style",
+    "Art Deco (Cinema Treasures)"
+   ],
+   [
+    "Architects",
+    "Guy Crick, Bruce W. Furse (Cinema Treasures)"
+   ],
+   [
+    "Operators",
+    "Greater Union Theatres (Cinema Treasures)"
+   ],
+   [
+    "Other addresses recorded",
+    "Darling Street and Birchgrove Road"
    ]
   ],
   "notes": [],
@@ -867,28 +894,35 @@
    {
     "label": "CAARP venue 2040 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/2040"
+   },
+   {
+    "label": "Cinema Treasures theatre 41710",
+    "url": "https://cinematreasures.org/theaters/41710"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0022",
   "candidateIds": [
-   "CAARP:2040"
+   "CAARP:2040",
+   "Cinema Treasures:41710"
   ],
   "id": "fca-nsw-0022",
   "state": "NSW",
   "name": "Roxy Garden Theatre",
   "locality": "Balmain",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Inner West",
   "postcode": "2041",
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Roxy Garden Theatre was a open-air picture venue at Darling Street, Balmain. Recorded capacity: 1,000 seats. Also known as Kings, Roxy Gardens, King's.",
+  "summary": "Roxy Garden Theatre was a open-air picture venue at Darling Street, Balmain. Recorded capacity: 1,000 seats. Also known as Kings, Roxy Gardens, King's and others.",
   "noApprox": true
  },
  {
@@ -1178,7 +1212,9 @@
   "noApprox": true
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Building Kings Cinema former"
+  ],
   "address": "Carp Street",
   "type": "",
   "facts": [
@@ -1193,6 +1229,18 @@
    [
     "Capacity",
     "843 seats (as recorded by CAARP)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "104-108 Carp Street"
    ]
   ],
   "notes": [],
@@ -1200,28 +1248,40 @@
    {
     "label": "CAARP venue 1221 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/1221"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0032",
   "candidateIds": [
-   "CAARP:1221"
+   "CAARP:1221",
+   "NSW State Heritage Inventory:SHI-19",
+   "NSW State Heritage Inventory:SHI-29"
   ],
   "id": "fca-nsw-0032",
   "state": "NSW",
   "name": "Kings Theatre",
   "locality": "Bega",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Illawarra and South Coast",
   "postcode": "2550",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Kings Theatre was a cinema at Carp Street, Bega. CAARP lists it from 28 November 1935 to 1992. Recorded capacity: 843 seats.",
+  "summary": "Kings Theatre was a cinema at Carp Street, Bega. CAARP lists it from 28 November 1935 to 1992. Recorded capacity: 843 seats. Also known as Building Kings Cinema former.",
   "noApprox": true
  },
  {
@@ -1818,7 +1878,9 @@
   "noApprox": true
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Olympia Theatre"
+  ],
   "address": "Forbes Street",
   "type": "",
   "facts": [
@@ -1829,6 +1891,14 @@
    [
     "Capacity",
     "413 seats (as recorded by CAARP)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "76 Forbes Street"
    ]
   ],
   "notes": [],
@@ -1836,32 +1906,42 @@
    {
     "label": "CAARP venue 1157 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/1157"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0046",
   "candidateIds": [
-   "CAARP:1157"
+   "CAARP:1157",
+   "NSW State Heritage Inventory:SHI-93"
   ],
   "id": "fca-nsw-0046",
   "state": "NSW",
   "name": "De-Luxe Olympia",
   "locality": "Bombala",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2632",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "De-Luxe Olympia was a cinema at Forbes Street, Bombala. CAARP first lists it in 1917. Recorded capacity: 413 seats.",
+  "summary": "De-Luxe Olympia was a cinema at Forbes Street, Bombala. CAARP first lists it in 1917. Recorded capacity: 413 seats. Also known as Olympia Theatre.",
   "noApprox": true
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Hoyts Bondi Beach Six Ways Theatre",
+   "Six Ways Theatre"
+  ],
   "address": "Cnr O'Brien",
   "type": "",
   "facts": [
@@ -1876,6 +1956,22 @@
    [
     "Capacity",
     "1700 seats (as recorded by CAARP)"
+   ],
+   [
+    "Architectural style",
+    "Adam (Cinema Treasures)"
+   ],
+   [
+    "Architects",
+    "Charles Bohringer (Cinema Treasures)"
+   ],
+   [
+    "Operators",
+    "Hoyts Theatres (Cinema Treasures)"
+   ],
+   [
+    "Other addresses recorded",
+    "113-115 Hall Street"
    ]
   ],
   "notes": [],
@@ -1883,28 +1979,35 @@
    {
     "label": "CAARP venue 804 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/804"
+   },
+   {
+    "label": "Cinema Treasures theatre 41065",
+    "url": "https://cinematreasures.org/theaters/41065"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0047",
   "candidateIds": [
-   "CAARP:804"
+   "CAARP:804",
+   "Cinema Treasures:41065"
   ],
   "id": "fca-nsw-0047",
   "state": "NSW",
   "name": "Six Ways",
   "locality": "Bondi",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Eastern Suburbs",
   "postcode": "2026",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Six Ways was a cinema at Cnr O'Brien, Bondi. CAARP lists it from 1923 to 8 August 1959. Recorded capacity: 1,700 seats.",
+  "summary": "Six Ways was a cinema at Cnr O'Brien, Bondi. CAARP lists it from 1923 to 8 August 1959. Recorded capacity: 1,700 seats. Also known as Hoyts Bondi Beach Six Ways Theatre, Six Ways Theatre.",
   "noApprox": true
  },
  {
@@ -2205,7 +2308,8 @@
    "Century",
    "Silver City,Broken Hill",
    "Johnsons Broken Hill",
-   "Silver City Cinema"
+   "Silver City Cinema",
+   "Silver City Cinema Complex"
   ],
   "address": "41 Oxide Street",
   "type": "",
@@ -2227,8 +2331,12 @@
     "Snider and Dean Theatres Pty. Ltd. (Cinema Treasures)"
    ],
    [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
     "Other addresses recorded",
-    "49 Oxide Street"
+    "41-47 Oxide Street; 49 Oxide Street"
    ]
   ],
   "notes": [],
@@ -2240,6 +2348,10 @@
    {
     "label": "Cinema Treasures theatre 56253",
     "url": "https://cinematreasures.org/theaters/56253"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [
@@ -2249,13 +2361,14 @@
   "nationalId": "FCA-NSW-0056",
   "candidateIds": [
    "CAARP:49",
-   "Cinema Treasures:56253"
+   "Cinema Treasures:56253",
+   "NSW State Heritage Inventory:SHI-116"
   ],
   "id": "fca-nsw-0056",
   "state": "NSW",
   "name": "Johnsons",
   "locality": "Broken Hill",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
@@ -3253,6 +3366,14 @@
     "Hoyts Theatres (Cinema Treasures)"
    ],
    [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
     "Other addresses recorded",
     "2-6 Cronulla Street"
    ]
@@ -3266,6 +3387,14 @@
    {
     "label": "Cinema Treasures theatre 35269",
     "url": "https://cinematreasures.org/theaters/35269"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [
@@ -3275,13 +3404,15 @@
   "nationalId": "FCA-NSW-0085",
   "candidateIds": [
    "CAARP:2177",
-   "Cinema Treasures:35269"
+   "Cinema Treasures:35269",
+   "NSW State Heritage Inventory:SHI-11",
+   "NSW State Heritage Inventory:SHI-21"
   ],
   "id": "fca-nsw-0085",
   "state": "NSW",
   "name": "Odeon",
   "locality": "Cronulla",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
@@ -4550,7 +4681,8 @@
  {
   "aliases": [
    "The New Crown Theatre",
-   "New Crown Theatre"
+   "New Crown Theatre",
+   "Crown Theatre"
   ],
   "address": "Cnr Keira and Burelli Streets",
   "type": "",
@@ -4566,6 +4698,22 @@
    [
     "Capacity",
     "2456 seats (as recorded by CAARP)"
+   ],
+   [
+    "Architectural style",
+    "Art Deco (Cinema Treasures)"
+   ],
+   [
+    "Architects",
+    "Clifford M. Chard, Guy Crick, Bruce W. Furse, Lewis Kaberry (Cinema Treasures)"
+   ],
+   [
+    "Operators",
+    "Greater Union Theatres (Cinema Treasures)"
+   ],
+   [
+    "Other addresses recorded",
+    "Keira Street and Crown Street"
    ]
   ],
   "notes": [],
@@ -4573,28 +4721,35 @@
    {
     "label": "CAARP venue 832 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/832"
+   },
+   {
+    "label": "Cinema Treasures theatre 55988",
+    "url": "https://cinematreasures.org/theaters/55988"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0126",
   "candidateIds": [
-   "CAARP:832"
+   "CAARP:832",
+   "Cinema Treasures:55988"
   ],
   "id": "fca-nsw-0126",
   "state": "NSW",
   "name": "Crown Picture Palace",
   "locality": "Illawara",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Illawarra and South Coast",
   "postcode": "2500",
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Crown Picture Palace was a cinema at Cnr Keira and Burelli Streets, Illawara. CAARP lists it from 7 October 1911 to 11 October 1965. Recorded capacity: 2,456 seats. Also known as The New Crown Theatre, New Crown Theatre.",
+  "summary": "Crown Picture Palace was a cinema at Cnr Keira and Burelli Streets, Illawara. CAARP lists it from 7 October 1911 to 11 October 1965. Recorded capacity: 2,456 seats. Also known as The New Crown Theatre, New Crown Theatre, Crown Theatre.",
   "noApprox": true
  },
  {
@@ -4858,67 +5013,6 @@
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
   "summary": "Kings Cross Theatre was a cinema at cnr Victoria, Kings Cross.",
-  "noApprox": true
- },
- {
-  "aliases": [
-   "Minerva",
-   "Metro Kings Cross",
-   "Metro King's Cross",
-   "Minerva Theatre"
-  ],
-  "address": "26-30 Orwell Street",
-  "type": "",
-  "facts": [
-   [
-    "Capacity",
-    "1006 seats (as recorded by CAARP)"
-   ],
-   [
-    "Architectural style",
-    "Streamline Moderne (Cinema Treasures)"
-   ],
-   [
-    "Architects",
-    "C. Bruce Dellit (Cinema Treasures)"
-   ],
-   [
-    "Operators",
-    "Greater Union Theatres, MGM Theatres (Cinema Treasures)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "CAARP venue 731 (CC BY-NC-SA 3.0)",
-    "url": "https://caarp.com.au/venue/view/731"
-   },
-   {
-    "label": "Cinema Treasures theatre 11400",
-    "url": "https://cinematreasures.org/theaters/11400"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-0134",
-  "candidateIds": [
-   "CAARP:731",
-   "Cinema Treasures:11400"
-  ],
-  "id": "fca-nsw-0134",
-  "state": "NSW",
-  "name": "Metro",
-  "locality": "Kings Cross",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Eastern Suburbs",
-  "postcode": "2011",
-  "level": "B",
-  "levelReason": "street address documented by a heritage listing or by two independent sources",
-  "review": "awaiting editorial review",
-  "summary": "Metro was a cinema at 26-30 Orwell Street, Kings Cross. Recorded capacity: 1,006 seats. Also known as Minerva, Metro Kings Cross, Metro King's Cross and others.",
   "noApprox": true
  },
  {
@@ -5836,10 +5930,11 @@
    "Milton School of Arts - original premise",
    "Milton School of Arts - new building",
    "Milton Theatre",
-   "School of Arts Theatre"
+   "School of Arts Theatre",
+   "Inter-war Rendered Masonry and Fibro Hall"
   ],
   "address": "Princes Highway",
-  "type": "",
+  "type": "hall",
   "facts": [
    [
     "Opened",
@@ -5852,6 +5947,10 @@
    [
     "Capacity",
     "400 seats (as recorded by CAARP)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ],
    [
     "Other addresses recorded",
@@ -5867,6 +5966,10 @@
    {
     "label": "Cinema Treasures theatre 28242",
     "url": "https://cinematreasures.org/theaters/28242"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [
@@ -5876,13 +5979,14 @@
   "nationalId": "FCA-NSW-0159",
   "candidateIds": [
    "CAARP:1191",
-   "Cinema Treasures:28242"
+   "Cinema Treasures:28242",
+   "NSW State Heritage Inventory:SHI-78"
   ],
   "id": "fca-nsw-0159",
   "state": "NSW",
   "name": "Milton School of Arts",
   "locality": "Milton",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
@@ -5891,7 +5995,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Milton School of Arts is a cinema at Princes Highway, Milton, listed as operating. CAARP lists it from 29 April 1899 to 18 November 1992. Recorded capacity: 400 seats. Also known as Milton United Cinema, Milton School of Arts - original premise, Milton School of Arts - new building and others.",
+  "summary": "Milton School of Arts is a hall used for film screenings at Princes Highway, Milton, listed as operating. CAARP lists it from 29 April 1899 to 18 November 1992. Recorded capacity: 400 seats. Also known as Milton United Cinema, Milton School of Arts - original premise, Milton School of Arts - new building and others.",
   "noApprox": true
  },
  {
@@ -5992,6 +6096,18 @@
    [
     "Capacity",
     "464 seats (as recorded by CAARP)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "78 Vulcan Street"
    ]
   ],
   "notes": [],
@@ -5999,26 +6115,38 @@
    {
     "label": "CAARP venue 1247 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/1247"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0164",
   "candidateIds": [
-   "CAARP:1247"
+   "CAARP:1247",
+   "NSW State Heritage Inventory:SHI-16",
+   "NSW State Heritage Inventory:SHI-26"
   ],
   "id": "fca-nsw-0164",
   "state": "NSW",
   "name": "Moruya Amusu Theatre",
   "locality": "Moruya",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Illawarra and South Coast",
   "postcode": "2537",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Moruya Amusu Theatre was a cinema at Vulcan Street, Moruya. CAARP lists it from 21 December 1921 to 31 December 1939. Recorded capacity: 464 seats. Also known as Amusu Theatre.",
   "noApprox": true
@@ -6635,10 +6763,11 @@
  },
  {
   "aliases": [
-   "Lyrique"
+   "Lyrique",
+   "Masonic Hall and former Lyrique Theatre"
   ],
   "address": "98 King Street (Wolfe Street)",
-  "type": "",
+  "type": "hall",
   "facts": [
    [
     "Opened",
@@ -6651,6 +6780,14 @@
    [
     "Screens",
     "3"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "98 King Street"
    ]
   ],
   "notes": [],
@@ -6658,28 +6795,35 @@
    {
     "label": "CAARP venue 879 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/879"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0178",
   "candidateIds": [
-   "CAARP:879"
+   "CAARP:879",
+   "NSW State Heritage Inventory:SHI-61"
   ],
   "id": "fca-nsw-0178",
   "state": "NSW",
   "name": "Lyric",
   "locality": "Newcastle",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Newcastle and Hunter Valley",
   "postcode": "2300",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Lyric was a cinema at 98 King Street (Wolfe Street), Newcastle. CAARP first lists it in 1915. Recorded capacity: 721 seats. Also known as Lyrique.",
+  "summary": "Lyric was a hall used for film screenings at 98 King Street (Wolfe Street), Newcastle. CAARP first lists it in 1915. Recorded capacity: 721 seats. Also known as Lyrique, Masonic Hall and former Lyrique Theatre.",
   "noApprox": true
  },
  {
@@ -7085,6 +7229,14 @@
    [
     "Architects",
     "Guy Crick, Bruce W. Furse (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -7096,6 +7248,14 @@
    {
     "label": "Cinema Treasures theatre 41680",
     "url": "https://cinematreasures.org/theaters/41680"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
@@ -7103,13 +7263,15 @@
   "nationalId": "FCA-NSW-0189",
   "candidateIds": [
    "CAARP:1181",
-   "Cinema Treasures:41680"
+   "Cinema Treasures:41680",
+   "NSW State Heritage Inventory:SHI-13",
+   "NSW State Heritage Inventory:SHI-23"
   ],
   "id": "fca-nsw-0189",
   "state": "NSW",
   "name": "Roxy Theatre",
   "locality": "Nowra",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
@@ -7412,6 +7574,10 @@
     "Greater Union Theatres (Cinema Treasures)"
    ],
    [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
     "Other addresses recorded",
     "49 New Canterbury Road"
    ]
@@ -7425,6 +7591,10 @@
    {
     "label": "Cinema Treasures theatre 32255",
     "url": "https://cinematreasures.org/theaters/32255"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [
@@ -7434,16 +7604,17 @@
   "nationalId": "FCA-NSW-0200",
   "candidateIds": [
    "CAARP:202",
-   "Cinema Treasures:32255"
+   "Cinema Treasures:32255",
+   "NSW State Heritage Inventory:SHI-128"
   ],
   "id": "fca-nsw-0200",
   "state": "NSW",
   "name": "Petersham Picture Show",
   "locality": "Petersham",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Inner West",
   "postcode": "2049",
   "level": "B",
@@ -7723,7 +7894,8 @@
  },
  {
   "aliases": [
-   "Rose Bay North Kings Theatre"
+   "Rose Bay North Kings Theatre",
+   "Building"
   ],
   "address": "Old South Head Road",
   "type": "",
@@ -7745,6 +7917,14 @@
     "Greater Union Theatres (Cinema Treasures)"
    ],
    [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
     "Other addresses recorded",
     "696 Old South Head Road"
    ]
@@ -7758,6 +7938,14 @@
    {
     "label": "Cinema Treasures theatre 38261",
     "url": "https://cinematreasures.org/theaters/38261"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [
@@ -7767,22 +7955,24 @@
   "nationalId": "FCA-NSW-0210",
   "candidateIds": [
    "CAARP:1443",
-   "Cinema Treasures:38261"
+   "Cinema Treasures:38261",
+   "NSW State Heritage Inventory:SHI-18",
+   "NSW State Heritage Inventory:SHI-28"
   ],
   "id": "fca-nsw-0210",
   "state": "NSW",
   "name": "Kings",
   "locality": "Rose Bay",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Eastern Suburbs",
   "postcode": "2029",
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Kings was a cinema at Old South Head Road, Rose Bay. Recorded capacity: 660 seats. Also known as Rose Bay North Kings Theatre.",
+  "summary": "Kings was a cinema at Old South Head Road, Rose Bay. Recorded capacity: 660 seats. Also known as Rose Bay North Kings Theatre, Building.",
   "noApprox": true
  },
  {
@@ -7879,6 +8069,10 @@
     "Snider and Dean Theatres Pty. Ltd. (Cinema Treasures)"
    ],
    [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
     "Other addresses recorded",
     "409 Gardeners Road"
    ]
@@ -7892,6 +8086,10 @@
    {
     "label": "Cinema Treasures theatre 32359",
     "url": "https://cinematreasures.org/theaters/32359"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [
@@ -7901,16 +8099,17 @@
   "nationalId": "FCA-NSW-0212",
   "candidateIds": [
    "CAARP:876",
-   "Cinema Treasures:32359"
+   "Cinema Treasures:32359",
+   "NSW State Heritage Inventory:SHI-89"
   ],
   "id": "fca-nsw-0212",
   "state": "NSW",
   "name": "Marina",
   "locality": "Rosebery",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Inner West",
   "postcode": "2018",
   "level": "B",
@@ -8292,7 +8491,8 @@
  },
  {
   "aliases": [
-   "Premier"
+   "Premier",
+   "Premier Picture Theatre"
   ],
   "address": "517 Crown Street",
   "type": "",
@@ -8308,6 +8508,14 @@
    [
     "Capacity",
     "1200 seats (as recorded by CAARP)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "525-525A Crown Street"
    ]
   ],
   "notes": [],
@@ -8319,33 +8527,41 @@
    {
     "label": "Cinema Treasures theatre 37908",
     "url": "https://cinematreasures.org/theaters/37908"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0223",
   "candidateIds": [
    "CAARP:2060",
-   "Cinema Treasures:37908"
+   "Cinema Treasures:37908",
+   "NSW State Heritage Inventory:SHI-66"
   ],
   "id": "fca-nsw-0223",
   "state": "NSW",
   "name": "Premier Theatre",
   "locality": "Surry Hills",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Eastern Suburbs",
   "postcode": "2010",
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Premier Theatre was a cinema at 517 Crown Street, Surry Hills. CAARP lists it from 30 January 1928 to 1 February 1959. Recorded capacity: 1,200 seats. Also known as Premier.",
+  "summary": "Premier Theatre was a cinema at 517 Crown Street, Surry Hills. CAARP lists it from 30 January 1928 to 1 February 1959. Recorded capacity: 1,200 seats. Also known as Premier, Premier Picture Theatre.",
   "noApprox": true
  },
  {
   "aliases": [
+   "Sussex Cinema",
    "Sussex Inlet Cinema",
    "Inlet Cinema"
   ],
@@ -8361,6 +8577,10 @@
     "300 seats (as recorded by CAARP)"
    ],
    [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
     "Other addresses recorded",
     "173 Jacobs Drive"
    ]
@@ -8374,6 +8594,10 @@
    {
     "label": "Cinema Treasures theatre 63945",
     "url": "https://cinematreasures.org/theaters/63945"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [
@@ -8383,13 +8607,14 @@
   "nationalId": "FCA-NSW-0224",
   "candidateIds": [
    "CAARP:1195",
-   "Cinema Treasures:63945"
+   "Cinema Treasures:63945",
+   "NSW State Heritage Inventory:SHI-98"
   ],
   "id": "fca-nsw-0224",
   "state": "NSW",
-  "name": "Sussex Cinema",
+  "name": "Post-war fibre cement Community Hall / Sussex Inlet Picture Theatre",
   "locality": "Sussex Inlet",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
@@ -8398,7 +8623,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Sussex Cinema is a hall used for film screenings at Jacobs Drive, Sussex Inlet, listed as operating. CAARP first lists it in 1956. Recorded capacity: 300 seats. Also known as Sussex Inlet Cinema, Inlet Cinema.",
+  "summary": "Post-war fibre cement Community Hall / Sussex Inlet Picture Theatre is a hall used for film screenings at Jacobs Drive, Sussex Inlet, listed as operating. CAARP first lists it in 1956. Recorded capacity: 300 seats. Also known as Sussex Cinema, Sussex Inlet Cinema, Inlet Cinema.",
   "noApprox": true
  },
  {
@@ -8571,8 +8796,12 @@
     "Hoyts Cinemas (Cinema Treasures)"
    ],
    [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
     "Other addresses recorded",
-    "600 George Street"
+    "600 George Street; 600-612 George Street"
    ]
   ],
   "notes": [],
@@ -8584,6 +8813,10 @@
    {
     "label": "Cinema Treasures theatre 7065",
     "url": "https://cinematreasures.org/theaters/7065"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [
@@ -8593,16 +8826,17 @@
   "nationalId": "FCA-NSW-0228",
   "candidateIds": [
    "CAARP:845",
-   "Cinema Treasures:7065"
+   "Cinema Treasures:7065",
+   "NSW State Heritage Inventory:SHI-65"
   ],
   "id": "fca-nsw-0228",
   "state": "NSW",
   "name": "Atheneum Hall",
   "locality": "Sydney",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Sydney CBD",
   "postcode": "2000",
   "level": "B",
@@ -11400,7 +11634,7 @@
   "id": "fca-nsw-0311",
   "state": "NSW",
   "name": "Astra Theatre",
-  "locality": "Pennant Hills",
+  "locality": "Sydney (postcode 2120)",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -11410,7 +11644,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Astra Theatre was a cinema at Pennant Hills Road and Station Street, Pennant Hills. Also known as Prince Of Wales Theatre.",
+  "summary": "Astra Theatre was a cinema at Pennant Hills Road and Station Street, Sydney (postcode 2120). Also known as Prince Of Wales Theatre.",
   "noApprox": true
  },
  {
@@ -11574,59 +11808,6 @@
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
   "summary": "Civic Theatre was a cinema at 216 Forest Road, Sydney (postcode 2220).",
-  "noApprox": true
- },
- {
-  "aliases": [
-   "Hoyts Crest Theatre"
-  ],
-  "address": "157 Blaxcell Street",
-  "type": "",
-  "facts": [
-   [
-    "Capacity",
-    "852 seats (as recorded by Cinema Treasures)"
-   ],
-   [
-    "Architectural style",
-    "Quonset Hut, Streamline Moderne (Cinema Treasures)"
-   ],
-   [
-    "Architects",
-    "Christopher A. Cowper (Cinema Treasures)"
-   ],
-   [
-    "Operators",
-    "Hoyts Cinemas (Cinema Treasures)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 25788",
-    "url": "https://cinematreasures.org/theaters/25788"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-0316",
-  "candidateIds": [
-   "Cinema Treasures:25788"
-  ],
-  "id": "fca-nsw-0316",
-  "state": "NSW",
-  "name": "Crest Theatre",
-  "locality": "Blaxcell",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Western Sydney",
-  "postcode": "2142",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Crest Theatre was a cinema at 157 Blaxcell Street, Blaxcell. Recorded capacity: 852 seats. Also known as Hoyts Crest Theatre.",
   "noApprox": true
  },
  {
@@ -12576,7 +12757,7 @@
   "id": "fca-nsw-0338",
   "state": "NSW",
   "name": "Movie Room",
-  "locality": "Darlinghurst",
+  "locality": "Sydney (postcode 2010)",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "operating",
@@ -12586,7 +12767,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Movie Room is a cinema at 112 Darlinghurst Road, Darlinghurst, listed as operating. Recorded capacity: 65 seats. Also known as Govindas Cinema & Restaurant.",
+  "summary": "Movie Room is a cinema at 112 Darlinghurst Road, Sydney (postcode 2010), listed as operating. Recorded capacity: 65 seats. Also known as Govindas Cinema & Restaurant.",
   "noApprox": true
  },
  {
@@ -12733,7 +12914,8 @@
  {
   "aliases": [
    "Britannia Theatre",
-   "Britannia De-Luxe Theatre"
+   "Britannia De-Luxe Theatre",
+   "Commercial and residential building"
   ],
   "address": "4-10 Sydney Road",
   "type": "",
@@ -12741,6 +12923,10 @@
    [
     "Architects",
     "Clifford M. Chard, Lewis Kaberry (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -12748,28 +12934,33 @@
    {
     "label": "Cinema Treasures theatre 32269",
     "url": "https://cinematreasures.org/theaters/32269"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0342",
   "candidateIds": [
-   "Cinema Treasures:32269"
+   "Cinema Treasures:32269",
+   "NSW State Heritage Inventory:SHI-45"
   ],
   "id": "fca-nsw-0342",
   "state": "NSW",
   "name": "Olympic Theatre",
-  "locality": "Sydney (postcode 2095)",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "locality": "Manly",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Northern Beaches",
   "postcode": "2095",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Olympic Theatre was a cinema at 4-10 Sydney Road, Sydney (postcode 2095). Also known as Britannia Theatre, Britannia De-Luxe Theatre.",
+  "summary": "Olympic Theatre was a cinema at 4-10 Sydney Road, Manly. Also known as Britannia Theatre, Britannia De-Luxe Theatre, Commercial and residential building.",
   "noApprox": true
  },
  {
@@ -12874,7 +13065,7 @@
   "id": "fca-nsw-0345",
   "state": "NSW",
   "name": "Palace Theatre",
-  "locality": "Canterbury",
+  "locality": "Sydney (postcode 2193)",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -12884,7 +13075,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Palace Theatre was a cinema at 202 Canterbury Road, Canterbury.",
+  "summary": "Palace Theatre was a cinema at 202 Canterbury Road, Sydney (postcode 2193).",
   "noApprox": true
  },
  {
@@ -12967,7 +13158,7 @@
   "id": "fca-nsw-0347",
   "state": "NSW",
   "name": "Penthouse Cinema",
-  "locality": "Darlinghurst",
+  "locality": "Sydney (postcode 2010)",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -12977,7 +13168,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Penthouse Cinema was a cinema at 85 Darlinghurst Road, Darlinghurst. Recorded capacity: 298 seats. Also known as King's Cross Newsreel Theatrette, Gaiety Theatre.",
+  "summary": "Penthouse Cinema was a cinema at 85 Darlinghurst Road, Sydney (postcode 2010). Recorded capacity: 298 seats. Also known as King's Cross Newsreel Theatrette, Gaiety Theatre.",
   "noApprox": true
  },
  {
@@ -13040,7 +13231,7 @@
   "id": "fca-nsw-0349",
   "state": "NSW",
   "name": "Railway Parade Open Air",
-  "locality": "Burwood",
+  "locality": "Sydney (postcode 2134)",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -13050,7 +13241,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Railway Parade Open Air was a open-air picture venue at 102 Burwood Road, Burwood.",
+  "summary": "Railway Parade Open Air was a open-air picture venue at 102 Burwood Road, Sydney (postcode 2134).",
   "noApprox": true
  },
  {
@@ -13242,59 +13433,6 @@
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
   "summary": "Rocket Theatre was a cinema at Portico Parade, Sydney (postcode 2146).",
-  "noApprox": true
- },
- {
-  "aliases": [
-   "Village Roxy 3"
-  ],
-  "address": "69 George Street",
-  "type": "",
-  "facts": [
-   [
-    "Capacity",
-    "1923 seats (as recorded by Cinema Treasures)"
-   ],
-   [
-    "Screens",
-    "3"
-   ],
-   [
-    "Architectural style",
-    "Spanish Renaissance (Cinema Treasures)"
-   ],
-   [
-    "Operators",
-    "Hoyts Theatres, Village Theatres, Western Suburbs Cinemas Ltd. (Cinema Treasures)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 1286",
-    "url": "https://cinematreasures.org/theaters/1286"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-0355",
-  "candidateIds": [
-   "Cinema Treasures:1286"
-  ],
-  "id": "fca-nsw-0355",
-  "state": "NSW",
-  "name": "Roxy Theatre",
-  "locality": "Sydney (postcode 2150)",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Western Sydney",
-  "postcode": "2150",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Roxy Theatre was a cinema at 69 George Street, Sydney (postcode 2150). Recorded capacity: 1,923 seats. Also known as Village Roxy 3.",
   "noApprox": true
  },
  {
@@ -13633,7 +13771,8 @@
    "Astor Cinema",
    "Filmor Red Star Cinema",
    "New Arts Cinema",
-   "Curzon Cinema"
+   "Curzon Cinema",
+   "Valhalla Cinema and Shops"
   ],
   "address": "166D Glebe Point Road",
   "type": "",
@@ -13653,6 +13792,14 @@
    [
     "Architects",
     "Clifford M. Chard, Lewis Kaberry (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "166 Glebe Point Road"
    ]
   ],
   "notes": [],
@@ -13660,26 +13807,33 @@
    {
     "label": "Cinema Treasures theatre 25662",
     "url": "https://cinematreasures.org/theaters/25662"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0364",
   "candidateIds": [
-   "Cinema Treasures:25662"
+   "Cinema Treasures:25662",
+   "NSW State Heritage Inventory:SHI-71"
   ],
   "id": "fca-nsw-0364",
   "state": "NSW",
   "name": "Valhalla Cinema",
   "locality": "Glebe",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Inner West",
   "postcode": "2037",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Valhalla Cinema was a cinema at 166D Glebe Point Road, Glebe. Recorded capacity: 992 seats. Also known as Astor Cinema, Filmor Red Star Cinema, New Arts Cinema and others.",
   "noApprox": true
@@ -14045,6 +14199,10 @@
    [
     "Operators",
     "Hoyts Theatres (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -14052,26 +14210,31 @@
    {
     "label": "Cinema Treasures theatre 71781",
     "url": "https://cinematreasures.org/theaters/71781"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0376",
   "candidateIds": [
-   "Cinema Treasures:71781"
+   "Cinema Treasures:71781",
+   "NSW State Heritage Inventory:SHI-70"
   ],
   "id": "fca-nsw-0376",
   "state": "NSW",
   "name": "Capitol Theatre",
   "locality": "Armidale",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2350",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Capitol Theatre was a cinema at 203 Beardy Street, Armidale. Recorded capacity: 1,316 seats. Also known as Theatre Royal.",
   "noApprox": true
@@ -14842,38 +15005,49 @@
  },
  {
   "aliases": [
-   "Pictures"
+   "Pictures",
+   "The Regal Cinema"
   ],
   "address": "4 Moore Street",
   "type": "",
-  "facts": [],
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
   "notes": [],
   "sources": [
    {
     "label": "Cinema Treasures theatre 73502",
     "url": "https://cinematreasures.org/theaters/73502"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0396",
   "candidateIds": [
-   "Cinema Treasures:73502"
+   "Cinema Treasures:73502",
+   "NSW State Heritage Inventory:SHI-124"
   ],
   "id": "fca-nsw-0396",
   "state": "NSW",
   "name": "Regal Cinema",
   "locality": "Birmingham Gardens",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Newcastle and Hunter Valley",
   "postcode": "2287",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Regal Cinema was a cinema at 4 Moore Street, Birmingham Gardens. Also known as Pictures.",
+  "summary": "Regal Cinema was a cinema at 4 Moore Street, Birmingham Gardens. Also known as Pictures, The Regal Cinema.",
   "noApprox": true
  },
  {
@@ -14881,7 +15055,8 @@
    "Neate's Hall",
    "Arcadia Picture Palace",
    "Arcadia Theatre",
-   "Blackheath Talkies"
+   "Blackheath Talkies",
+   "Victory Theatre and interiors"
   ],
   "address": "19-21 Govetts Leap Road",
   "type": "hall",
@@ -14893,6 +15068,14 @@
    [
     "Architectural style",
     "Neo-Classical (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "19-25 Govetts Leap Road"
    ]
   ],
   "notes": [],
@@ -14900,26 +15083,33 @@
    {
     "label": "Cinema Treasures theatre 37891",
     "url": "https://cinematreasures.org/theaters/37891"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0397",
   "candidateIds": [
-   "Cinema Treasures:37891"
+   "Cinema Treasures:37891",
+   "NSW State Heritage Inventory:SHI-72"
   ],
   "id": "fca-nsw-0397",
   "state": "NSW",
   "name": "Victory Theatre",
   "locality": "Blackheath",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Blue Mountains",
   "postcode": "2785",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Victory Theatre was a hall used for film screenings at 19-21 Govetts Leap Road, Blackheath. Recorded capacity: 900 seats. Also known as Neate's Hall, Arcadia Picture Palace, Arcadia Theatre and others.",
   "noApprox": true
@@ -16009,7 +16199,9 @@
   "noApprox": true
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Inter war theatre"
+  ],
   "address": "159 Beamish Street",
   "type": "",
   "facts": [
@@ -16028,6 +16220,14 @@
    [
     "Operators",
     "Greater Union Theatres (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "151-155 Beamish Street"
    ]
   ],
   "notes": [],
@@ -16035,28 +16235,35 @@
    {
     "label": "Cinema Treasures theatre 32289",
     "url": "https://cinematreasures.org/theaters/32289"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0424",
   "candidateIds": [
-   "Cinema Treasures:32289"
+   "Cinema Treasures:32289",
+   "NSW State Heritage Inventory:SHI-77"
   ],
   "id": "fca-nsw-0424",
   "state": "NSW",
   "name": "Orion Theatre",
   "locality": "Campsie",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "South-West Sydney",
   "postcode": "2194",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Orion Theatre was a cinema at 159 Beamish Street, Campsie. Recorded capacity: 999 seats.",
+  "summary": "Orion Theatre was a cinema at 159 Beamish Street, Campsie. Recorded capacity: 999 seats. Also known as Inter war theatre.",
   "noApprox": true
  },
  {
@@ -16131,7 +16338,9 @@
   "noApprox": true
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Strand Cinema"
+  ],
   "address": "67 Gaskill Street",
   "type": "",
   "facts": [
@@ -16142,6 +16351,10 @@
    [
     "Architectural style",
     "Mission Revival (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -16149,28 +16362,33 @@
    {
     "label": "Cinema Treasures theatre 57547",
     "url": "https://cinematreasures.org/theaters/57547"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0427",
   "candidateIds": [
-   "Cinema Treasures:57547"
+   "Cinema Treasures:57547",
+   "NSW State Heritage Inventory:SHI-119"
   ],
   "id": "fca-nsw-0427",
   "state": "NSW",
   "name": "Strand Theatre",
   "locality": "Canowindra",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2804",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Strand Theatre was a cinema at 67 Gaskill Street, Canowindra. Recorded capacity: 600 seats.",
+  "summary": "Strand Theatre was a cinema at 67 Gaskill Street, Canowindra. Recorded capacity: 600 seats. Also known as Strand Cinema.",
   "noApprox": true
  },
  {
@@ -16237,7 +16455,7 @@
   "id": "fca-nsw-0429",
   "state": "NSW",
   "name": "Caringbah Skyline Drive-In",
-  "locality": "Taren Point",
+  "locality": "Caringbah",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -16247,7 +16465,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Caringbah Skyline Drive-In was a drive-in at Taren Point Road and Parraweena Road, Taren Point.",
+  "summary": "Caringbah Skyline Drive-In was a drive-in at Taren Point Road and Parraweena Road, Caringbah.",
   "noApprox": true
  },
  {
@@ -16831,7 +17049,10 @@
   "noApprox": true
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Clovelly RSL and Air Force Club",
+   "Kings Theatre"
+  ],
   "address": "263 Clovelly Road",
   "type": "",
   "facts": [
@@ -16846,6 +17067,14 @@
    [
     "Architects",
     "Guy Crick, Bruce W. Furse (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "263-269 Clovelly Road"
    ]
   ],
   "notes": [],
@@ -16853,28 +17082,35 @@
    {
     "label": "Cinema Treasures theatre 37776",
     "url": "https://cinematreasures.org/theaters/37776"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0443",
   "candidateIds": [
-   "Cinema Treasures:37776"
+   "Cinema Treasures:37776",
+   "NSW State Heritage Inventory:SHI-43"
   ],
   "id": "fca-nsw-0443",
   "state": "NSW",
   "name": "Clovelly Kings Theatre",
   "locality": "Clovelly",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Eastern Suburbs",
   "postcode": "2031",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Clovelly Kings Theatre was a cinema at 263 Clovelly Road, Clovelly. Recorded capacity: 945 seats.",
+  "summary": "Clovelly Kings Theatre was a cinema at 263 Clovelly Road, Clovelly. Recorded capacity: 945 seats. Also known as Clovelly RSL and Air Force Club, Kings Theatre.",
   "noApprox": true
  },
  {
@@ -17058,6 +17294,10 @@
    [
     "Capacity",
     "350 seats (as recorded by Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -17065,26 +17305,31 @@
    {
     "label": "Cinema Treasures theatre 73061",
     "url": "https://cinematreasures.org/theaters/73061"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0448",
   "candidateIds": [
-   "Cinema Treasures:73061"
+   "Cinema Treasures:73061",
+   "NSW State Heritage Inventory:SHI-80"
   ],
   "id": "fca-nsw-0448",
   "state": "NSW",
   "name": "Jetty Memorial Theatre",
   "locality": "Coffs Harbour",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2450",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Jetty Memorial Theatre is a cinema at 337 Harbour Drive, Coffs Harbour, listed as operating. Recorded capacity: 350 seats. Also known as Memorial Theatre.",
   "noApprox": true
@@ -17631,7 +17876,9 @@
   "noApprox": true
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Old Rex Cinema"
+  ],
   "address": "186 Sanger Street",
   "type": "",
   "facts": [
@@ -17642,6 +17889,14 @@
    [
     "Architectural style",
     "Art Deco (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "188-190 Sanger Street"
    ]
   ],
   "notes": [],
@@ -17649,28 +17904,35 @@
    {
     "label": "Cinema Treasures theatre 32089",
     "url": "https://cinematreasures.org/theaters/32089"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0462",
   "candidateIds": [
-   "Cinema Treasures:32089"
+   "Cinema Treasures:32089",
+   "NSW State Heritage Inventory:SHI-92"
   ],
   "id": "fca-nsw-0462",
   "state": "NSW",
   "name": "Rex Theatre",
   "locality": "Corowa",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2646",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Rex Theatre was a cinema at 186 Sanger Street, Corowa. Recorded capacity: 776 seats.",
+  "summary": "Rex Theatre was a cinema at 186 Sanger Street, Corowa. Recorded capacity: 776 seats. Also known as Old Rex Cinema.",
   "noApprox": true
  },
  {
@@ -18311,7 +18573,8 @@
  },
  {
   "aliases": [
-   "Dungog Theatre"
+   "Dungog Theatre",
+   "Dungog Picture Theatre"
   ],
   "address": "6 Brown Street",
   "type": "",
@@ -18323,6 +18586,10 @@
    [
     "Architectural style",
     "Mission Revival (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -18330,28 +18597,33 @@
    {
     "label": "Cinema Treasures theatre 37899",
     "url": "https://cinematreasures.org/theaters/37899"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0478",
   "candidateIds": [
-   "Cinema Treasures:37899"
+   "Cinema Treasures:37899",
+   "NSW State Heritage Inventory:SHI-52"
   ],
   "id": "fca-nsw-0478",
   "state": "NSW",
   "name": "James Theatre",
   "locality": "Dungog",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2420",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "James Theatre is a cinema at 6 Brown Street, Dungog, listed as operating. Recorded capacity: 650 seats. Also known as Dungog Theatre.",
+  "summary": "James Theatre is a cinema at 6 Brown Street, Dungog, listed as operating. Recorded capacity: 650 seats. Also known as Dungog Theatre, Dungog Picture Theatre.",
   "noApprox": true
  },
  {
@@ -18970,13 +19242,23 @@
   "noApprox": true
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Methodist Chapel"
+  ],
   "address": "Church Street and Bourke Street",
   "type": "",
   "facts": [
    [
     "Capacity",
     "99 seats (as recorded by Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "143 Church Street"
    ]
   ],
   "notes": [],
@@ -18984,33 +19266,42 @@
    {
     "label": "Cinema Treasures theatre 63596",
     "url": "https://cinematreasures.org/theaters/63596"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0495",
   "candidateIds": [
-   "Cinema Treasures:63596"
+   "Cinema Treasures:63596",
+   "NSW State Heritage Inventory:SHI-31"
   ],
   "id": "fca-nsw-0495",
   "state": "NSW",
   "name": "Chapel Theatre",
   "locality": "Glen Innes",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2370",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Chapel Theatre is a cinema at Church Street and Bourke Street, Glen Innes, listed as operating. Recorded capacity: 99 seats.",
+  "summary": "Chapel Theatre is a cinema at Church Street and Bourke Street, Glen Innes, listed as operating. Recorded capacity: 99 seats. Also known as Methodist Chapel.",
   "noApprox": true
  },
  {
   "aliases": [
-   "Majestic Theatre"
+   "Majestic Theatre",
+   "Commercial Building: Roxy Theatre",
+   "now demolished"
   ],
   "address": "117 Meade Street",
   "type": "",
@@ -19018,6 +19309,14 @@
    [
     "Architects",
     "F.J. Madigan (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "Meade Street"
    ]
   ],
   "notes": [],
@@ -19025,28 +19324,35 @@
    {
     "label": "Cinema Treasures theatre 27124",
     "url": "https://cinematreasures.org/theaters/27124"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0496",
   "candidateIds": [
-   "Cinema Treasures:27124"
+   "Cinema Treasures:27124",
+   "NSW State Heritage Inventory:SHI-48"
   ],
   "id": "fca-nsw-0496",
   "state": "NSW",
   "name": "Roxy Theatre",
   "locality": "Glen Innes",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2370",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Roxy Theatre was a cinema at 117 Meade Street, Glen Innes. Also known as Majestic Theatre.",
+  "summary": "Roxy Theatre was a cinema at 117 Meade Street, Glen Innes. Also known as Majestic Theatre, Commercial Building: Roxy Theatre, now demolished.",
   "noApprox": true
  },
  {
@@ -19175,12 +19481,16 @@
  },
  {
   "aliases": [],
-  "address": "",
+  "address": "78 Church Street",
   "type": "",
   "facts": [
    [
     "Capacity",
     "466 seats (as recorded by Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -19188,28 +19498,33 @@
    {
     "label": "Cinema Treasures theatre 69668",
     "url": "https://cinematreasures.org/theaters/69668"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0500",
   "candidateIds": [
-   "Cinema Treasures:69668"
+   "Cinema Treasures:69668",
+   "NSW State Heritage Inventory:SHI-88"
   ],
   "id": "fca-nsw-0500",
   "state": "NSW",
   "name": "Majestic Theatre",
   "locality": "Gloucester",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2422",
-  "level": "D",
-  "levelReason": "cinema name and locality established; no address",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Majestic Theatre was a cinema, Gloucester. Recorded capacity: 466 seats.",
+  "summary": "Majestic Theatre was a cinema at 78 Church Street, Gloucester. Recorded capacity: 466 seats.",
   "noApprox": true
  },
  {
@@ -19435,6 +19750,10 @@
    [
     "Screens",
     "4"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -19442,26 +19761,31 @@
    {
     "label": "Cinema Treasures theatre 57349",
     "url": "https://cinematreasures.org/theaters/57349"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0506",
   "candidateIds": [
-   "Cinema Treasures:57349"
+   "Cinema Treasures:57349",
+   "NSW State Heritage Inventory:SHI-86"
   ],
   "id": "fca-nsw-0506",
   "state": "NSW",
   "name": "Lilac City Cinema",
   "locality": "Goulburn",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2580",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Lilac City Cinema is a cinema at 1 Lilac Place, Goulburn, listed as operating. Recorded capacity: 728 seats.",
   "noApprox": true
@@ -20135,7 +20459,8 @@
  },
  {
   "aliases": [
-   "Empire Picture Palace"
+   "Empire Picture Palace",
+   "Embassy Theatre and interiors"
   ],
   "address": "75 Katoomba Street",
   "type": "",
@@ -20151,6 +20476,14 @@
    [
     "Architects",
     "Guy Crick, Bruce W. Furse (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "73 and 75 Katoomba Street"
    ]
   ],
   "notes": [],
@@ -20158,28 +20491,35 @@
    {
     "label": "Cinema Treasures theatre 36461",
     "url": "https://cinematreasures.org/theaters/36461"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0525",
   "candidateIds": [
-   "Cinema Treasures:36461"
+   "Cinema Treasures:36461",
+   "NSW State Heritage Inventory:SHI-59"
   ],
   "id": "fca-nsw-0525",
   "state": "NSW",
   "name": "Embassy Cinema",
   "locality": "Katoomba",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Blue Mountains",
   "postcode": "2780",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Embassy Cinema was a cinema at 75 Katoomba Street, Katoomba. Recorded capacity: 843 seats. Also known as Empire Picture Palace.",
+  "summary": "Embassy Cinema was a cinema at 75 Katoomba Street, Katoomba. Recorded capacity: 843 seats. Also known as Empire Picture Palace, Embassy Theatre and interiors.",
   "noApprox": true
  },
  {
@@ -20915,6 +21255,10 @@
    [
     "Architects",
     "Henry Eli White (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -20922,26 +21266,31 @@
    {
     "label": "Cinema Treasures theatre 37890",
     "url": "https://cinematreasures.org/theaters/37890"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0543",
   "candidateIds": [
-   "Cinema Treasures:37890"
+   "Cinema Treasures:37890",
+   "NSW State Heritage Inventory:SHI-126"
   ],
   "id": "fca-nsw-0543",
   "state": "NSW",
   "name": "Theatre Royal",
   "locality": "Lithgow",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2790",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Theatre Royal was a cinema at 208 Main Street, Lithgow. Recorded capacity: 1,550 seats. Also known as Royal Cinema.",
   "noApprox": true
@@ -21885,13 +22234,27 @@
   "noApprox": true
  },
  {
-  "aliases": [],
+  "aliases": [
+   "\"Civic Theatre\", Theatre"
+  ],
   "address": "84 Mortimer Street",
   "type": "",
   "facts": [
    [
     "Architectural style",
     "Streamline Moderne (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "84-88 Mortimer Street"
    ]
   ],
   "notes": [],
@@ -21899,28 +22262,40 @@
    {
     "label": "Cinema Treasures theatre 56827",
     "url": "https://cinematreasures.org/theaters/56827"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0568",
   "candidateIds": [
-   "Cinema Treasures:56827"
+   "Cinema Treasures:56827",
+   "NSW State Heritage Inventory:SHI-10",
+   "NSW State Heritage Inventory:SHI-20"
   ],
   "id": "fca-nsw-0568",
   "state": "NSW",
   "name": "Civic Theatre",
   "locality": "Mudgee",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2850",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Civic Theatre was a cinema at 84 Mortimer Street, Mudgee.",
+  "summary": "Civic Theatre was a cinema at 84 Mortimer Street, Mudgee. Also known as \"Civic Theatre\", Theatre.",
   "noApprox": true
  },
  {
@@ -21958,7 +22333,9 @@
   "noApprox": true
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Commercial Premises former Regent Theatre"
+  ],
   "address": "5 Brisbane Street",
   "type": "",
   "facts": [
@@ -21973,6 +22350,14 @@
    [
     "Architects",
     "George Rae (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "3-5 Brisbane Street"
    ]
   ],
   "notes": [],
@@ -21980,28 +22365,35 @@
    {
     "label": "Cinema Treasures theatre 14886",
     "url": "https://cinematreasures.org/theaters/14886"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0571",
   "candidateIds": [
-   "Cinema Treasures:14886"
+   "Cinema Treasures:14886",
+   "NSW State Heritage Inventory:SHI-49"
   ],
   "id": "fca-nsw-0571",
   "state": "NSW",
   "name": "Regent Cinema",
   "locality": "Murwillumbah",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2484",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Regent Cinema is a cinema at 5 Brisbane Street, Murwillumbah, listed as operating. Recorded capacity: 300 seats.",
+  "summary": "Regent Cinema is a cinema at 5 Brisbane Street, Murwillumbah, listed as operating. Recorded capacity: 300 seats. Also known as Commercial Premises former Regent Theatre.",
   "noApprox": true
  },
  {
@@ -22164,6 +22556,14 @@
    [
     "Capacity",
     "1028 seats (as recorded by Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "Bolton Street"
    ]
   ],
   "notes": [],
@@ -22171,26 +22571,33 @@
    {
     "label": "Cinema Treasures theatre 56313",
     "url": "https://cinematreasures.org/theaters/56313"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0576",
   "candidateIds": [
-   "Cinema Treasures:56313"
+   "Cinema Treasures:56313",
+   "NSW State Heritage Inventory:SHI-64"
   ],
   "id": "fca-nsw-0576",
   "state": "NSW",
   "name": "Plaza Theatre",
   "locality": "Narrandera",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2700",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Plaza Theatre was a cinema at 33 Bolton Street, Narrandera. Recorded capacity: 1,028 seats. Also known as Globe Theatre.",
   "noApprox": true
@@ -22388,6 +22795,14 @@
    [
     "Operators",
     "Hoyts Theatres (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "14-16, 18A-18B Alma Road"
    ]
   ],
   "notes": [],
@@ -22395,26 +22810,33 @@
    {
     "label": "Cinema Treasures theatre 41691",
     "url": "https://cinematreasures.org/theaters/41691"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0581",
   "candidateIds": [
-   "Cinema Treasures:41691"
+   "Cinema Treasures:41691",
+   "NSW State Heritage Inventory:SHI-113"
   ],
   "id": "fca-nsw-0581",
   "state": "NSW",
   "name": "Savoy Theatre",
   "locality": "Newcastle",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
   "region": "Newcastle and Hunter Valley",
   "postcode": "2305",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Savoy Theatre is a cinema at 18 Alma Road, New Lambton, Newcastle, listed as operating. Recorded capacity: 792 seats. Also known as Hoyts Theatre.",
   "noApprox": true
@@ -23434,7 +23856,8 @@
  },
  {
   "aliases": [
-   "Ritz Theatre"
+   "Ritz Theatre",
+   "Ritz Theatre Complex"
   ],
   "address": "Horton Street and Clarence Street",
   "type": "",
@@ -23454,6 +23877,18 @@
    [
     "Architects",
     "George Newton Kenworthy (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "22-28 Horton Street; Horton Street"
    ]
   ],
   "notes": [],
@@ -23461,28 +23896,40 @@
    {
     "label": "Cinema Treasures theatre 56828",
     "url": "https://cinematreasures.org/theaters/56828"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0609",
   "candidateIds": [
-   "Cinema Treasures:56828"
+   "Cinema Treasures:56828",
+   "NSW State Heritage Inventory:SHI-104",
+   "NSW State Heritage Inventory:SHI-105"
   ],
   "id": "fca-nsw-0609",
   "state": "NSW",
   "name": "Majestic Cinemas",
   "locality": "Port Macquarrie",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2444",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Majestic Cinemas is a cinema at Horton Street and Clarence Street, Port Macquarrie, listed as operating. Recorded capacity: 850 seats. Also known as Ritz Theatre.",
+  "summary": "Majestic Cinemas is a cinema at Horton Street and Clarence Street, Port Macquarrie, listed as operating. Recorded capacity: 850 seats. Also known as Ritz Theatre, Ritz Theatre Complex.",
   "noApprox": true
  },
  {
@@ -23785,6 +24232,10 @@
    [
     "Architectural style",
     "Spanish Colonial (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -23792,26 +24243,31 @@
    {
     "label": "Cinema Treasures theatre 24531",
     "url": "https://cinematreasures.org/theaters/24531"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0617",
   "candidateIds": [
-   "Cinema Treasures:24531"
+   "Cinema Treasures:24531",
+   "NSW State Heritage Inventory:SHI-101"
   ],
   "id": "fca-nsw-0617",
   "state": "NSW",
   "name": "Richmond Regent Twin Cinema",
   "locality": "Richmond",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
   "region": "Western Sydney",
   "postcode": "2753",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Richmond Regent Twin Cinema is a cinema at 145 Windsor Street, Richmond, listed as operating. Recorded capacity: 548 seats. Also known as Regent Theatre.",
   "noApprox": true
@@ -23938,7 +24394,8 @@
  },
  {
   "aliases": [
-   "Roseville Theatre"
+   "Roseville Theatre",
+   "Roseville Cinema"
   ],
   "address": "112 Pacific Highway",
   "type": "",
@@ -23950,6 +24407,14 @@
    [
     "Screens",
     "2"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "112-116 Pacific Highway"
    ]
   ],
   "notes": [],
@@ -23957,28 +24422,35 @@
    {
     "label": "Cinema Treasures theatre 22386",
     "url": "https://cinematreasures.org/theaters/22386"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0622",
   "candidateIds": [
-   "Cinema Treasures:22386"
+   "Cinema Treasures:22386",
+   "NSW State Heritage Inventory:SHI-106"
   ],
   "id": "fca-nsw-0622",
   "state": "NSW",
   "name": "Roseville Cinemas",
   "locality": "Roseville",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
   "region": "North Shore",
   "postcode": "2069",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Roseville Cinemas is a cinema at 112 Pacific Highway, Roseville, listed as operating. Recorded capacity: 475 seats. Also known as Roseville Theatre.",
+  "summary": "Roseville Cinemas is a cinema at 112 Pacific Highway, Roseville, listed as operating. Recorded capacity: 475 seats. Also known as Roseville Theatre, Roseville Cinema.",
   "noApprox": true
  },
  {
@@ -24434,7 +24906,9 @@
   "noApprox": true
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Savoy Picture Theatre"
+  ],
   "address": "68 Mitchell Street",
   "type": "",
   "facts": [
@@ -24449,6 +24923,10 @@
    [
     "Operators",
     "Fullers Theatres Pty. Ltd. (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -24456,28 +24934,33 @@
    {
     "label": "Cinema Treasures theatre 68096",
     "url": "https://cinematreasures.org/theaters/68096"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0635",
   "candidateIds": [
-   "Cinema Treasures:68096"
+   "Cinema Treasures:68096",
+   "NSW State Heritage Inventory:SHI-111"
   ],
   "id": "fca-nsw-0635",
   "state": "NSW",
   "name": "Savoy Theatre",
   "locality": "Stockton",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Newcastle and Hunter Valley",
   "postcode": "2295",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Savoy Theatre was a cinema at 68 Mitchell Street, Stockton. Recorded capacity: 745 seats.",
+  "summary": "Savoy Theatre was a cinema at 68 Mitchell Street, Stockton. Recorded capacity: 745 seats. Also known as Savoy Picture Theatre.",
   "noApprox": true
  },
  {
@@ -25133,6 +25616,14 @@
    [
     "Architects",
     "Jorn Utzon (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "Circular Quay East"
    ]
   ],
   "notes": [],
@@ -25140,26 +25631,33 @@
    {
     "label": "Cinema Treasures theatre 58028",
     "url": "https://cinematreasures.org/theaters/58028"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0655",
   "candidateIds": [
-   "Cinema Treasures:58028"
+   "Cinema Treasures:58028",
+   "NSW State Heritage Inventory:SHI-122"
   ],
   "id": "fca-nsw-0655",
   "state": "NSW",
   "name": "Sydney Opera House",
   "locality": "Sydney",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
   "region": "Sydney CBD",
   "postcode": "2000",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Sydney Opera House is a cinema at 2A Macquarie Street, Sydney, listed as operating. Recorded capacity: 2,679 seats.",
   "noApprox": true
@@ -25428,7 +25926,8 @@
  },
  {
   "aliases": [
-   "Regent Theatre"
+   "Regent Theatre",
+   "Regent Cinema"
   ],
   "address": "3-5 Brisbane Street",
   "type": "",
@@ -25448,6 +25947,10 @@
    [
     "Operators",
     "Hoyts Theatres (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
    ]
   ],
   "notes": [],
@@ -25455,28 +25958,33 @@
    {
     "label": "Cinema Treasures theatre 41447",
     "url": "https://cinematreasures.org/theaters/41447"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0662",
   "candidateIds": [
-   "Cinema Treasures:41447"
+   "Cinema Treasures:41447",
+   "NSW State Heritage Inventory:SHI-99"
   ],
   "id": "fca-nsw-0662",
   "state": "NSW",
   "name": "Regent Cinemas",
   "locality": "Tamworth",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2340",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Regent Cinemas was a cinema at 3-5 Brisbane Street, Tamworth. Recorded capacity: 933 seats. Also known as Regent Theatre.",
+  "summary": "Regent Cinemas was a cinema at 3-5 Brisbane Street, Tamworth. Recorded capacity: 933 seats. Also known as Regent Theatre, Regent Cinema.",
   "noApprox": true
  },
  {
@@ -25649,7 +26157,8 @@
  },
  {
   "aliases": [
-   "King's Theatre"
+   "King's Theatre",
+   "Kings Theatre"
   ],
   "address": "264-270 Lawrence Hargrave Drive",
   "type": "",
@@ -25665,6 +26174,14 @@
    [
     "Architects",
     "Clifford M. Chard, Lewis Kaberry (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "264 - 270 Lawrence Hargrave Drive"
    ]
   ],
   "notes": [],
@@ -25672,28 +26189,35 @@
    {
     "label": "Cinema Treasures theatre 32282",
     "url": "https://cinematreasures.org/theaters/32282"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0667",
   "candidateIds": [
-   "Cinema Treasures:32282"
+   "Cinema Treasures:32282",
+   "NSW State Heritage Inventory:SHI-60"
   ],
   "id": "fca-nsw-0667",
   "state": "NSW",
   "name": "Anita's Theatre",
   "locality": "Thirroul",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
   "region": "Illawarra and South Coast",
   "postcode": "2515",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Anita's Theatre is a cinema at 264-270 Lawrence Hargrave Drive, Thirroul, listed as operating. Recorded capacity: 1,560 seats. Also known as King's Theatre.",
+  "summary": "Anita's Theatre is a cinema at 264-270 Lawrence Hargrave Drive, Thirroul, listed as operating. Recorded capacity: 1,560 seats. Also known as King's Theatre, Kings Theatre.",
   "noApprox": true
  },
  {
@@ -26556,7 +27080,7 @@
   "id": "fca-nsw-0689",
   "state": "NSW",
   "name": "Gothic Theatre",
-  "locality": "Willoughby North",
+  "locality": "Willoughby",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -26566,7 +27090,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Gothic Theatre was a cinema at 303 Penshurst Street, Willoughby North, Willoughby North. Also known as Hoyts Willoughby Theatre.",
+  "summary": "Gothic Theatre was a cinema at 303 Penshurst Street, Willoughby North, Willoughby. Also known as Hoyts Willoughby Theatre.",
   "noApprox": true
  },
  {
@@ -26606,56 +27130,6 @@
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
   "summary": "Royal Picture Theatre was a cinema at 266 George Street, Windsor. Recorded capacity: 692 seats.",
-  "noApprox": true
- },
- {
-  "aliases": [
-   "Crown Picture Palace",
-   "New Crown Theatre"
-  ],
-  "address": "Keira Street and Crown Street",
-  "type": "",
-  "facts": [
-   [
-    "Architectural style",
-    "Art Deco (Cinema Treasures)"
-   ],
-   [
-    "Architects",
-    "Clifford M. Chard, Guy Crick, Bruce W. Furse, Lewis Kaberry (Cinema Treasures)"
-   ],
-   [
-    "Operators",
-    "Greater Union Theatres (Cinema Treasures)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 55988",
-    "url": "https://cinematreasures.org/theaters/55988"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-0691",
-  "candidateIds": [
-   "Cinema Treasures:55988"
-  ],
-  "id": "fca-nsw-0691",
-  "state": "NSW",
-  "name": "Crown Theatre",
-  "locality": "Wollongong",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Illawarra and South Coast",
-  "postcode": "2500",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Crown Theatre was a cinema at Keira Street and Crown Street, Wollongong. Also known as Crown Picture Palace, New Crown Theatre.",
   "noApprox": true
  },
  {
@@ -26805,6 +27279,14 @@
    [
     "Architects",
     "Guy Crick, Bruce W. Furse (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "173 Comur Street"
    ]
   ],
   "notes": [],
@@ -26812,26 +27294,33 @@
    {
     "label": "Cinema Treasures theatre 57352",
     "url": "https://cinematreasures.org/theaters/57352"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-NSW-0695",
   "candidateIds": [
-   "Cinema Treasures:57352"
+   "Cinema Treasures:57352",
+   "NSW State Heritage Inventory:SHI-84"
   ],
   "id": "fca-nsw-0695",
   "state": "NSW",
   "name": "Liberty Theatre",
   "locality": "Yass",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
   "region": "Regional and rural NSW",
   "postcode": "2582",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Liberty Theatre was a cinema at 171 Comur Street, Yass. Also known as Comur Theatre.",
   "noApprox": true
@@ -26957,105 +27446,6 @@
   "noApprox": true
  },
  {
-  "aliases": [
-   "Sewell's Picture Show",
-   "Roxy Garden Theatre"
-  ],
-  "address": "Darling Street and Birchgrove Road",
-  "type": "",
-  "facts": [
-   [
-    "Architectural style",
-    "Art Deco (Cinema Treasures)"
-   ],
-   [
-    "Architects",
-    "Guy Crick, Bruce W. Furse (Cinema Treasures)"
-   ],
-   [
-    "Operators",
-    "Greater Union Theatres (Cinema Treasures)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 41710",
-    "url": "https://cinematreasures.org/theaters/41710"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-0700",
-  "candidateIds": [
-   "Cinema Treasures:41710"
-  ],
-  "id": "fca-nsw-0700",
-  "state": "NSW",
-  "name": "Balmain Kings Theatre",
-  "locality": "Birchgrove",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Inner West",
-  "postcode": "2041",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Balmain Kings Theatre was a cinema at Darling Street and Birchgrove Road, Birchgrove. Also known as Sewell's Picture Show, Roxy Garden Theatre.",
-  "noApprox": true
- },
- {
-  "aliases": [
-   "Six Ways Theatre"
-  ],
-  "address": "113-115 Hall Street",
-  "type": "",
-  "facts": [
-   [
-    "Architectural style",
-    "Adam (Cinema Treasures)"
-   ],
-   [
-    "Architects",
-    "Charles Bohringer (Cinema Treasures)"
-   ],
-   [
-    "Operators",
-    "Hoyts Theatres (Cinema Treasures)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 41065",
-    "url": "https://cinematreasures.org/theaters/41065"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-0701",
-  "candidateIds": [
-   "Cinema Treasures:41065"
-  ],
-  "id": "fca-nsw-0701",
-  "state": "NSW",
-  "name": "Hoyts Bondi Beach Six Ways Theatre",
-  "locality": "Bondi Beach",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Eastern Suburbs",
-  "postcode": "2026",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Hoyts Bondi Beach Six Ways Theatre was a cinema at 113-115 Hall Street, Bondi Beach. Also known as Six Ways Theatre.",
-  "noApprox": true
- },
- {
   "aliases": [],
   "address": "Falcon Street at Alexander Street",
   "type": "",
@@ -27149,61 +27539,6 @@
  },
  {
   "aliases": [],
-  "address": "39-47 St. Pauls Street",
-  "type": "",
-  "facts": [
-   [
-    "Capacity",
-    "1813 seats (as recorded by Cinema Treasures)"
-   ],
-   [
-    "Screens",
-    "6"
-   ],
-   [
-    "Architectural style",
-    "Art Deco (Cinema Treasures)"
-   ],
-   [
-    "Architects",
-    "Aaron M. Bolot (Cinema Treasures)"
-   ],
-   [
-    "Operators",
-    "Hoyts Cinemas (Cinema Treasures)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 22329",
-    "url": "https://cinematreasures.org/theaters/22329"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-0706",
-  "candidateIds": [
-   "Cinema Treasures:22329"
-  ],
-  "id": "fca-nsw-0706",
-  "state": "NSW",
-  "name": "Ritz Cinema",
-  "locality": "St Pauls",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "operating",
-  "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
-  "region": "Eastern Suburbs",
-  "postcode": "2031",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Ritz Cinema is a cinema at 39-47 St. Pauls Street, St Pauls, listed as operating. Recorded capacity: 1,813 seats.",
-  "noApprox": true
- },
- {
-  "aliases": [],
   "address": "Pitt Street",
   "type": "",
   "facts": [],
@@ -27234,6 +27569,1389 @@
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
   "summary": "News-Luxe was a cinema at Pitt Street, Sydney.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "269 Brunker Road",
+  "type": "hall",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0708",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-81"
+  ],
+  "id": "fca-nsw-0708",
+  "state": "NSW",
+  "name": "Kitchener Hall",
+  "locality": "Adamstown",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Newcastle and Hunter Valley",
+  "postcode": "2289",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Kitchener Hall was a hall used for film screenings at 269 Brunker Road, Adamstown.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "84 Tumut Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0709",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-14",
+   "NSW State Heritage Inventory:SHI-24"
+  ],
+  "id": "fca-nsw-0709",
+  "state": "NSW",
+  "name": "Adelonia Theatre",
+  "locality": "Adelong",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2729",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Adelonia Theatre was a cinema at 84 Tumut Street, Adelong.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "34 Albury Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0710",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-63"
+  ],
+  "id": "fca-nsw-0710",
+  "state": "NSW",
+  "name": "Picture Theatre",
+  "locality": "Ashford",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2361",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Picture Theatre was a cinema at 34 Albury Street, Ashford.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "100 Queen Street",
+  "type": "hall",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0711",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-42"
+  ],
+  "id": "fca-nsw-0711",
+  "state": "NSW",
+  "name": "Clifton Hall",
+  "locality": "Barraba",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2347",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Clifton Hall was a hall used for film screenings at 100 Queen Street, Barraba.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "36 Jindabyne Road",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0712",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-96"
+  ],
+  "id": "fca-nsw-0712",
+  "state": "NSW",
+  "name": "Picture Theatre",
+  "locality": "Berridale",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2628",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Picture Theatre was a cinema at 36 Jindabyne Road, Berridale.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "24 Oxley Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0713",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-38"
+  ],
+  "id": "fca-nsw-0713",
+  "state": "NSW",
+  "name": "Cinema, Former",
+  "locality": "Bourke",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2840",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Cinema, Former was a cinema at 24 Oxley Street, Bourke.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "325-327 Bong Bong Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0714",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-53"
+  ],
+  "id": "fca-nsw-0714",
+  "state": "NSW",
+  "name": "Empire Cinema",
+  "locality": "Bowral",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2576",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Empire Cinema was a cinema at 325-327 Bong Bong Street, Bowral.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "92A Young Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0715",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-57"
+  ],
+  "id": "fca-nsw-0715",
+  "state": "NSW",
+  "name": "Everyones Theatre",
+  "locality": "Carrington",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Newcastle and Hunter Valley",
+  "postcode": "2294",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Everyones Theatre was a cinema at 92A Young Street, Carrington.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "198-202 Vincent Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0716",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-36"
+  ],
+  "id": "fca-nsw-0716",
+  "state": "NSW",
+  "name": "Cinema",
+  "locality": "Cessnock",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Newcastle and Hunter Valley",
+  "postcode": "2325",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Cinema was a cinema at 198-202 Vincent Street, Cessnock.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "173 Vincent Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0717",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-102"
+  ],
+  "id": "fca-nsw-0717",
+  "state": "NSW",
+  "name": "Regent Theatre",
+  "locality": "Cessnock",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Newcastle and Hunter Valley",
+  "postcode": "2325",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Regent Theatre was a cinema at 173 Vincent Street, Cessnock.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "49 Wilson Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0718",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-54"
+  ],
+  "id": "fca-nsw-0718",
+  "state": "NSW",
+  "name": "Enclosed cinema",
+  "locality": "Collarenebri",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2833",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Enclosed cinema was a cinema at 49 Wilson Street, Collarenebri.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "45 Wilson Street",
+  "type": "open-air",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0719",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-94"
+  ],
+  "id": "fca-nsw-0719",
+  "state": "NSW",
+  "name": "Open air cinema",
+  "locality": "Collarenebri",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2833",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Open air cinema was a open-air picture venue at 45 Wilson Street, Collarenebri.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "672 King Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0720",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-68"
+  ],
+  "id": "fca-nsw-0720",
+  "state": "NSW",
+  "name": "St Peter's Theatre Façade",
+  "locality": "Erskineville",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Inner West",
+  "postcode": "2043",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "St Peter's Theatre Façade was a cinema at 672 King Street, Erskineville.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "Broad Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0721",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-34"
+  ],
+  "id": "fca-nsw-0721",
+  "state": "NSW",
+  "name": "Cinema",
+  "locality": "Eugowra",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2806",
+  "level": "C",
+  "levelReason": "provisional historical address from one source",
+  "review": "awaiting editorial review",
+  "summary": "Cinema was a cinema at Broad Street, Eugowra.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "52 Goldsmith Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0722",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-85"
+  ],
+  "id": "fca-nsw-0722",
+  "state": "NSW",
+  "name": "Liedertafel Theatre",
+  "locality": "Goulburn",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2580",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Liedertafel Theatre was a cinema at 52 Goldsmith Street, Goulburn.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "149 Oliver Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0723",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-125"
+  ],
+  "id": "fca-nsw-0723",
+  "state": "NSW",
+  "name": "Theatre",
+  "locality": "Grafton",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2460",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Theatre was a cinema at 149 Oliver Street, Grafton.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "300-304 Banna Avenue",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0724",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-87"
+  ],
+  "id": "fca-nsw-0724",
+  "state": "NSW",
+  "name": "Lyceum Theatre",
+  "locality": "Griffith",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2680",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Lyceum Theatre was a cinema at 300-304 Banna Avenue, Griffith.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "155 Peats Ferry Road",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0725",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-76"
+  ],
+  "id": "fca-nsw-0725",
+  "state": "NSW",
+  "name": "Hornsby Cinema",
+  "locality": "Hornsby",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "North Shore",
+  "postcode": "2077",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Hornsby Cinema was a cinema at 155 Peats Ferry Road, Hornsby.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "101 Old Bells Line of Road",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0727",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-44"
+  ],
+  "id": "fca-nsw-0727",
+  "state": "NSW",
+  "name": "Collectors Theatre, The",
+  "locality": "Kurrajong",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Western Sydney",
+  "postcode": "2758",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Collectors Theatre, The was a cinema at 101 Old Bells Line of Road, Kurrajong.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "7 Geneva Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0728",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-82"
+  ],
+  "id": "fca-nsw-0728",
+  "state": "NSW",
+  "name": "Kyogle Roxy Theatre",
+  "locality": "Kyogle",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2474",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Kyogle Roxy Theatre was a cinema at 7 Geneva Street, Kyogle.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "391 The Entrance Road (corner Thompson Street)",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0729",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-112"
+  ],
+  "id": "fca-nsw-0729",
+  "state": "NSW",
+  "name": "Savoy Theatre",
+  "locality": "Long Jetty",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Central Coast",
+  "postcode": "2261",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Savoy Theatre was a cinema at 391 The Entrance Road (corner Thompson Street), Long Jetty.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "2 Hill Street",
+  "type": "hall",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0730",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-50"
+  ],
+  "id": "fca-nsw-0730",
+  "state": "NSW",
+  "name": "Community Hall / Picture Theatre, Two Cottages & Garden",
+  "locality": "Lyndhurst",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2797",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Community Hall / Picture Theatre, Two Cottages & Garden was a hall used for film screenings at 2 Hill Street, Lyndhurst.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "221 - 225 River Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0731",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-69"
+  ],
+  "id": "fca-nsw-0731",
+  "state": "NSW",
+  "name": "theatre façade",
+  "locality": "Maclean",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2463",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "theatre façade was a cinema at 221 - 225 River Street, Maclean.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "59 Bank Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0732",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-35"
+  ],
+  "id": "fca-nsw-0732",
+  "state": "NSW",
+  "name": "Cinema",
+  "locality": "Molong",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2866",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Cinema was a cinema at 59 Bank Street, Molong.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "85 High Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0733",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-33"
+  ],
+  "id": "fca-nsw-0733",
+  "state": "NSW",
+  "name": "Cinema",
+  "locality": "Morpeth",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Newcastle and Hunter Valley",
+  "postcode": "2321",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Cinema was a cinema at 85 High Street, Morpeth.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "17 Bridge Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0734",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-62"
+  ],
+  "id": "fca-nsw-0734",
+  "state": "NSW",
+  "name": "picture theatre",
+  "locality": "Muswellbrook",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Newcastle and Hunter Valley",
+  "postcode": "2333",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "picture theatre was a cinema at 17 Bridge Street, Muswellbrook.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "669 Hunter Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0735",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-127"
+  ],
+  "id": "fca-nsw-0735",
+  "state": "NSW",
+  "name": "Theatre Royal",
+  "locality": "Newcastle West",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Newcastle and Hunter Valley",
+  "postcode": "2302",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Theatre Royal was a cinema at 669 Hunter Street, Newcastle West.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "118 - 132 Enmore Road",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0736",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-55"
+  ],
+  "id": "fca-nsw-0736",
+  "state": "NSW",
+  "name": "Enmore Theatre",
+  "locality": "Newtown",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Inner West",
+  "postcode": "2042",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Enmore Theatre was a cinema at 118 - 132 Enmore Road, Newtown.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "311-313 Summer Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0737",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-120"
+  ],
+  "id": "fca-nsw-0737",
+  "state": "NSW",
+  "name": "Strand Theatre",
+  "locality": "Orange",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2800",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Strand Theatre was a cinema at 311-313 Summer Street, Orange.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "25 First Avenue",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0738",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-114"
+  ],
+  "id": "fca-nsw-0738",
+  "state": "NSW",
+  "name": "Sawtell Cinema",
+  "locality": "Sawtell",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2452",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Sawtell Cinema was a cinema at 25 First Avenue, Sawtell.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "81 Lakeview Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0739",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-83"
+  ],
+  "id": "fca-nsw-0739",
+  "state": "NSW",
+  "name": "Lakeview Street Theatre",
+  "locality": "Speers Point",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Newcastle and Hunter Valley",
+  "postcode": "2284",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Lakeview Street Theatre was a cinema at 81 Lakeview Street, Speers Point.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "78-80 Commonwealth Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0740",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-58"
+  ],
+  "id": "fca-nsw-0740",
+  "state": "NSW",
+  "name": "\"Paramount Pictures\"",
+  "locality": "Surry Hills",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Eastern Suburbs",
+  "postcode": "2010",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "\"Paramount Pictures\" was a cinema at 78-80 Commonwealth Street, Surry Hills.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "36 Sea street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0741",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-17",
+   "NSW State Heritage Inventory:SHI-27"
+  ],
+  "id": "fca-nsw-0741",
+  "state": "NSW",
+  "name": "Bandbox Theatre",
+  "locality": "West Kempsey",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2440",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Bandbox Theatre was a cinema at 36 Sea street, West Kempsey.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "335-339 Princes Highway",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0742",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-73"
+  ],
+  "id": "fca-nsw-0742",
+  "state": "NSW",
+  "name": "Vista Theatre",
+  "locality": "Woonona",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Illawarra and South Coast",
+  "postcode": "2517",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Vista Theatre was a cinema at 335-339 Princes Highway, Woonona.",
+  "noApprox": true
+ },
+ {
+  "aliases": [],
+  "address": "22 High Street",
+  "type": "",
+  "facts": [
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-NSW-0743",
+  "candidateIds": [
+   "NSW State Heritage Inventory:SHI-132"
+  ],
+  "id": "fca-nsw-0743",
+  "state": "NSW",
+  "name": "Yamba High Street Picture Theatre, Former",
+  "locality": "Yamba",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
+  "published": "27 November 2026",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
+  "region": "Regional and rural NSW",
+  "postcode": "2464",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "review": "awaiting editorial review",
+  "summary": "Yamba High Street Picture Theatre, Former was a cinema at 22 High Street, Yamba.",
   "noApprox": true
  }
 ]

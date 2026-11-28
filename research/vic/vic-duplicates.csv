@@ -45,6 +45,7 @@ merged source rows,caarp:422,Hoyts Cinema Centre,vhd:64476,Hoyts Cinema Centre,3
 merged source rows,caarp:424,Hoyts Mid-City,ct:30653,Mid City Chinatown Cinema,3000,same name and locality (no address to compare)
 merged source rows,caarp:433,Tivoli,ct:52919,Tivoli Theatre,3000,same street address
 merged source rows,caarp:433,Tivoli,vhd:184288,Tivoli Theatre,3000,"same street, nearby number, same name"
+merged source rows,caarp:434,Roma Cinema,ct:52930,Roma Cinema,3000,same street address
 merged source rows,caarp:157,Temperance Hall,ct:52962,Savoy Theatre,3000,same name and locality (no address to compare)
 merged source rows,caarp:438,Kino,ct:24007,Palace Kino Cinemas,3000,"same street, nearby number, same name"
 merged source rows,caarp:447,Skating Ring,ct:52941,Bryson Theatre,3000,same street address
@@ -92,6 +93,7 @@ merged source rows,caarp:210,Empire,ct:52704,Empire Theatre,3056,same street add
 merged source rows,caarp:194,Liberty,vhd:66214,Liberty Theatre,3056,same name and locality (no address to compare)
 merged source rows,caarp:377,Royal Hall,ct:52761,Royal Hall,3031,same street address
 merged source rows,caarp:163,Crown,ct:52762,Newmarket Theatre,3031,same street address
+merged source rows,caarp:376,Kensington Theatre,ct:52760,Kensington Theatre,3031,same street address
 merged source rows,caarp:382,Thames Picture Theatre,ct:52766,Thames Picture Theatre,3011,same street and name
 merged source rows,caarp:384,Grand Theatre,ct:36426,Grand Theatre,3011,same street address
 merged source rows,caarp:379,Barkly,ct:15824,Barkly Theatre,3011,same street address
@@ -101,9 +103,9 @@ merged source rows,caarp:255,La Scala Theatre,ct:36436,La Scala Cinema,3011,same
 merged source rows,caarp:379,Barkly,vhd:501,Barkly Theatre,footscray,"same street, nearby number, same name"
 merged source rows,caarp:379,Barkly,vhd:28124,Barkly Theatre,footscray,"same street, nearby number, same name"
 merged source rows,caarp:399,South Street,ct:52779,South Street Theatre,3046,same street and name
+merged source rows,caarp:404,Palace,caarp:395,Palace Theatre,3122,same street address
 merged source rows,caarp:404,Palace,ct:52776,Hoyts Palace Theatre,3122,same street address
 merged source rows,caarp:394,Grace Park Hall/ Glen,ct:38311,Lido Cinemas,3122,same name and locality (no address to compare)
-merged source rows,caarp:395,Palace Theatre,ct:52776,Hoyts Palace Theatre,3122,same street address
 merged source rows,caarp:403,Vogue,ct:23564,Vogue Theatre,3122,"same street, nearby number, same name"
 merged source rows,caarp:393,Apollo,ct:28924,Apollo Theatre,3122,same street address
 merged source rows,caarp:413,Civic,ct:32022,Civic Theatre,3140,same street and name
@@ -111,8 +113,8 @@ merged source rows,caarp:413,Civic,vhd:115534,Mechanics Institute; Free Library 
 merged source rows,caarp:475,Merlynston Progress Assembly Hall,ct:52800,Progress Theatre,3058,same street address
 merged source rows,caarp:336,Grand Theatre,ct:28839,Hoyts Grand Theatre,3058,same street address
 merged source rows,caarp:338,Progress,ct:36417,Progress Theatre,3058,same street address
+merged source rows,caarp:338,Progress,vhd:59082,West Coburg Progress Association Hall & Cinema,3058,"same street, nearby number, same name"
 merged source rows,caarp:337,Plaza,ct:52723,Plaza Theatre,3058,same street address
-merged source rows,ct:36417,Progress Theatre,vhd:59082,West Coburg Progress Association Hall & Cinema,3058,"same street, nearby number, same name"
 merged source rows,caarp:605,Olympic Twin,ct:35414,Hoyts Northland,3072,same street and name
 merged source rows,caarp:506,Star,ct:27929,St. James Theatre,3072,same street address
 merged source rows,caarp:507,Circle Theatre,ct:27931,Hoyts Circle Theatre,3072,"same street, nearby number, same name"
@@ -147,6 +149,7 @@ merged source rows,caarp:162,Universal,ct:52755,Universal Cinema,fitzroy,same st
 merged source rows,caarp:366,Panorama Twin,ct:52751,Panorama Twin,fitzroy,same street address
 merged source rows,ct:7064,Hoyts Regent Fitzroy,ct:52754,Solway Picture Theatre,fitzroy,same street address
 merged source rows,ct:31535,Lyric Theatre,vhd:96863,"Theatre interior, former",fitzroy,same street address
+merged source rows,caarp:864,Waverley,ct:52752,Waverley Theatre,3065,same street address
 merged source rows,caarp:479,Moonee Ponds Theatre,ct:31909,Moonee Theatre,3039,same street address
 merged source rows,caarp:483,Paramount,ct:52811,Regent Theatre,3195,same street address
 merged source rows,caarp:496,Plaza,ct:52820,Plaza Theatre,3195,"same street, nearby number, same name"
@@ -165,6 +168,7 @@ merged source rows,caarp:502,Lyric Prahran,ct:52825,Lyric Theatre,3181,same stre
 merged source rows,caarp:562,Royal Theatre,ct:52909,Hoyts Royal Windsor,3181,same street address
 merged source rows,caarp:504,Empress,ct:52827,Hoyts Empress Prahran,3181,same street address
 merged source rows,caarp:199,Windsor,ct:52906,Hoyts Windsor Theatre,3181,same street address
+merged source rows,caarp:501,Royal Picture Theatre,ct:52909,Hoyts Royal Windsor,3181,same street address
 merged source rows,caarp:523,Regal,ct:52856,Regal Theatre,3205,"same street number, street name spelt differently"
 merged source rows,caarp:538,St Kilda Bioscope Theatre,ct:52876,St. Kilda Bioscope Theatre,3182,same street address
 merged source rows,caarp:542,Diamond Picture Theatre,ct:52881,Diamond Picture Theatre,3182,same name and locality (no address to compare)
@@ -188,11 +192,13 @@ merged source rows,caarp:559,Williamstown PIcture Theatre,ct:52904,Hoyts Shore W
 merged source rows,caarp:560,Pavilion,ct:31908,New Empress Theatre,3016,"same street, nearby number, same name"
 merged source rows,caarp:472,Melton Twin,ct:52794,Melton Cinema Centre,3337,same street address
 merged source rows,caarp:164,Crown,ct:52836,Valhalla Cinema,3121,same name and locality (no address to compare)
+merged source rows,caarp:513,Kings Picture Theatre,ct:52831,Kings Picture Theatre,3121,same street address
 merged source rows,caarp:515,Oriental Theatre,ct:52834,Oriental Theatre,3121,same street address
 merged source rows,caarp:512,Richmond Cinema,ct:52830,Hoyts Richmond Cinema,3121,same street address
 merged source rows,caarp:512,Richmond Cinema,vhd:66939,Hoyt's Cinema,3121,same street address
 merged source rows,caarp:319,Burnley,ct:15829,Burnley Theatre,3121,same street address
 merged source rows,caarp:319,Burnley,vhd:67210,Burnley Theatre,3121,same street address
+merged source rows,caarp:319,Burnley,vhd:103087,Burnley Theatre,3121,same street address
 merged source rows,caarp:144,Globe Theatre,ct:52833,Globe Theatre,3121,same street address
 merged source rows,caarp:516,Richmond Arts Theatre,ct:52835,Arts Theatre,3121,same street address
 merged source rows,caarp:514,Pumpkin Theatre,ct:52832,Pumpkin Theatre,3121,same street address
@@ -203,9 +209,10 @@ merged source rows,caarp:137,Carlton Theatre,ct:15849,Carlton Movie House,carlto
 merged source rows,caarp:137,Carlton Theatre,vhd:64894,Carlton Theatre,carlton,same street address
 merged source rows,vhd:5446,La Mama Theatre Building,vhd:64896,La Mama Theatre,carlton,same street address
 merged source rows,caarp:264,Our Theatre/ Broadway,ct:52715,Hoyts Broadway Theatre,3124,same street address
+merged source rows,caarp:402,Regal Theatre,ct:52783,Regal Hartwell,3124,same street and name
 merged source rows,caarp:341,Eclipse,ct:52724,Eclipse Theatre,3066,same street address
 merged source rows,caarp:340,Austral,ct:31537,Austral Theatre,3066,"same street, nearby number, same name"
-merged source rows,ct:31537,Austral Theatre,vhd:104048,Austral Picture Theatre,3066,same street address
+merged source rows,caarp:340,Austral,vhd:104048,Austral Picture Theatre,3066,"same street, nearby number, same name"
 merged source rows,caarp:355,Elster,ct:15850,Classic Cinema,3185,same street address
 merged source rows,caarp:355,Elster,vhd:65624,Elsternwick Theatre,3185,same street address
 merged source rows,caarp:390,Gardenvale,ct:52774,Nepean Theatre,3185,same name and locality (no address to compare)
@@ -233,7 +240,6 @@ merged source rows,caarp:1988,Beach Theatre,vhd:66414,Beach Theatre,3206,same st
 merged source rows,caarp:307,Hoyts Centre Brighton,ct:36441,Palace Brighton Bay,3186,same name and locality (no address to compare)
 merged source rows,caarp:305,Prince George,ct:52696,Prince George Theatre,3186,same street address
 merged source rows,caarp:314,Lygon Hoyts,ct:31895,Lygon Theatre,3057,same street address
-merged source rows,caarp:487,Argosy,ct:52815,Argosy Theatre,murrumbeena,same name and locality (no address to compare)
 merged source rows,caarp:329,Camden,ct:32011,Camden Theatre,3162,"same street, nearby number, same name"
 merged source rows,caarp:333,Cheltenham Memorial Hall,ct:52720,Memorial Hall,3192,same street address
 merged source rows,caarp:574,Hoyts Drive-in,vhd:26682,Coburg Drive-In,coburg,drive-in with the same name in the same locality
@@ -270,7 +276,6 @@ merged source rows,caarp:359,Southern Cross,ct:52744,Regal Theatre,3040,same str
 merged source rows,caarp:388,Palais Picture Theatre,ct:52768,Frankston Plaza Theatre,3199,same street and name
 merged source rows,caarp:389,Frankston Picture Theatre,ct:35417,Village 1 & 2,3199,same name and locality (no address to compare)
 merged source rows,caarp:713,Hoyts Drive-in,ct:52090,Village Twin Drive-In,3199,drive-in with the same name in the same locality
-merged source rows,caarp:398,Hampton Picture Theatre,ct:52782,Hoyts Southern Theatre,hampton,same name and locality (no address to compare)
 merged source rows,caarp:494,Plaza,ct:45334,Plaza Theatre,3166,"same street, nearby number, same name"
 merged source rows,caarp:266,Skyline,ct:52151,Oakleigh Skyline Hoyts Drive-In,3166,drive-in with the same name in the same locality
 merged source rows,caarp:155,Paramount,ct:32013,Paramount Theatre,3166,same street address
@@ -320,10 +325,13 @@ merged source rows,caarp:572,Hoyts Drive-in,ct:30804,Hoyts Doncaster Drive-In,31
 merged source rows,caarp:707,Hoyts Drive-in,ct:30805,Hoyts Wantirna Drive-In,3152,drive-in with the same name in the same locality
 merged source rows,caarp:707,Hoyts Drive-in,vhd:65988,Wantirna Drive-In,3152,drive-in with the same name in the same locality
 merged source rows,ct:63051,Village Cinemas Knox,ct:31904,Village 10,3152,same street address
+merged source rows,caarp:351,State Film Centre,ct:52728,Treasury Theatre,3002,same street address
+merged source rows,caarp:827,Casino Picture Gardens,ct:52729,Casino Picture Theatre,3002,same street address
 merged source rows,caarp:412,Village Twin,ct:52792,Village Twin,3180,same name and locality (no address to compare)
 merged source rows,caarp:820,Globe Theatre,ct:35595,Globe Theatre,3241,same street and name
 merged source rows,caarp:820,Globe Theatre,vhd:123794,Globe Theatre,3241,same street and name
 merged source rows,caarp:820,Globe Theatre,vhd:112523,Globe Theatre,winchelsea,same street and name
+merged source rows,caarp:931,Astor,ct:56315,Embassy Theatre,3220,same street and name
 merged source rows,caarp:973,Geelong Theatre,ct:32016,Village Geelong,3220,same street address
 merged source rows,caarp:973,Geelong Theatre,vhd:16168,Geelong Picture Theatre,3220,same street address
 merged source rows,caarp:974,Regent,ct:32017,Regent Theatre,3220,"same street, nearby number, same name"
@@ -343,10 +351,11 @@ merged source rows,caarp:1251,Valley,ct:53157,Latrobe Cinema,3844,same street an
 merged source rows,caarp:2097,Village Drive-in,ct:59799,Traralgon Village Drive-In,3844,drive-in with the same name in the same locality
 merged source rows,caarp:1063,Victory,vhd:68949,Roxy Theatre,3490,same street and name
 merged source rows,caarp:893,Regent,ct:36448,Palace Regent Ballarat,3350,same street address
+merged source rows,caarp:893,Regent,vhd:67482,Regent Theatre,3350,same street address
+merged source rows,caarp:893,Regent,vhd:160804,Regent Picture Theatre,3350,"same street, nearby number, same name"
 merged source rows,caarp:894,Plaza,ct:36450,Plaza Cinema,3350,same street and name
 merged source rows,caarp:895,Academy of Music,ct:36451,Her Majesty's Theatre,3350,"same street, nearby number, same name"
 merged source rows,caarp:896,Mechanics Hall,ct:36449,Ballarat Mechanic's Institute,3350,same street address
-merged source rows,vhd:67482,Regent Theatre,vhd:160804,Regent Picture Theatre,3350,"same street, nearby number, same name"
 merged source rows,caarp:907,Regal,ct:32079,Regal Theatre,3672,same street address
 merged source rows,caarp:909,Plaza,ct:31855,Plaza Cinema,3550,same street and name
 merged source rows,caarp:911,Royal Princess,ct:69679,Princess Theatre,3550,same street and name
@@ -375,6 +384,7 @@ merged source rows,caarp:1068,Star,ct:35574,Star Cinema,3305,same street address
 merged source rows,caarp:1079,Touring,ct:32171,Shire Hall,3612,same street and name
 merged source rows,caarp:1080,Rutherglen Town Hall,ct:32100,Soldiers' Victoria Hall,3685,same street and name
 merged source rows,ct:28922,Capitol Cinema Centre 3,vhd:69911,Warrnambool Theatre,3280,same street address
+merged source rows,caarp:2079,Birchip North Western,ct:51951,North Western Drive-In,3483,same name and locality (no address to compare)
 merged source rows,caarp:2085,Kerang Parkline,ct:53363,Parkline Drive-In,3579,same name and locality (no address to compare)
 merged source rows,caarp:2086,Leongatha Drive-in,ct:53365,Leongatha Drive-In,3953,drive-in with the same name in the same locality
 merged source rows,caarp:2096,Terang Drive-in,ct:70745,Terang Drive-In,3264,drive-in with the same name in the same locality
