@@ -593,6 +593,13 @@
 "Bermagui South"
 ]
 ],
+"bermagui|NSW": [
+[
+-36.4283,
+150.0678,
+"Bermagui"
+]
+],
 "berridale|NSW": [
 [
 -36.3689,
@@ -957,6 +964,13 @@
 "Broadmeadow"
 ]
 ],
+"broadway 2007|NSW": [
+[
+-33.8772,
+151.1972,
+"Broadway"
+]
+],
 "broadway|NSW": [
 [
 -33.8923,
@@ -1028,6 +1042,13 @@
 -37.767,
 144.9616,
 "Brunswick"
+]
+],
+"bulahdelah|NSW": [
+[
+-32.4058,
+152.2068,
+"Bulahdelah"
 ]
 ],
 "bulleen|VIC": [
@@ -1115,6 +1136,13 @@
 -31.9624,
 115.8973,
 "Burswood"
+]
+],
+"burwood east|VIC": [
+[
+-37.8528,
+145.1468,
+"Burwood East"
 ]
 ],
 "burwood|NSW": [
@@ -1362,6 +1390,13 @@
 -37.8915,
 145.056,
 "Carnegie"
+]
+],
+"carrington 2294|NSW": [
+[
+-32.9122,
+151.7655,
+"Carrington"
 ]
 ],
 "carrington|NSW": [
@@ -1923,6 +1958,13 @@
 "Cue"
 ]
 ],
+"culburra beach|NSW": [
+[
+-34.9264,
+150.7643,
+"Culburra Beach"
+]
+],
 "currambine|WA": [
 [
 -31.7329,
@@ -2360,6 +2402,13 @@
 "Enfield"
 ]
 ],
+"enmore 2042|NSW": [
+[
+-33.8997,
+151.1709,
+"Enmore"
+]
+],
 "enmore|NSW": [
 [
 -30.7311,
@@ -2415,6 +2464,13 @@
 -33.8603,
 121.8901,
 "Esperance"
+]
+],
+"essendon north|VIC": [
+[
+-37.7399,
+144.9019,
+"Essendon North"
 ]
 ],
 "essendon|VIC": [
@@ -2513,6 +2569,13 @@
 "Fitzroy"
 ]
 ],
+"five dock|NSW": [
+[
+-33.867,
+151.1284,
+"Five Dock"
+]
+],
 "flemington|VIC": [
 [
 -37.7856,
@@ -2581,6 +2644,18 @@
 "Fremantle"
 ]
 ],
+"frenchs forest|NSW": [
+[
+-33.7482,
+151.2232,
+"Frenchs Forest"
+],
+[
+-33.7479,
+151.228,
+"Frenchs Forest"
+]
+],
 "fullarton|SA": [
 [
 -34.9537,
@@ -2593,6 +2668,13 @@
 -37.898,
 145.0092,
 "Gardenvale"
+]
+],
+"gardiner 3146|VIC": [
+[
+-37.8611,
+145.0638,
+"postcode 3146 area"
 ]
 ],
 "garfield|VIC": [
@@ -2717,6 +2799,13 @@
 "Glebe"
 ]
 ],
+"glen huntly|VIC": [
+[
+-37.8918,
+145.0418,
+"Glen Huntly"
+]
+],
 "glen innes|NSW": [
 [
 -29.7398,
@@ -2750,6 +2839,13 @@
 -34.98,
 138.5139,
 "Glenelg"
+]
+],
+"glenferrie south|VIC": [
+[
+-37.8266,
+145.0429,
+"Glenferrie South"
 ]
 ],
 "glenorchy|TAS": [
@@ -3334,6 +3430,13 @@
 "Huskisson"
 ]
 ],
+"illawara 2500|NSW": [
+[
+-34.41707,
+150.86615,
+"postcode 2500 area"
+]
+],
 "ingham|QLD": [
 [
 -18.6511,
@@ -3757,6 +3860,13 @@
 "Lake Haven"
 ]
 ],
+"lake illawarra|NSW": [
+[
+-34.5435,
+150.8616,
+"Lake Illawarra"
+]
+],
 "lakemba|NSW": [
 [
 -33.9193,
@@ -4077,6 +4187,13 @@
 "Lucknow"
 ]
 ],
+"lyndhurst 2797|NSW": [
+[
+-33.6757,
+149.0297,
+"Lyndhurst"
+]
+],
 "lyndhurst|NSW": [
 [
 -30.3571,
@@ -4313,6 +4430,13 @@
 -33.9591,
 151.2345,
 "Matraville"
+]
+],
+"mayfield 2580|NSW": [
+[
+-35.2197,
+149.7717,
+"Mayfield"
 ]
 ],
 "mayfield|NSW": [
@@ -4816,6 +4940,13 @@
 "Moffat Beach"
 ]
 ],
+"mogo 2536|NSW": [
+[
+-35.7835,
+150.1425,
+"Mogo"
+]
+],
 "mogo|NSW": [
 [
 -35.7835,
@@ -5197,6 +5328,13 @@
 "Myrtleford"
 ]
 ],
+"nagambie|VIC": [
+[
+-36.7866,
+145.1524,
+"Nagambie"
+]
+],
 "nambour|QLD": [
 [
 -26.6249,
@@ -5357,6 +5495,13 @@
 -32.9274,
 151.7775,
 "Newcastle"
+]
+],
+"newmarket 3031|VIC": [
+[
+-37.7897,
+144.92775,
+"postcode 3031 area"
 ]
 ],
 "newport|VIC": [
@@ -5917,6 +6062,13 @@
 "Phillip"
 ]
 ],
+"pillagi 2388|NSW": [
+[
+-30.30933,
+149.30939,
+"postcode 2388 area"
+]
+],
 "pilliga|NSW": [
 [
 -30.3637,
@@ -6007,6 +6159,13 @@
 -34.7129,
 135.8239,
 "Port Lincoln"
+]
+],
+"port macquarie|NSW": [
+[
+-31.4486,
+152.9019,
+"Port Macquarie"
 ]
 ],
 "port melbourne|VIC": [
@@ -8234,6 +8393,13 @@
 "Tuncurry"
 ]
 ],
+"tweed city 2486|NSW": [
+[
+-28.21992,
+153.47101,
+"postcode 2486 area"
+]
+],
 "tweed heads west|NSW": [
 [
 -28.1904,
@@ -8274,6 +8440,13 @@
 -34.9481,
 138.6057,
 "Unley"
+]
+],
+"upper ferntree gully|VIC": [
+[
+-37.8961,
+145.3107,
+"Upper Ferntree Gully"
 ]
 ],
 "upwey|VIC": [
@@ -8492,6 +8665,13 @@
 "Warwick"
 ]
 ],
+"watsons bay|NSW": [
+[
+-33.8434,
+151.2823,
+"Watsons Bay"
+]
+],
 "watson|ACT": [
 [
 -35.2344,
@@ -8664,6 +8844,13 @@
 -37.8601,
 144.8925,
 "Williamstown"
+]
+],
+"willoughby north|NSW": [
+[
+-33.7983,
+151.2081,
+"Willoughby North"
 ]
 ],
 "willoughby|NSW": [

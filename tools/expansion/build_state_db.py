@@ -345,9 +345,71 @@ for loc, idx in by_loc.items():
                     parent[rb] = ra; members[ra] |= members[rb]
                     dups.append([f"{a['src']}:{a['sid']}", a["name"], f"{b['src']}:{b['sid']}", b["name"], loc, r])
 
+# same name and same numbered street address under neighbouring postcodes (sources disagree on the postcode)
+by_addr = defaultdict(list)
+for i, c in enumerate(cands):
+    n_, s_ = street_key(c["address"])
+    if n_ and s_ and c["postcode"]:
+        by_addr[(norm(c["name"]), n_, s_)].append(i)
+for k, idx in by_addr.items():
+    for x in idx[1:]:
+        a, b = cands[idx[0]], cands[x]
+        ra, rb = find(idx[0]), find(x)
+        if ra != rb and a["postcode"] != b["postcode"] and abs(int(a["postcode"]) - int(b["postcode"])) <= 10 \
+                and a["src"] != b["src"] and len(members[ra]) + len(members[rb]) <= 6:
+            parent[rb] = ra; members[ra] |= members[rb]
+            dups.append([f"{a['src']}:{a['sid']}", a["name"], f"{b['src']}:{b['sid']}", b["name"], a["postcode"] + "/" + b["postcode"], "same name and street address, neighbouring postcodes"])
+
 groups = defaultdict(list)
 for i in range(len(cands)):
     groups[find(i)].append(cands[i])
+
+import math
+def _km(a, b):
+    return 6371 * math.hypot(math.radians(b[0] - a[0]), math.radians(b[1] - a[1]) * math.cos(math.radians(a[0])))
+GEO_PC = defaultdict(list)
+for _k, _v in list(GEO.items()):
+    for _x in _v:
+        GEO_PC[_x[3]].append(_x[:2])
+
+# ---------- place-name repair (misspellings, reversed names), checked against the GeoNames places of the same postcode ----------
+import difflib
+COMPASS = {"north", "south", "east", "west", "upper", "lower", "central"}
+def resolve_locality(loc, pc):
+    """Return (official place name, note) or (loc, "") when no confident repair exists."""
+    if not loc:
+        return loc, ""
+    k = norm(loc)
+    if k in GEO:
+        return loc, ""                                    # a real place name stays as recorded, even if the postcode belongs to a neighbour
+    tries = [loc]
+    if "," in loc:
+        a, b = [x.strip() for x in loc.split(",", 1)]
+        tries += [f"{b} {a}" if norm(b) in COMPASS else a, a]
+    w = loc.split()
+    if len(w) == 2 and norm(w[1]) in COMPASS:
+        tries.append(f"{w[1]} {w[0]}")
+    if len(w) == 2 and norm(w[0]) in COMPASS:
+        tries.append(f"{w[1]} {w[0]}")
+    pool = sorted(set(PC2.get(pc, []))) if pc and PC2.get(pc) else []
+    for t in tries:
+        if pool:
+            for place in pool:
+                if norm(place) == norm(t):
+                    return place, f"place name as recorded: {loc}"
+    if not pool:
+        return loc, ""
+    for t in tries:
+        if norm(t) in GEO:
+            return GEO[norm(t)][0][2], f"place name as recorded: {loc}"
+    for t in tries:
+        contain = [pl for pl in pool if norm(t) and (norm(t) in norm(pl) or norm(pl) in norm(t)) and len(norm(pl)) > 3]
+        if len(contain) == 1:
+            return contain[0], f"place name as recorded: {loc}"
+        scored = sorted(((difflib.SequenceMatcher(None, norm(t), norm(pl)).ratio(), pl) for pl in pool), reverse=True)
+        if scored and scored[0][0] >= 0.84 and (len(scored) == 1 or scored[0][0] - scored[1][0] >= 0.05):
+            return scored[0][1], f"place name as recorded: {loc}"
+    return loc, ""
 
 # ---------- consolidate ----------
 STATUS_LABEL = {"operating": "Operating cinema", "repurposed": "Building survives, other use", "demolished": "Demolished", "closed": "Closed or not stated"}
@@ -374,8 +436,30 @@ for g in groups.values():
             n = n.strip()
             if n and norm(n) not in {norm(x) for x in names}:
                 names.append(n)
-    loc = next((c["locality"] for c in g if c["locality"] and not (norm(c["locality"]) == CAPITAL and c["postcode"] and c["postcode"] not in CBD)), "")
+    loc = next((c["locality"] for c in g if c["locality"] and not (norm(c["locality"]) == CAPITAL and c["postcode"] and c["postcode"] not in CBD)
+                and not re.search(r"\b(road|street|highway|avenue)\b", c["locality"], re.I)), "")
     pc = next((c["postcode"] for c in g if c["postcode"]), "")
+    loc, loc_fix = resolve_locality(loc, pc)
+    addrs = [c["address"] for c in g if c["address"]]
+    if not loc and pc and PC2.get(pc):                     # postcode only: a suburb of that postcode named in the venue name or after a comma in an address
+        places = sorted(set(PC2[pc]), key=len, reverse=True)
+        texts = [norm(n) for n in names] + [norm(a.split(",", 1)[1]) for a in addrs if "," in a]
+        STREETY = r"\b(?! (street|road|avenue|parade|highway|lane|place|terrace|drive|way|crescent|esplanade))"
+        hits = [pl for pl in places if norm(pl) and any(re.search(r"\b" + re.escape(norm(pl)) + STREETY, t) for t in texts)]
+        if not hits:                                       # "Burwood" in the name, "Burwood East" the only such suburb of the postcode
+            base = lambda pl: " ".join(w for w in norm(pl).split() if w not in COMPASS)
+            hits = [pl for pl in places if base(pl) != norm(pl) and base(pl) and any(re.search(r"\b" + re.escape(base(pl)) + STREETY, t) for t in texts)]
+            hits = hits if len({base(h) for h in hits}) == 1 and len(hits) == 1 else []
+        if not hits:                                       # a suburb named in the venue name that lies next to the filed postcode (e.g. "St. Peters Theatre", 2042)
+            ctr = [sum(x[0] for x in GEO_PC[pc]) / len(GEO_PC[pc]), sum(x[1] for x in GEO_PC[pc]) / len(GEO_PC[pc])] if GEO_PC.get(pc) else None
+            nm = [norm(n.replace("'", "")) for n in names]
+            cand = [k for k in GEO if len(k) >= 5 and k != CAPITAL and any(re.search(r"\b" + re.escape(k) + STREETY, t) for t in nm)]
+            cand = [k for k in cand if not any(re.search(r"\b" + re.escape(k) + r" (street|road|avenue|parade|highway|lane|place|terrace|drive|way)\b", norm(a)) for a in addrs)]
+            near = [k for k in cand if ctr and any(_km(ctr, x[:2]) <= 6 for x in GEO[k])]
+            if near:
+                k = max(near, key=len); hits = [GEO[k][0][2]]
+        if hits:
+            loc, loc_fix = hits[0], "suburb taken from the venue name or address; the source filed it under its postcode"
     if not loc and pc and not PC2.get(pc):                 # capital-city filing with a suburban postcode and no gazetteer: use a suburb named in the venue name
         inname = sorted((k for k in KNOWN_LOC if k and k != CAPITAL and any(re.search(r"\b" + re.escape(k) + r"\b", norm(n)) for n in names)), key=len, reverse=True)
         loc = inname[0].title() if inname else ""
@@ -410,7 +494,7 @@ for g in groups.values():
     primary = next((n for n in names if norm(n) != norm(loc) and plain_name(n, loc)), names[0])
     names = [primary] + [n for n in names if n != primary]
     rec = {
-        "name": names[0], "aliases": names[1:], "locality": loc, "locality_note": loc_note, "postcode": pc, "state": STATE,
+        "name": names[0], "aliases": names[1:], "locality": loc, "locality_note": loc_note, "locality_repair": loc_fix, "postcode": pc, "state": STATE,
         "region": pc_region(pc) or pc_region(next((x[3] for x in GEO.get(norm(loc), [])), "")) or (f"Metropolitan {CAPITAL.title()}" if ca and ca.get("setting") in ("City", "Suburb") else f"Regional {STATE}" if ca and ca.get("setting") == "Country" else ""),
         "address": addrs[0] if addrs else "", "other_addresses": sorted(set(addrs[1:]) - {addrs[0]}) if addrs else [],
         "type": kind,

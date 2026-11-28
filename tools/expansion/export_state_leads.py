@@ -161,5 +161,24 @@ for l in out:
         key = norm(l["locality"]) + "|" + STATE
         L[key] = [[round(sum(p[0] for p in pts) / len(pts), 5), round(sum(p[1] for p in pts) / len(pts), 5), f"postcode {m_.group(2)} area"]]
         add += 1
+# a place name shared by several towns: use the one with the lead's postcode; failing that, the centre of the postcode area
+import math
+def km(a, b):
+    return 6371 * math.hypot(math.radians(b[0] - a[0]), math.radians(b[1] - a[1]) * math.cos(math.radians(a[0])))
+OTHER_CAPITALS = {"sydney", "melbourne", "brisbane", "perth", "adelaide", "hobart", "darwin", "canberra"} - {norm(CAPITAL) if "CAPITAL" in globals() else ""}
+for l in out:
+    loc, pc = l["locality"] or "", l.get("postcode") or ""
+    if not loc or not pc or "postcode" in loc:
+        continue
+    c = L.get(norm(loc) + "|" + STATE)
+    if c and not any(km(c[0][:2], x[:2]) > 10 for x in c[1:]):
+        continue                                       # already unambiguous
+    key = norm(loc) + " " + pc + "|" + STATE
+    exact = [(lat, lon, place) for p_, place, lat, lon in rows if p_ == pc and norm(place) == norm(loc)]
+    pts = [(lat, lon) for p_, place, lat, lon in rows if p_ == pc]
+    if exact:
+        L[key] = [list(exact[0])]; add += 1
+    elif pts and norm(loc) not in OTHER_CAPITALS:
+        L[key] = [[round(sum(p[0] for p in pts) / len(pts), 5), round(sum(p[1] for p in pts) / len(pts), 5), f"postcode {pc} area"]]; add += 1
 json.dump(dict(sorted(L.items())), open("assets/data/au-localities.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 print(f"{len(out)} {STATE} research leads written to {OUT}; {add} locality points added")

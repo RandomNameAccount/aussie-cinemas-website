@@ -43,6 +43,7 @@ PINNED = {p["id"] for p in json.load(open("assets/data/archive-pins.json", encod
 ITEMS = ([("record", s["id"], s["name"], s["suburb"], s["state"]) for s in SITES if s["loc"]["kind"] == "none"] +
          [("archive", a["id"], a["name"], a["locality"], a["state"]) for a in ARCH if a["id"] not in PINNED] +
          [("lead", l["id"], l["name"], l["locality"], l["state"]) for l in LEADS if not l.get("noApprox")])
+PC = {l["id"]: l.get("postcode") or "" for l in LEADS}
 def key(loc, st):
     k = norm(loc); return ALIAS.get((k, st), k) + "|" + st
 
@@ -59,6 +60,8 @@ LOCS = json.load(open(LOC_FILE, encoding="utf-8"))
 placed, layer, missed = {}, [], []
 for kind, i, name, loc, st in ITEMS:
     c = LOCS.get(key(loc, st)) if loc and st in STATES else None
+    if (not c or any(km(c[0][:2], x[:2]) > 10 for x in c[1:])) and PC.get(i) and loc:
+        c = LOCS.get(norm(loc) + " " + PC[i] + "|" + st) or c   # same name, several towns: the one with this postcode
     if not c or any(km(c[0][:2], x[:2]) > 10 for x in c[1:]):
         missed.append(f"{kind} {i} ({loc}, {st})"); continue
     lat = round(sum(x[0] for x in c) / len(c), 4); lon = round(sum(x[1] for x in c) / len(c), 4)

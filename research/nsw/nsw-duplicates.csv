@@ -245,6 +245,8 @@ merged source rows,ct:49534,Woy Woy Cinema,b01:FCA-NSW-D01-061,Woy Woy Cinema,wo
 merged source rows,b01:FCA-NSW-D01-020,Crest Cinema,vhd:SHR-01664,Crest Theatre,south granville,same name and locality (no address to compare)
 merged source rows,vhd:SHI-14,Adelonia Theatre,vhd:SHI-24,Adelonia Theatre,2729,same street address
 merged source rows,vhd:SHI-17,Bandbox Theatre,vhd:SHI-27,Bandbox Theatre,2440,same street address
+merged source rows,caarp:795,St Peters Theatre,ct:32230,St. Peters Theatre,2044/2042,"same name and street address, neighbouring postcodes"
+merged source rows,ct:1512,Theatre Royal,vhd:SHI-127,Theatre Royal,2300/2302,"same name and street address, neighbouring postcodes"
 already on the website,record:lead:fca-nsw-d01-042,Grosvenor Cinema,CAARP:262; Cinema Treasures:35289; NSW discovery batch 01:FCA-NSW-D01-042,Grosvenor,Summer Hill,same name and locality
 already on the website,record:shr-02049,The Metro Theatre (formerly Minerva Theatre),CAARP:731; Cinema Treasures:11400; NSW State Heritage Inventory:SHI-90,Metro,Kings Cross,same name and locality
 already on the website,record:lead:fca-nsw-d01-002,Civic Theatre,CAARP:742; Cinema Treasures:37774; NSW discovery batch 01:FCA-NSW-D01-002,Hoyts Civic,Auburn,same name and locality
@@ -300,7 +302,7 @@ already on the website,record:lead:fca-nsw-d01-074,Strand Theatre,Cinema Treasur
 already on the website,record:lead:fca-nsw-d01-073,Sturt Drive-in,Cinema Treasures:53378; NSW discovery batch 01:FCA-NSW-D01-073,Sturt Drive-In,Wagga Wagga,same name and locality
 already on the website,record:lead:fca-nsw-d01-072,Suttons Broadway Picture Theatre,Cinema Treasures:63404; NSW discovery batch 01:FCA-NSW-D01-072,Suttons Broadway Picture Theatre,Drummoyne,same name and locality
 already on the website,record:lead:fca-nsw-d01-071,Tasma Theatre,Cinema Treasures:48700; NSW discovery batch 01:FCA-NSW-D01-071,Tasma Theatre,Coffs Harbour,same name and locality
-already on the website,record:lead:fca-nsw-d01-035,Royal Cinema,Cinema Treasures:1512; NSW discovery batch 01:FCA-NSW-D01-035,Theatre Royal,Newcastle,same name and locality
+already on the website,record:lead:fca-nsw-d01-035,Royal Cinema,Cinema Treasures:1512; NSW State Heritage Inventory:SHI-127; NSW discovery batch 01:FCA-NSW-D01-035,Theatre Royal,Newcastle,same name and locality
 already on the website,record:lead:fca-nsw-d01-070,Tivoli Theatre,Cinema Treasures:66740,Tivoli Theatre,West Wyalong,same name and locality
 already on the website,record:shr-01301,Victoria Theatre (former),Cinema Treasures:13949; NSW State Heritage Inventory:SHI-129; NSW discovery batch 01:FCA-NSW-D01-036,Victoria Theatre,Newcastle,same name and locality
 already on the website,record:lead:fca-nsw-d01-069,Victory Drive-in,Cinema Treasures:53385; NSW discovery batch 01:FCA-NSW-D01-069,Victory Drive-In,Alstonville,same name and locality

@@ -105,39 +105,21 @@
   "b01": 76,
   "vhd": 133
  },
- "caarp_details_collected": 236,
- "caarp_details_missing": [
-  "801",
-  "803",
-  "806",
-  "838",
-  "840",
-  "846",
-  "847",
-  "848",
-  "850",
-  "851",
-  "852",
-  "853",
-  "854",
-  "855",
-  "856",
-  "857",
-  "859"
- ],
- "merges_between_source_rows": 246,
+ "caarp_details_collected": 253,
+ "caarp_details_missing": [],
+ "merges_between_source_rows": 248,
  "matched_existing_records": 96,
- "unique_records": 718,
- "new_unique_records": 622,
+ "unique_records": 716,
+ "new_unique_records": 620,
  "by_region": {
   "Eastern Suburbs": 51,
-  "Inner West": 67,
+  "Inner West": 66,
   "North Shore": 39,
   "St George and Sutherland": 34,
-  "Northern Beaches": 17,
   "Western Sydney": 38,
   "South-West Sydney": 32,
-  "Newcastle and Hunter Valley": 31,
+  "Northern Beaches": 17,
+  "Newcastle and Hunter Valley": 30,
   "Regional and rural NSW": 145,
   "Illawarra and South Coast": 101,
   "Central Coast": 11,
@@ -145,26 +127,26 @@
   "Sydney CBD": 46
  },
  "by_status": {
-  "closed": 447,
+  "closed": 446,
   "operating": 113,
-  "repurposed": 62
+  "repurposed": 61
  },
  "by_type": {
-  "cinema": 467,
+  "cinema": 465,
   "open-air": 22,
-  "drive-in": 47,
   "hall": 84,
+  "drive-in": 47,
   "theatre": 2
  },
  "by_proposed_level": {
-  "C": 457,
+  "C": 455,
   "D": 26,
   "B": 138,
   "E": 1
  },
  "by_evidence": {
-  "single source": 468,
-  "heritage register names the place": 79,
-  "two independent sources agree": 75
+  "single source": 466,
+  "heritage register names the place": 78,
+  "two independent sources agree": 76
  }
 }
