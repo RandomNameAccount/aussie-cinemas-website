@@ -719,12 +719,6 @@
 "lon": 144.9118,
 "place": "Essendon, VIC"
 },
-"fca-vic-0024": {
-"kind": "lead",
-"lat": -37.5626,
-"lon": 143.8505,
-"place": "Ballarat Central, VIC"
-},
 "fca-vic-0027": {
 "kind": "lead",
 "lat": -36.3796,
@@ -1048,12 +1042,6 @@
 "lat": -38.0447,
 "lon": 145.3431,
 "place": "Berwick, VIC"
-},
-"fca-vic-0085": {
-"kind": "lead",
-"lat": -35.9818,
-"lon": 142.9162,
-"place": "Birchip, VIC"
 },
 "fca-vic-0087": {
 "kind": "lead",
@@ -1817,12 +1805,6 @@
 "lon": 144.9836,
 "place": "Fitzroy North, VIC"
 },
-"fca-vic-0225": {
-"kind": "lead",
-"lat": -37.8011,
-"lon": 144.9793,
-"place": "Fitzroy, VIC"
-},
 "fca-vic-0226": {
 "kind": "lead",
 "lat": -37.7856,
@@ -2026,12 +2008,6 @@
 "lat": -37.7384,
 "lon": 142.0252,
 "place": "Hamilton, VIC"
-},
-"fca-vic-0269": {
-"kind": "lead",
-"lat": -37.8388,
-"lon": 145.0724,
-"place": "Camberwell, VIC"
 },
 "fca-vic-0270": {
 "kind": "lead",
@@ -2345,12 +2321,6 @@
 "lon": 145.35,
 "place": "Monash University, VIC"
 },
-"fca-vic-0334": {
-"kind": "lead",
-"lat": -37.8952,
-"lon": 145.0702,
-"place": "Murrumbeena, VIC"
-},
 "fca-vic-0337": {
 "kind": "lead",
 "lat": -37.7771,
@@ -2422,12 +2392,6 @@
 "lat": -37.9121,
 "lon": 145.354,
 "place": "Belgrave, VIC"
-},
-"fca-vic-0357": {
-"kind": "lead",
-"lat": -37.8232,
-"lon": 144.967,
-"place": "Melbourne, VIC"
 },
 "fca-vic-0358": {
 "kind": "lead",
@@ -2501,12 +2465,6 @@
 "lon": 144.967,
 "place": "Melbourne, VIC"
 },
-"fca-vic-0392": {
-"kind": "lead",
-"lat": -37.801,
-"lon": 144.9661,
-"place": "Carlton, VIC"
-},
 "fca-vic-0397": {
 "kind": "lead",
 "lat": -37.7121,
@@ -2542,12 +2500,6 @@
 "lat": -37.8232,
 "lon": 144.967,
 "place": "Melbourne, VIC"
-},
-"fca-vic-0418": {
-"kind": "lead",
-"lat": -37.8183,
-"lon": 145.1979,
-"place": "Mitcham, VIC"
 },
 "fca-vic-0420": {
 "kind": "lead",
@@ -2651,12 +2603,6 @@
 "lon": 144.967,
 "place": "Melbourne, VIC"
 },
-"fca-vic-0474": {
-"kind": "lead",
-"lat": -37.8232,
-"lon": 144.967,
-"place": "Melbourne, VIC"
-},
 "fca-vic-0475": {
 "kind": "lead",
 "lat": -37.8232,
@@ -2698,12 +2644,6 @@
 "lat": -37.8651,
 "lon": 144.82,
 "place": "Altona, VIC"
-},
-"fca-vic-0492": {
-"kind": "lead",
-"lat": -37.8265,
-"lon": 145.0982,
-"place": "Surrey Hills, VIC"
 },
 "fca-vic-0497": {
 "kind": "lead",
@@ -3262,12 +3202,6 @@
 "lat": -37.8188,
 "lon": 145.0015,
 "place": "Richmond, VIC"
-},
-"fca-vic-0612": {
-"kind": "lead",
-"lat": -37.829,
-"lon": 145.0107,
-"place": "Burnley, VIC"
 },
 "fca-vic-0613": {
 "kind": "lead",
@@ -3971,12 +3905,6 @@
 "lon": 143.9868,
 "place": "Winchelsea, VIC"
 },
-"fca-vic-0738": {
-"kind": "lead",
-"lat": -37.8513,
-"lon": 144.9983,
-"place": "Prahran, VIC"
-},
 "fca-vic-0739": {
 "kind": "lead",
 "lat": -37.8542,
@@ -4096,12 +4024,6 @@
 "lat": -37.7879,
 "lon": 144.835,
 "place": "Sunshine, VIC"
-},
-"fca-vic-0778": {
-"kind": "lead",
-"lat": -37.8421,
-"lon": 145.0143,
-"place": "Toorak, VIC"
 },
 "fca-vic-0779": {
 "kind": "lead",
@@ -4535,12 +4457,6 @@
 "lon": 144.967,
 "place": "Melbourne, VIC"
 },
-"fca-vic-0878": {
-"kind": "lead",
-"lat": -37.8232,
-"lon": 144.967,
-"place": "Melbourne, VIC"
-},
 "fca-vic-0879": {
 "kind": "lead",
 "lat": -36.7433,
@@ -4624,12 +4540,6 @@
 "lat": -38.148,
 "lon": 145.1309,
 "place": "Karingal, VIC"
-},
-"fca-vic-0894": {
-"kind": "lead",
-"lat": -37.7938,
-"lon": 144.9272,
-"place": "Kensington, VIC"
 },
 "fca-vic-0895": {
 "kind": "lead",
@@ -4732,6 +4642,18 @@
 "lat": -37.8188,
 "lon": 145.0015,
 "place": "Richmond, VIC"
+},
+"fca-vic-0912": {
+"kind": "lead",
+"lat": -37.9377,
+"lon": 145.009,
+"place": "Hampton, VIC"
+},
+"fca-vic-0913": {
+"kind": "lead",
+"lat": -37.8952,
+"lon": 145.0702,
+"place": "Murrumbeena, VIC"
 },
 "forum": {
 "kind": "record",

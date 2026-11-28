@@ -105,6 +105,8 @@ for i, t in enumerate(CT):                       # the first 142 rows came from 
     if not t.get("status"):
         t["status"] = "Open" if i < 142 else ""
 VHD = json.load(open(os.path.join(R, "vhd.json"), encoding="utf-8"))["places"] if os.path.exists(os.path.join(R, "vhd.json")) else []
+NSHI = json.load(open(os.path.join(R, "nshi.json"), encoding="utf-8"))["items"] if os.path.exists(os.path.join(R, "nshi.json")) else []
+HERITAGE_DB = {"VIC": "Victorian Heritage Database", "NSW": "NSW State Heritage Inventory"}[STATE]
 GEO, PC2 = defaultdict(list), defaultdict(list)          # GeoNames VIC postal localities (CC BY 4.0)
 GF = os.path.join(R, f"geonames-{STATE.lower()}.json")
 for pc, place, lat, lon in (json.load(open(GF, encoding="utf-8"))["rows"] if os.path.exists(GF) else []):
@@ -183,7 +185,7 @@ for t in CT:
     addr = ", ".join(parts)
     if pcm and METRO_CT(city, pcm.group(1)):
         places = sorted(set(PC2.get(pcm.group(1), [])))
-        hit = [x for x in places if norm(x) and re.search(r"\b" + re.escape(norm(x)) + r"\b", norm(t["name"] + " " + addr))]
+        hit = [x for x in places if norm(x) and re.search(r"\b" + re.escape(norm(x)) + r"\b", norm(t["name"]))]   # venue name only (street names can match places)
         city = max(hit, key=len) if hit else (places[0] if len(places) == 1 else "")   # Cinema Treasures files metro venues under the capital
     info = t.get("info") or ""
     prev = re.search(r"Previous Names: \| ([^|]+)", info)
@@ -245,8 +247,26 @@ for p in VHD:
                   "vhr": p.get("vhr") if auth == "Victorian Heritage Register" else "", "ho": p.get("ho") or "",
                   "cinema_word": bool(CINEMA_WORDS.search(p["title"])), "url": f"https://vhd.heritagecouncil.vic.gov.au/places/{p['id']}"})
 
+# NSW State Heritage Inventory rows (categories Cinema, Drive In Cinema, Theatre); kept as heritage rows ("vhd" internally)
+for i, h in enumerate(NSHI):
+    m = re.match(r"(.*?)\s+([A-Z][A-Z' -]+?)\s+NSW\s+(\d{4})$", (h.get("location") or "").strip())
+    street, loc, pcv = (m.group(1).strip(" ,"), m.group(2).title(), m.group(3)) if m else ("", "", "")
+    nm = h["name"]
+    alias = re.findall(r"\((?:formerly|former|also known as|aka)\s+([^)]+)\)", nm, re.I)
+    nm = re.sub(r"\s*\([^)]*\)", "", nm)
+    nm = re.split(r"\s+(?:-|–|including|and moveable|& moveable|and courtyard|incl\.?)\s+", nm, flags=re.I)[0]
+    nm = re.sub(r"^(?:former|site of(?: the)?|remains of)\s+", "", nm, flags=re.I).strip(" ,")
+    shr = h.get("list") == "State Heritage Register"
+    cands.append({"src": "vhd", "sid": f"SHI-{h.get('ref') if shr else ''}{i}" if not shr else f"SHR-{h.get('ref')}", "name": nm, "aliases": alias,
+                  "locality": loc, "address": street, "postcode": pcv,
+                  "listing": "State Heritage Register" if shr else "Local heritage listing",
+                  "vhr": h.get("ref") if shr else "", "ho": "", "cinema_word": True,
+                  "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"})
+
 # ---------- matching ----------
 def same_place(a, b):
+    if a["postcode"] and a["postcode"] == b["postcode"] and a["locality"] and b["locality"] and norm(a["locality"]) != norm(b["locality"]):
+        return bool(a["address"] and b["address"])     # same postcode, different suburb names (Haymarket / Sydney): only with addresses to compare
     for x, y in ((a, b), (b, a)):                     # one side has only a postcode, the other only a locality
         if x["postcode"] and not x["locality"] and y["locality"] and not y["postcode"]:
             return norm(y["locality"]) in {norm(p) for p in PC2.get(x["postcode"], [])}
@@ -338,6 +358,11 @@ for g in groups.values():
     srcs = {c["src"] for c in g}
     if srcs == {"vhd"} and not any(c.get("cinema_word") for c in g):
         continue                                  # heritage place with no evidence of film exhibition
+    if srcs == {"vhd"} and not any(re.search(r"cinema|picture|theatre|theatrette|drive.?in|\bhall\b|kino|photoplay|pictures|regent|capitol|odeon|lyric|plaza|roxy", c["name"], re.I)
+                                   and not re.search(r"amphitheatre|wharf|wharves|lecture|operating theatre", c["name"], re.I) for c in g):
+        continue                                  # heritage-only row whose name gives no sign it was a cinema
+    if srcs == {"vhd"} and any(re.search(r"ensemble theatre|roslyn packer|independent theatre|federation hall", c["name"], re.I) for c in g):
+        continue                                  # live-theatre venues with no evidence of film exhibition
     if not any(c["locality"] or c["postcode"] for c in g):
         continue                                  # no usable place (a heritage page without an address)
     if all(c["src"] == "caarp" and not c["postcode"] for c in g) and not any(norm(c["locality"]) in GEO for c in g):
@@ -373,8 +398,8 @@ for g in groups.values():
     status, status_src = "closed", "No source states the current status"
     if ct and ct.get("ct_status") == "Open":
         status, status_src = "operating", "Cinema Treasures lists it as open"
-    elif any(v.get("listing") in ("Victorian Heritage Register", "Victorian Heritage Inventory") or v.get("ho") for v in vh):
-        status, status_src = "repurposed", "The building is heritage-listed (Victorian Heritage Database); current use not checked"
+    elif any(v.get("listing") in ("Victorian Heritage Register", "Victorian Heritage Inventory", "State Heritage Register", "Local heritage listing") or v.get("ho") for v in vh):
+        status, status_src = "repurposed", f"The building is heritage-listed ({HERITAGE_DB}); current use not checked"
     elif ct and ct.get("ct_status") == "Closed":
         status, status_src = "closed", "Cinema Treasures lists it as closed (it does not say whether the building survives)"
     nm = " ".join(names).lower()
@@ -396,7 +421,7 @@ for g in groups.values():
         "operators": sorted({o for c in g for o in c.get("operators", [])}),
         "heritage": [{"listing": v.get("listing"), "vhr": v.get("vhr"), "ho": v.get("ho"), "url": v["url"]} for v in vh],
         "geocode_unverified": ca.get("caarp_geocode") if ca else None,
-        "sources": [{"source": {"caarp": "CAARP", "ct": "Cinema Treasures", "vhd": "Victorian Heritage Database", "b01": "NSW discovery batch 01"}[c["src"]], "id": c["sid"], "url": c["url"]} for c in g],
+        "sources": [{"source": {"caarp": "CAARP", "ct": "Cinema Treasures", "vhd": HERITAGE_DB, "b01": "NSW discovery batch 01"}[c["src"]], "id": c["sid"], "url": c["url"]} for c in g],
         "style": next((c["style"] for c in g if c.get("style")), ""), "architects": next((c["architects"] for c in g if c.get("architects")), ""),
         "photographs": "none cleared for use",
         "caarp_note": ca.get("caarp_note", "") if ca else "", "caarp_refs": ca.get("caarp_refs", []) if ca else [],
@@ -426,7 +451,17 @@ for g in groups.values():
     hit = None; rec_possible = False
     b01_own = {"lead:" + c["sid"].lower() for c in g if c["src"] == "b01"}
     own = next((s for s in SITES if s["id"] in b01_own), None)
-    for s in ([own] if own else SITES):
+    shr_ids0 = {c["sid"][4:].lstrip("0") for c in g if c["src"] == "vhd" and c["sid"].startswith("SHR-")}
+    by_shr = next((s for s in SITES if s["id"].startswith("shr-") and s["id"][4:].lstrip("0") in shr_ids0), None)
+    for s in ([by_shr] if by_shr else [own] if own else SITES):
+        sk = street_key(s.get("address") or "")
+        same_numbered = sk[0] and sk[1] and any(street_key(a) == sk for a in addrs)
+        st0 = core_tokens(s["name"], s["suburb"]) | {t for a in s.get("aliases", []) for t in core_tokens(a, s["suburb"])}
+        shr_ids = {c["sid"].lower() for c in g if c["src"] == "vhd" and c["sid"].startswith("SHR-")}
+        if s["id"].lower().replace("shr-", "shr-") in shr_ids or (s["id"].startswith("shr-") and "shr-" + s["id"][4:].zfill(5) in shr_ids):
+            hit = s; break                         # same State Heritage Register number
+        if same_numbered and (st0 & {t for n in names for t in core_tokens(n, loc)} or not st0):
+            hit = s; break                         # same numbered street address (suburb names can differ: Granville / South Granville)
         if norm(s["suburb"]) != norm(loc):
             continue
         st = core_tokens(s["name"], loc) | {t for a in s.get("aliases", []) for t in core_tokens(a, loc)}

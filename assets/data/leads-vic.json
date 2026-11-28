@@ -245,71 +245,6 @@
   "noApprox": false
  },
  {
-  "aliases": [
-   "Regent Picture Theatre"
-  ],
-  "address": "49 Lydiard Street North",
-  "type": "",
-  "facts": [
-   [
-    "Heritage listing",
-    "National Trust (Victorian Heritage Database)"
-   ],
-   [
-    "Heritage listing",
-    "Victorian Heritage Register H0690 (Victorian Heritage Database)"
-   ],
-   [
-    "Heritage listing",
-    "Local heritage listing HO192 (Victorian Heritage Database)"
-   ],
-   [
-    "Other addresses recorded",
-    "51 Lydiard Street North; 51-57 Lydiard Street North Ballarat"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Victorian Heritage Database place 67482",
-    "url": "https://vhd.heritagecouncil.vic.gov.au/places/67482"
-   },
-   {
-    "label": "Victorian Heritage Database place 112528",
-    "url": "https://vhd.heritagecouncil.vic.gov.au/places/112528"
-   },
-   {
-    "label": "Victorian Heritage Database place 160804",
-    "url": "https://vhd.heritagecouncil.vic.gov.au/places/160804"
-   }
-  ],
-  "conflicts": [
-   "The sources give more than one address."
-  ],
-  "related": [],
-  "nationalId": "FCA-VIC-0024",
-  "candidateIds": [
-   "Victorian Heritage Database:67482",
-   "Victorian Heritage Database:112528",
-   "Victorian Heritage Database:160804"
-  ],
-  "id": "fca-vic-0024",
-  "state": "VIC",
-  "name": "Regent Theatre",
-  "locality": "Ballarat Central",
-  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
-  "published": "27 November 2026",
-  "status": "repurposed",
-  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (Victorian Heritage Database); current use not checked; not verified)",
-  "region": "Ballarat and Central Highlands",
-  "postcode": "3350",
-  "level": "B",
-  "levelReason": "street address documented by a heritage listing or by two independent sources",
-  "review": "awaiting editorial review",
-  "summary": "Regent Theatre was a cinema at 49 Lydiard Street North, Ballarat Central. Also known as Regent Picture Theatre.",
-  "noApprox": false
- },
- {
   "aliases": [],
   "address": "Goulburn Valley Highway",
   "type": "drive-in",
@@ -1906,7 +1841,8 @@
    "Palace Regent Ballarat",
    "Regent Theatre",
    "Regent Village 6 Cinemas",
-   "Regent Cinemas"
+   "Regent Cinemas",
+   "Regent Picture Theatre"
   ],
   "address": "49 Lydiard Street",
   "type": "",
@@ -1936,8 +1872,20 @@
     "Palace Cinemas (Cinema Treasures)"
    ],
    [
+    "Heritage listing",
+    "National Trust (Victorian Heritage Database)"
+   ],
+   [
+    "Heritage listing",
+    "Victorian Heritage Register H0690 (Victorian Heritage Database)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing HO192 (Victorian Heritage Database)"
+   ],
+   [
     "Other addresses recorded",
-    "49 Lydiard Street N"
+    "49 Lydiard Street N; 49 Lydiard Street North; 51 Lydiard Street North; 51-57 Lydiard Street North Ballarat"
    ]
   ],
   "notes": [],
@@ -1951,6 +1899,18 @@
     "url": "https://cinematreasures.org/theaters/36448"
    },
    {
+    "label": "Victorian Heritage Database place 67482",
+    "url": "https://vhd.heritagecouncil.vic.gov.au/places/67482"
+   },
+   {
+    "label": "Victorian Heritage Database place 112528",
+    "url": "https://vhd.heritagecouncil.vic.gov.au/places/112528"
+   },
+   {
+    "label": "Victorian Heritage Database place 160804",
+    "url": "https://vhd.heritagecouncil.vic.gov.au/places/160804"
+   },
+   {
     "label": "Cited by CAARP: 1928 'COUNTRY NEWS.', The Argus, 9 April, p. 10, viewed 6 November, 2011, http://nla.gov.au/nla.news-article3923723 (reports the opening) Film Weekly, Film Weekly: motion picture d",
     "url": ""
    }
@@ -1962,13 +1922,16 @@
   "nationalId": "FCA-VIC-0061",
   "candidateIds": [
    "CAARP:893",
-   "Cinema Treasures:36448"
+   "Cinema Treasures:36448",
+   "Victorian Heritage Database:67482",
+   "Victorian Heritage Database:112528",
+   "Victorian Heritage Database:160804"
   ],
   "id": "fca-vic-0061",
   "state": "VIC",
   "name": "Regent",
   "locality": "Ballarat",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
   "published": "27 November 2026",
   "status": "operating",
   "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
@@ -3170,45 +3133,12 @@
   "noApprox": false
  },
  {
-  "aliases": [],
-  "address": "118 Birchip-Wycherproof Road",
-  "type": "drive-in",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 51951",
-    "url": "https://cinematreasures.org/theaters/51951"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0085",
-  "candidateIds": [
-   "Cinema Treasures:51951"
-  ],
-  "id": "fca-vic-0085",
-  "state": "VIC",
-  "name": "North Western Drive-In",
-  "locality": "Birchip",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Macedon Ranges and Central Victoria",
-  "postcode": "3483",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "North Western Drive-In was a drive-in at 118 Birchip-Wycherproof Road, Birchip.",
-  "noApprox": false
- },
- {
   "aliases": [
-   "North Western"
+   "North Western",
+   "North Western Drive-In"
   ],
   "address": "Birchip-W",
-  "type": "",
+  "type": "drive-in",
   "facts": [
    [
     "Opened",
@@ -3221,6 +3151,10 @@
    [
     "Capacity",
     "400 seats (as recorded by CAARP)"
+   ],
+   [
+    "Other addresses recorded",
+    "118 Birchip-Wycherproof Road"
    ]
   ],
   "notes": [],
@@ -3228,28 +3162,35 @@
    {
     "label": "CAARP venue 2079 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/2079"
+   },
+   {
+    "label": "Cinema Treasures theatre 51951",
+    "url": "https://cinematreasures.org/theaters/51951"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-VIC-0086",
   "candidateIds": [
-   "CAARP:2079"
+   "CAARP:2079",
+   "Cinema Treasures:51951"
   ],
   "id": "fca-vic-0086",
   "state": "VIC",
   "name": "Birchip North Western",
   "locality": "Birchip-Wycherproof  Road",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Macedon Ranges and Central Victoria",
   "postcode": "3483",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Birchip North Western was a cinema at Birchip-W, Birchip-Wycherproof  Road. CAARP lists it from 1960 to 1988. Recorded capacity: 400 seats. Also known as North Western.",
+  "summary": "Birchip North Western was a drive-in at Birchip-W, Birchip-Wycherproof  Road. CAARP lists it from 1960 to 1988. Recorded capacity: 400 seats. Also known as North Western, North Western Drive-In.",
   "noApprox": false
  },
  {
@@ -4737,6 +4678,10 @@
    [
     "Heritage listing",
     "National Trust (Victorian Heritage Database)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing HO286 (Victorian Heritage Database)"
    ]
   ],
   "notes": [],
@@ -4752,6 +4697,10 @@
    {
     "label": "Victorian Heritage Database place 67210",
     "url": "https://vhd.heritagecouncil.vic.gov.au/places/67210"
+   },
+   {
+    "label": "Victorian Heritage Database place 103087",
+    "url": "https://vhd.heritagecouncil.vic.gov.au/places/103087"
    }
   ],
   "conflicts": [],
@@ -4760,7 +4709,8 @@
   "candidateIds": [
    "CAARP:319",
    "Cinema Treasures:15829",
-   "Victorian Heritage Database:67210"
+   "Victorian Heritage Database:67210",
+   "Victorian Heritage Database:103087"
   ],
   "id": "fca-vic-0113",
   "state": "VIC",
@@ -4768,8 +4718,8 @@
   "locality": "Burnley",
   "basis": "Recorded independently by CAARP and Cinema Treasures and Victorian Heritage Database, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (Victorian Heritage Database); current use not checked; not verified)",
   "region": "Metropolitan Melbourne",
   "postcode": "3121",
   "level": "B",
@@ -6271,10 +6221,13 @@
  },
  {
   "aliases": [
-   "Chilwell Embassy"
+   "Chilwell Embassy",
+   "Embassy Theatre",
+   "Sladen Hall",
+   "Astor Cinema"
   ],
   "address": "Russell Street",
-  "type": "",
+  "type": "hall",
   "facts": [
    [
     "Opened",
@@ -6290,28 +6243,33 @@
    {
     "label": "CAARP venue 931 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/931"
+   },
+   {
+    "label": "Cinema Treasures theatre 56315",
+    "url": "https://cinematreasures.org/theaters/56315"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-VIC-0141",
   "candidateIds": [
-   "CAARP:931"
+   "CAARP:931",
+   "Cinema Treasures:56315"
   ],
   "id": "fca-vic-0141",
   "state": "VIC",
   "name": "Astor",
   "locality": "Chilwell, Geelong",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Geelong and Barwon",
   "postcode": "3220",
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Astor was a cinema at Russell Street, Chilwell, Geelong. CAARP first lists it in 1000. Recorded capacity: 266 seats. Also known as Chilwell Embassy.",
+  "summary": "Astor was a hall used for film screenings at Russell Street, Chilwell, Geelong. CAARP first lists it in 1000. Recorded capacity: 266 seats. Also known as Chilwell Embassy, Embassy Theatre, Sladen Hall and others.",
   "noApprox": false
  },
  {
@@ -8797,7 +8755,8 @@
  },
  {
   "aliases": [
-   "State Film Theatre, Melbourne"
+   "State Film Theatre, Melbourne",
+   "Treasury Theatre"
   ],
   "address": "1 Macarthur Street",
   "type": "",
@@ -8809,6 +8768,14 @@
    [
     "Closed",
     "2002 (last listing in CAARP, not verified)"
+   ],
+   [
+    "Capacity",
+    "210 seats (as recorded by CAARP)"
+   ],
+   [
+    "Other addresses recorded",
+    "1 MacArthur Street"
    ]
   ],
   "notes": [],
@@ -8816,28 +8783,35 @@
    {
     "label": "CAARP venue 351 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/351"
+   },
+   {
+    "label": "Cinema Treasures theatre 52728",
+    "url": "https://cinematreasures.org/theaters/52728"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-VIC-0192",
   "candidateIds": [
-   "CAARP:351"
+   "CAARP:351",
+   "Cinema Treasures:52728"
   ],
   "id": "fca-vic-0192",
   "state": "VIC",
   "name": "State Film Centre",
   "locality": "East Melbourne",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "status": "operating",
+  "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
   "region": "Melbourne CBD",
   "postcode": "3002",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "State Film Centre was a cinema at 1 Macarthur Street, East Melbourne. CAARP lists it from 27 February 1970 to 2002. Also known as State Film Theatre, Melbourne.",
+  "summary": "State Film Centre is a cinema at 1 Macarthur Street, East Melbourne, listed as operating. CAARP lists it from 27 February 1970 to 2002. Recorded capacity: 210 seats. Also known as State Film Theatre, Melbourne, Treasury Theatre.",
   "noApprox": false
  },
  {
@@ -10575,42 +10549,6 @@
   "noApprox": false
  },
  {
-  "aliases": [
-   "Liberty Theatre"
-  ],
-  "address": "234 Brunswick Street",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 52752",
-    "url": "https://cinematreasures.org/theaters/52752"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0225",
-  "candidateIds": [
-   "Cinema Treasures:52752"
-  ],
-  "id": "fca-vic-0225",
-  "state": "VIC",
-  "name": "Waverley Theatre",
-  "locality": "Fitzroy",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3065",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Waverley Theatre was a cinema at 234 Brunswick Street, Fitzroy. Also known as Liberty Theatre.",
-  "noApprox": false
- },
- {
   "aliases": [],
   "address": "39 Derby Street",
   "type": "",
@@ -10629,26 +10567,31 @@
    {
     "label": "CAARP venue 376 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/376"
+   },
+   {
+    "label": "Cinema Treasures theatre 52760",
+    "url": "https://cinematreasures.org/theaters/52760"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-VIC-0226",
   "candidateIds": [
-   "CAARP:376"
+   "CAARP:376",
+   "Cinema Treasures:52760"
   ],
   "id": "fca-vic-0226",
   "state": "VIC",
   "name": "Kensington Theatre",
   "locality": "Flemington",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Metropolitan Melbourne",
   "postcode": "3031",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Kensington Theatre was a cinema at 39 Derby Street, Flemington. CAARP lists it from 1931 to 31 December 1933.",
   "noApprox": false
@@ -12655,8 +12598,8 @@
   "locality": "Hamilton",
   "basis": "Recorded independently by CAARP and Cinema Treasures and Victorian Heritage Database, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
+  "status": "repurposed",
+  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (Victorian Heritage Database); current use not checked; not verified)",
   "region": "Western District",
   "postcode": "3300",
   "level": "B",
@@ -12702,53 +12645,6 @@
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
   "summary": "Village Drive-In was a drive-in at Henty Highway and Glenelg Highway, Hamilton.",
-  "noApprox": false
- },
- {
-  "aliases": [],
-  "address": "Camberwell Road and Toorak Road",
-  "type": "",
-  "facts": [
-   [
-    "Architectural style",
-    "Streamline Moderne (Cinema Treasures)"
-   ],
-   [
-    "Architects",
-    "H. Vivian Taylor (Cinema Treasures)"
-   ],
-   [
-    "Operators",
-    "Hoyts Theatres (Cinema Treasures)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 52783",
-    "url": "https://cinematreasures.org/theaters/52783"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0269",
-  "candidateIds": [
-   "Cinema Treasures:52783"
-  ],
-  "id": "fca-vic-0269",
-  "state": "VIC",
-  "name": "Regal Hartwell",
-  "locality": "Camberwell",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3124",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Regal Hartwell was a cinema at Camberwell Road and Toorak Road, Camberwell.",
   "noApprox": false
  },
  {
@@ -15405,26 +15301,31 @@
    {
     "label": "CAARP venue 434 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/434"
+   },
+   {
+    "label": "Cinema Treasures theatre 52930",
+    "url": "https://cinematreasures.org/theaters/52930"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-VIC-0324",
   "candidateIds": [
-   "CAARP:434"
+   "CAARP:434",
+   "Cinema Treasures:52930"
   ],
   "id": "fca-vic-0324",
   "state": "VIC",
   "name": "Roma Cinema",
   "locality": "Melboune",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Melbourne CBD",
   "postcode": "3000",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Roma Cinema was a cinema at 255 Bourke Street, Melboune. CAARP lists it from 6 January 1966 to 1983. Recorded capacity: 250 seats. Also known as Roma.",
   "noApprox": false
@@ -15572,33 +15473,13 @@
  },
  {
   "aliases": [
-   "Capri",
-   "Murrumbeena Public Hall",
-   "Argosy Theatre",
    "Capri Theatre"
   ],
   "address": "91 Murrumbeena Road",
-  "type": "hall",
-  "facts": [
-   [
-    "Opened",
-    "1935 (first listing in CAARP, not verified)"
-   ],
-   [
-    "Closed",
-    "1989 (last listing in CAARP, not verified)"
-   ],
-   [
-    "Capacity",
-    "182 seats (as recorded by CAARP)"
-   ]
-  ],
+  "type": "",
+  "facts": [],
   "notes": [],
   "sources": [
-   {
-    "label": "CAARP venue 487 (CC BY-NC-SA 3.0)",
-    "url": "https://caarp.com.au/venue/view/487"
-   },
    {
     "label": "Cinema Treasures theatre 52815",
     "url": "https://cinematreasures.org/theaters/52815"
@@ -15608,23 +15489,22 @@
   "related": [],
   "nationalId": "FCA-VIC-0334",
   "candidateIds": [
-   "CAARP:487",
    "Cinema Treasures:52815"
   ],
   "id": "fca-vic-0334",
   "state": "VIC",
-  "name": "Argosy",
-  "locality": "Murrumbeena",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "name": "Argosy Theatre",
+  "locality": "Melbourne (postcode 3163)",
+  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
   "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Metropolitan Melbourne",
   "postcode": "3163",
-  "level": "B",
-  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "level": "C",
+  "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Argosy was a hall used for film screenings at 91 Murrumbeena Road, Murrumbeena. CAARP lists it from 1935 to 1989. Recorded capacity: 182 seats. Also known as Capri, Murrumbeena Public Hall, Argosy Theatre and others.",
+  "summary": "Argosy Theatre was a cinema at 91 Murrumbeena Road, Melbourne (postcode 3163). Also known as Capri Theatre.",
   "noApprox": false
  },
  {
@@ -16198,40 +16078,6 @@
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Cameo Cinemas is a cinema at 1628 Burwood Highway, Belgrave, listed as operating. Recorded capacity: 860 seats. Also known as Cameo Cinema.",
-  "noApprox": false
- },
- {
-  "aliases": [],
-  "address": "499 Victoria Parade",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 52729",
-    "url": "https://cinematreasures.org/theaters/52729"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0357",
-  "candidateIds": [
-   "Cinema Treasures:52729"
-  ],
-  "id": "fca-vic-0357",
-  "state": "VIC",
-  "name": "Casino Picture Theatre",
-  "locality": "Melbourne",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Melbourne CBD",
-  "postcode": "3002",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Casino Picture Theatre was a cinema at 499 Victoria Parade, Melbourne.",
   "noApprox": false
  },
  {
@@ -17112,7 +16958,7 @@
   "id": "fca-vic-0392",
   "state": "VIC",
   "name": "IMAX Melbourne Theatre",
-  "locality": "Carlton",
+  "locality": "Melbourne (postcode 3053)",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "operating",
@@ -17122,7 +16968,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "IMAX Melbourne Theatre is a cinema at Rathdowne Street, Carlton Gardens, Carlton, listed as operating. Recorded capacity: 480 seats.",
+  "summary": "IMAX Melbourne Theatre is a cinema at Rathdowne Street, Carlton Gardens, Melbourne (postcode 3053), listed as operating. Recorded capacity: 480 seats.",
   "noApprox": false
  },
  {
@@ -17556,7 +17402,7 @@
   "id": "fca-vic-0418",
   "state": "VIC",
   "name": "Memorial Theatre",
-  "locality": "Mitcham",
+  "locality": "Melbourne (postcode 3132)",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -17566,7 +17412,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Memorial Theatre was a cinema at Mitcham Road, Mitcham. Recorded capacity: 550 seats. Also known as Tele Picture Theatre.",
+  "summary": "Memorial Theatre was a cinema at Mitcham Road, Melbourne (postcode 3132). Recorded capacity: 550 seats. Also known as Tele Picture Theatre.",
   "noApprox": false
  },
  {
@@ -18700,40 +18546,6 @@
  },
  {
   "aliases": [],
-  "address": "255 Bourke Street",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 52930",
-    "url": "https://cinematreasures.org/theaters/52930"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0474",
-  "candidateIds": [
-   "Cinema Treasures:52930"
-  ],
-  "id": "fca-vic-0474",
-  "state": "VIC",
-  "name": "Roma Cinema",
-  "locality": "Melbourne",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Melbourne CBD",
-  "postcode": "3000",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Roma Cinema was a cinema at 255 Bourke Street, Melbourne.",
-  "noApprox": false
- },
- {
-  "aliases": [],
   "address": "252 Swanston Street",
   "type": "",
   "facts": [
@@ -19093,7 +18905,7 @@
  },
  {
   "aliases": [
-   "Surrey Theatre"
+   "Rex Theatre"
   ],
   "address": "140 Union Road, Surrey Hills",
   "type": "",
@@ -19118,8 +18930,8 @@
   ],
   "id": "fca-vic-0492",
   "state": "VIC",
-  "name": "Rex Theatre",
-  "locality": "Surrey Hills",
+  "name": "Surrey Theatre",
+  "locality": "Melbourne (postcode 3127)",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -19129,7 +18941,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Rex Theatre was a cinema at 140 Union Road, Surrey Hills, Surrey Hills. Also known as Surrey Theatre.",
+  "summary": "Surrey Theatre was a cinema at 140 Union Road, Surrey Hills, Melbourne (postcode 3127). Also known as Rex Theatre.",
   "noApprox": false
  },
  {
@@ -19497,7 +19309,9 @@
   "noApprox": false
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Casino Picture Theatre"
+  ],
   "address": "499 Victoria Parade",
   "type": "open-air",
   "facts": [
@@ -19515,28 +19329,33 @@
    {
     "label": "CAARP venue 827 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/827"
+   },
+   {
+    "label": "Cinema Treasures theatre 52729",
+    "url": "https://cinematreasures.org/theaters/52729"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-VIC-0511",
   "candidateIds": [
-   "CAARP:827"
+   "CAARP:827",
+   "Cinema Treasures:52729"
   ],
   "id": "fca-vic-0511",
   "state": "VIC",
   "name": "Casino Picture Gardens",
   "locality": "Melbourne East",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Melbourne CBD",
   "postcode": "3002",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Casino Picture Gardens was a open-air picture venue at 499 Victoria Parade, Melbourne East. CAARP lists it from 1913 to 1915.",
+  "summary": "Casino Picture Gardens was a open-air picture venue at 499 Victoria Parade, Melbourne East. CAARP lists it from 1913 to 1915. Also known as Casino Picture Theatre.",
   "noApprox": false
  },
  {
@@ -21604,43 +21423,6 @@
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Plaza was a cinema at 435 Melbourne Road, Newport. CAARP lists it from 12 March 1923 to 29 July 1968. Recorded capacity: 850 seats. Also known as Newport Theatre, Newport, Plaza Theatre.",
-  "noApprox": false
- },
- {
-  "aliases": [
-   "Sladen Hall",
-   "Astor Cinema"
-  ],
-  "address": "Russell Street",
-  "type": "hall",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 56315",
-    "url": "https://cinematreasures.org/theaters/56315"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0555",
-  "candidateIds": [
-   "Cinema Treasures:56315"
-  ],
-  "id": "fca-vic-0555",
-  "state": "VIC",
-  "name": "Embassy Theatre",
-  "locality": "Newtown",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Geelong and Barwon",
-  "postcode": "3220",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Embassy Theatre was a hall used for film screenings at Russell Street, Newtown. Also known as Sladen Hall, Astor Cinema.",
   "noApprox": false
  },
  {
@@ -24414,40 +24196,6 @@
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Globe Theatre was a cinema at 409 Church Street, Richmond. CAARP lists it from 1911 to 1970. Recorded capacity: 912 seats. Also known as Globe.",
-  "noApprox": false
- },
- {
-  "aliases": [],
-  "address": "315 Burnley Street",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 52831",
-    "url": "https://cinematreasures.org/theaters/52831"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0612",
-  "candidateIds": [
-   "Cinema Treasures:52831"
-  ],
-  "id": "fca-vic-0612",
-  "state": "VIC",
-  "name": "Kings Picture Theatre",
-  "locality": "Burnley",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3121",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Kings Picture Theatre was a cinema at 315 Burnley Street, Burnley.",
   "noApprox": false
  },
  {
@@ -30351,49 +30099,6 @@
   "noApprox": false
  },
  {
-  "aliases": [],
-  "address": "30 Chapel Street (rear)",
-  "type": "",
-  "facts": [
-   [
-    "Opened",
-    "3 October 1911 (first listing in CAARP, not verified)"
-   ],
-   [
-    "Closed",
-    "4 April 1941 (last listing in CAARP, not verified)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "CAARP venue 501 (CC BY-NC-SA 3.0)",
-    "url": "https://caarp.com.au/venue/view/501"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0738",
-  "candidateIds": [
-   "CAARP:501"
-  ],
-  "id": "fca-vic-0738",
-  "state": "VIC",
-  "name": "Royal Picture Theatre",
-  "locality": "Prahran",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3181",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Royal Picture Theatre was a cinema at 30 Chapel Street (rear), Prahran. CAARP lists it from 3 October 1911 to 4 April 1941.",
-  "noApprox": false
- },
- {
   "aliases": [
    "Windsor"
   ],
@@ -31496,24 +31201,14 @@
  },
  {
   "aliases": [
-   "Hampton Picture Theatre",
-   "Hoyts Southern Theatre",
    "Hoyts Hampton Theatre"
   ],
   "address": "357 Hampton Road",
   "type": "",
   "facts": [
    [
-    "Opened",
-    "1935 (first listing in CAARP, not verified)"
-   ],
-   [
-    "Closed",
-    "10 October 1964 (last listing in CAARP, not verified)"
-   ],
-   [
     "Capacity",
-    "1045 seats (as recorded by CAARP)"
+    "1095 seats (as recorded by Cinema Treasures)"
    ],
    [
     "Operators",
@@ -31523,10 +31218,6 @@
   "notes": [],
   "sources": [
    {
-    "label": "CAARP venue 398 (CC BY-NC-SA 3.0)",
-    "url": "https://caarp.com.au/venue/view/398"
-   },
-   {
     "label": "Cinema Treasures theatre 52782",
     "url": "https://cinematreasures.org/theaters/52782"
    }
@@ -31535,23 +31226,22 @@
   "related": [],
   "nationalId": "FCA-VIC-0765",
   "candidateIds": [
-   "CAARP:398",
    "Cinema Treasures:52782"
   ],
   "id": "fca-vic-0765",
   "state": "VIC",
-  "name": "Southern",
+  "name": "Hoyts Southern Theatre",
   "locality": "Hampton",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
+  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
   "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Metropolitan Melbourne",
   "postcode": "3188",
-  "level": "B",
-  "levelReason": "street address documented by a heritage listing or by two independent sources",
+  "level": "C",
+  "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Southern was a cinema at 357 Hampton Road, Hampton. CAARP lists it from 1935 to 10 October 1964. Recorded capacity: 1,045 seats. Also known as Hampton Picture Theatre, Hoyts Southern Theatre, Hoyts Hampton Theatre.",
+  "summary": "Hoyts Southern Theatre was a cinema at 357 Hampton Road, Hampton. Recorded capacity: 1,095 seats. Also known as Hoyts Hampton Theatre.",
   "noApprox": false
  },
  {
@@ -31943,7 +31633,7 @@
   "id": "fca-vic-0778",
   "state": "VIC",
   "name": "Village Theatre",
-  "locality": "Toorak",
+  "locality": "Melbourne (postcode 3142)",
   "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
   "published": "27 November 2026",
   "status": "closed",
@@ -31953,7 +31643,7 @@
   "level": "C",
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
-  "summary": "Village Theatre was a cinema at 441 Toorak Road, Toorak.",
+  "summary": "Village Theatre was a cinema at 441 Toorak Road, Melbourne (postcode 3142).",
   "noApprox": false
  },
  {
@@ -36398,47 +36088,6 @@
   "noApprox": false
  },
  {
-  "aliases": [
-   "State Film Centre"
-  ],
-  "address": "1 MacArthur Street",
-  "type": "",
-  "facts": [
-   [
-    "Capacity",
-    "210 seats (as recorded by Cinema Treasures)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 52728",
-    "url": "https://cinematreasures.org/theaters/52728"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0878",
-  "candidateIds": [
-   "Cinema Treasures:52728"
-  ],
-  "id": "fca-vic-0878",
-  "state": "VIC",
-  "name": "Treasury Theatre",
-  "locality": "Melbourne",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "operating",
-  "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
-  "region": "Melbourne CBD",
-  "postcode": "3002",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Treasury Theatre is a cinema at 1 MacArthur Street, Melbourne, listed as operating. Recorded capacity: 210 seats. Also known as State Film Centre.",
-  "noApprox": false
- },
- {
   "aliases": [],
   "address": "2386 Midland Highway",
   "type": "",
@@ -36907,7 +36556,9 @@
  },
  {
   "aliases": [
-   "Liberty"
+   "Liberty",
+   "Waverley Theatre",
+   "Liberty Theatre"
   ],
   "address": "234 Brunswick Street",
   "type": "",
@@ -36926,28 +36577,33 @@
    {
     "label": "CAARP venue 864 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/864"
+   },
+   {
+    "label": "Cinema Treasures theatre 52752",
+    "url": "https://cinematreasures.org/theaters/52752"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-VIC-0889",
   "candidateIds": [
-   "CAARP:864"
+   "CAARP:864",
+   "Cinema Treasures:52752"
   ],
   "id": "fca-vic-0889",
   "state": "VIC",
   "name": "Waverley",
   "locality": "Fiztroy",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Metropolitan Melbourne",
   "postcode": "3065",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Waverley was a cinema at 234 Brunswick Street, Fiztroy. CAARP lists it from 5 August 1911 to 1929. Also known as Liberty.",
+  "summary": "Waverley was a cinema at 234 Brunswick Street, Fiztroy. CAARP lists it from 5 August 1911 to 1929. Also known as Liberty, Waverley Theatre, Liberty Theatre.",
   "noApprox": false
  },
  {
@@ -37000,7 +36656,9 @@
   "noApprox": false
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Regal Hartwell"
+  ],
   "address": "398 Camberwell Road",
   "type": "",
   "facts": [
@@ -37015,6 +36673,22 @@
    [
     "Capacity",
     "1179 seats (as recorded by CAARP)"
+   ],
+   [
+    "Architectural style",
+    "Streamline Moderne (Cinema Treasures)"
+   ],
+   [
+    "Architects",
+    "H. Vivian Taylor (Cinema Treasures)"
+   ],
+   [
+    "Operators",
+    "Hoyts Theatres (Cinema Treasures)"
+   ],
+   [
+    "Other addresses recorded",
+    "Camberwell Road and Toorak Road"
    ]
   ],
   "notes": [],
@@ -37022,6 +36696,10 @@
    {
     "label": "CAARP venue 402 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/402"
+   },
+   {
+    "label": "Cinema Treasures theatre 52783",
+    "url": "https://cinematreasures.org/theaters/52783"
    },
    {
     "label": "Cited by CAARP: 'Regal theatre Hartwell' book within the Bertrand files that goes through each of the rooms of the Regal Theatre (includes pictures). -- Bertrand, I Cinema File: Hartwell (unpublis",
@@ -37040,26 +36718,29 @@
     "url": ""
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-VIC-0891",
   "candidateIds": [
-   "CAARP:402"
+   "CAARP:402",
+   "Cinema Treasures:52783"
   ],
   "id": "fca-vic-0891",
   "state": "VIC",
   "name": "Regal Theatre",
   "locality": "Hartwell",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Metropolitan Melbourne",
   "postcode": "3124",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Regal Theatre was a cinema at 398 Camberwell Road, Hartwell. CAARP lists it from 8 May 1937 to 1958. Recorded capacity: 1,179 seats.",
+  "summary": "Regal Theatre was a cinema at 398 Camberwell Road, Hartwell. CAARP lists it from 8 May 1937 to 1958. Recorded capacity: 1,179 seats. Also known as Regal Hartwell.",
   "noApprox": false
  },
  {
@@ -37150,40 +36831,6 @@
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
   "summary": "Village Cinemas Karingal is a cinema at 330 Cranbourne Road, Karingal, listed as operating.",
-  "noApprox": false
- },
- {
-  "aliases": [],
-  "address": "39 Derby Street",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 52760",
-    "url": "https://cinematreasures.org/theaters/52760"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0894",
-  "candidateIds": [
-   "Cinema Treasures:52760"
-  ],
-  "id": "fca-vic-0894",
-  "state": "VIC",
-  "name": "Kensington Theatre",
-  "locality": "Kensington",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3031",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Kensington Theatre was a cinema at 39 Derby Street, Kensington.",
   "noApprox": false
  },
  {
@@ -37375,6 +37022,10 @@
     "url": "https://caarp.com.au/venue/view/513"
    },
    {
+    "label": "Cinema Treasures theatre 52831",
+    "url": "https://cinematreasures.org/theaters/52831"
+   },
+   {
     "label": "Cited by CAARP: Catrice, D. 1991. Cinemas in Melbourne 1896-1942. Thesis (M.A.) Monash University, 1991.",
     "url": ""
    },
@@ -37391,20 +37042,21 @@
   "related": [],
   "nationalId": "FCA-VIC-0898",
   "candidateIds": [
-   "CAARP:513"
+   "CAARP:513",
+   "Cinema Treasures:52831"
   ],
   "id": "fca-vic-0898",
   "state": "VIC",
   "name": "Kings Picture Theatre",
   "locality": "Richmond",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
   "published": "27 November 2026",
   "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
   "region": "Metropolitan Melbourne",
   "postcode": "3121",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
+  "level": "B",
+  "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Kings Picture Theatre was a cinema at 315 Burnley Street, Richmond. CAARP lists it from 1912 to 31 December 1914.",
   "noApprox": false
@@ -37648,6 +37300,7 @@
  {
   "aliases": [
    "Royal Theatre, Windsor",
+   "Royal Picture Theatre",
    "Hoyts Royal Windsor"
   ],
   "address": "30 Chapel Street",
@@ -37668,6 +37321,10 @@
    [
     "Operators",
     "Hoyts Theatres (Cinema Treasures)"
+   ],
+   [
+    "Other addresses recorded",
+    "30 Chapel Street (rear)"
    ]
   ],
   "notes": [],
@@ -37677,15 +37334,22 @@
     "url": "https://caarp.com.au/venue/view/562"
    },
    {
+    "label": "CAARP venue 501 (CC BY-NC-SA 3.0)",
+    "url": "https://caarp.com.au/venue/view/501"
+   },
+   {
     "label": "Cinema Treasures theatre 52909",
     "url": "https://cinematreasures.org/theaters/52909"
    }
   ],
-  "conflicts": [],
+  "conflicts": [
+   "The sources give more than one address."
+  ],
   "related": [],
   "nationalId": "FCA-VIC-0904",
   "candidateIds": [
    "CAARP:562",
+   "CAARP:501",
    "Cinema Treasures:52909"
   ],
   "id": "fca-vic-0904",
@@ -37701,7 +37365,7 @@
   "level": "B",
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
-  "summary": "Royal Theatre was a cinema at 30 Chapel Street, Windsor. CAARP lists it from 3 October 1911 to 4 April 1941. Recorded capacity: 1,760 seats. Also known as Royal Theatre, Windsor, Hoyts Royal Windsor.",
+  "summary": "Royal Theatre was a cinema at 30 Chapel Street, Windsor. CAARP lists it from 3 October 1911 to 4 April 1941. Recorded capacity: 1,760 seats. Also known as Royal Theatre, Windsor, Royal Picture Theatre, Hoyts Royal Windsor.",
   "noApprox": false
  },
  {
@@ -38080,6 +37744,106 @@
   "levelReason": "cinema name and locality established; no address",
   "review": "awaiting editorial review",
   "summary": "National was a open-air picture venue, Richmond. CAARP lists it from 1962 to 1 July 1981. Recorded capacity: 860 seats. Also known as National Open Air.",
+  "noApprox": false
+ },
+ {
+  "aliases": [
+   "Hampton Picture Theatre"
+  ],
+  "address": "",
+  "type": "",
+  "facts": [
+   [
+    "Opened",
+    "1935 (first listing in CAARP, not verified)"
+   ],
+   [
+    "Closed",
+    "10 October 1964 (last listing in CAARP, not verified)"
+   ],
+   [
+    "Capacity",
+    "1045 seats (as recorded by CAARP)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "CAARP venue 398 (CC BY-NC-SA 3.0)",
+    "url": "https://caarp.com.au/venue/view/398"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-VIC-0912",
+  "candidateIds": [
+   "CAARP:398"
+  ],
+  "id": "fca-vic-0912",
+  "state": "VIC",
+  "name": "Southern",
+  "locality": "Hampton",
+  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "published": "27 November 2026",
+  "status": "closed",
+  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "region": "Metropolitan Melbourne",
+  "postcode": "3188",
+  "level": "D",
+  "levelReason": "cinema name and locality established; no address",
+  "review": "awaiting editorial review",
+  "summary": "Southern was a cinema, Hampton. CAARP lists it from 1935 to 10 October 1964. Recorded capacity: 1,045 seats. Also known as Hampton Picture Theatre.",
+  "noApprox": false
+ },
+ {
+  "aliases": [
+   "Capri",
+   "Murrumbeena Public Hall",
+   "Argosy Theatre"
+  ],
+  "address": "",
+  "type": "hall",
+  "facts": [
+   [
+    "Opened",
+    "1935 (first listing in CAARP, not verified)"
+   ],
+   [
+    "Closed",
+    "1989 (last listing in CAARP, not verified)"
+   ],
+   [
+    "Capacity",
+    "182 seats (as recorded by CAARP)"
+   ]
+  ],
+  "notes": [],
+  "sources": [
+   {
+    "label": "CAARP venue 487 (CC BY-NC-SA 3.0)",
+    "url": "https://caarp.com.au/venue/view/487"
+   }
+  ],
+  "conflicts": [],
+  "related": [],
+  "nationalId": "FCA-VIC-0913",
+  "candidateIds": [
+   "CAARP:487"
+  ],
+  "id": "fca-vic-0913",
+  "state": "VIC",
+  "name": "Argosy",
+  "locality": "Murrumbeena",
+  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
+  "published": "27 November 2026",
+  "status": "closed",
+  "statusNote": "Closed or not stated (no source states the current status; not verified)",
+  "region": "Metropolitan Melbourne",
+  "postcode": "3163",
+  "level": "D",
+  "levelReason": "cinema name and locality established; no address",
+  "review": "awaiting editorial review",
+  "summary": "Argosy was a hall used for film screenings, Murrumbeena. CAARP lists it from 1935 to 1989. Recorded capacity: 182 seats. Also known as Capri, Murrumbeena Public Hall, Argosy Theatre.",
   "noApprox": false
  }
 ]

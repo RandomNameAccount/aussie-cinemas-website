@@ -17,44 +17,44 @@
  },
  "caarp_details_collected": 492,
  "caarp_details_missing": [],
- "merges_between_source_rows": 384,
+ "merges_between_source_rows": 394,
  "matched_existing_records": 6,
- "unique_records": 741,
- "new_unique_records": 735,
+ "unique_records": 732,
+ "new_unique_records": 726,
  "by_region": {
-  "Metropolitan Melbourne": 423,
+  "Metropolitan Melbourne": 420,
   "North East": 13,
-  "Ballarat and Central Highlands": 24,
+  "Ballarat and Central Highlands": 23,
   "Gippsland": 29,
-  "Geelong and Barwon": 19,
+  "Geelong and Barwon": 18,
   "Goulburn Valley and Hume": 43,
   "Loddon Mallee and Bendigo": 31,
-  "Macedon Ranges and Central Victoria": 12,
+  "Macedon Ranges and Central Victoria": 11,
   "Western District": 31,
   "Wimmera": 7,
-  "Melbourne CBD": 103
+  "Melbourne CBD": 100
  },
  "by_status": {
-  "closed": 576,
+  "closed": 566,
   "operating": 135,
-  "repurposed": 24
+  "repurposed": 25
  },
  "by_type": {
-  "cinema": 465,
+  "cinema": 456,
   "drive-in": 76,
   "hall": 150,
   "open-air": 28,
   "theatre": 16
  },
  "by_proposed_level": {
-  "C": 442,
-  "D": 28,
-  "B": 257,
+  "C": 426,
+  "D": 30,
+  "B": 262,
   "E": 8
  },
  "by_evidence": {
-  "single source": 449,
-  "two independent sources agree": 258,
+  "single source": 434,
+  "two independent sources agree": 264,
   "heritage register names the place": 28
  }
 }

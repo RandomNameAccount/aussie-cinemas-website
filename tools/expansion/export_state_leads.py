@@ -12,6 +12,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); os.chdir(ROOT)
 STATE = os.environ.get("FCA_STATE", "VIC").upper()
 M = json.load(open(f"research/{STATE.lower()}/{STATE.lower()}-master.json", encoding="utf-8"))["records"]
+HDB = {"VIC": "Victorian Heritage Database", "NSW": "NSW State Heritage Inventory"}[STATE]
 OUT = {"VIC": "assets/data/leads-vic.json"}.get(STATE, f"assets/data/leads-{STATE.lower()}-expansion.json")
 MONTHS = "January February March April May June July August September October November December".split()
 
@@ -33,7 +34,7 @@ def basis(r):
         return "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source."
     if "Cinema Treasures" in srcs:
         return "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue."
-    return "Named in the Victorian Heritage Database; film exhibition and dates are not yet checked."
+    return f"Named in the {HDB}; film exhibition and dates are not yet checked."
 
 def summary(r):
     """One or two plain sentences written from the structured facts (no source text is copied)."""
@@ -76,7 +77,7 @@ for r in M:
         facts.append(["Operators", ", ".join(r["operators"]) + " (Cinema Treasures)"])
     for h in r["heritage"]:
         ref = h.get("vhr") or h.get("ho") or ""
-        facts.append(["Heritage listing", f"{h['listing']}{' ' + ref if ref else ''} (Victorian Heritage Database)"])
+        facts.append(["Heritage listing", f"{h['listing']}{' ' + ref if ref else ''} ({HDB})"])
     if r["other_addresses"]:
         facts.append(["Other addresses recorded", "; ".join(r["other_addresses"][:4])])
     conflicts = []
@@ -88,6 +89,7 @@ for r in M:
     for s in r["sources"]:
         lab = {"CAARP": f"CAARP venue {s['id']} (CC BY-NC-SA 3.0)", "Cinema Treasures": f"Cinema Treasures theatre {s['id']}",
                "Victorian Heritage Database": f"Victorian Heritage Database place {s['id']}",
+               "NSW State Heritage Inventory": f"NSW State Heritage Inventory, {('State Heritage Register item ' + s['id'][4:]) if s['id'].startswith('SHR-') else 'local heritage listing'} (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
                "NSW discovery batch 01": f"NSW discovery batch 01, {s['id']} (catalogue reference)"}[s["source"]]
         sources.append({"label": lab, "url": s["url"]})
     for ref in r.get("caarp_refs", [])[:4]:
@@ -107,6 +109,29 @@ for r in M:
         "noApprox": STATE == "NSW",                # NSW brief: no approximate coordinates; map pins only where validated
     })
 out.sort(key=lambda l: l["id"])
+# leads that existed in the previous export but are now merged: redirect their pages to where the venue now lives
+prev = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else []
+now_ids = {l["id"] for l in out}
+RP = "assets/data/lead-redirects.json"
+red = json.load(open(RP, encoding="utf-8")) if os.path.exists(RP) else {}
+def target_for(old):
+    keys = set(old.get("candidateIds", []))
+    for r in M:
+        if keys & {f"{s['source']}:{s['id']}" for s in r["sources"]}:
+            if r.get("existing_match") == "same venue":
+                e = r["existing_record"]
+                return (f"{e[5:]}.html" if e.startswith("lead:") else f"../archive/{e[8:]}.html" if e.startswith("archive:") else f"../cinemas/{e}.html")
+            if r["fca_id"].lower() in now_ids:
+                return f"{r['fca_id'].lower()}.html"
+    return None
+for o in prev:
+    if o["id"] not in now_ids and o["id"] not in red:
+        t = target_for(o)
+        if t:
+            red[o["id"]] = t
+        else:
+            print("WARNING: no redirect target for", o["id"], o["name"])
+json.dump(dict(sorted(red.items())), open(RP, "w", encoding="utf-8"), indent=1)
 json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # Victorian towns for approximate markers (GeoNames, CC BY 4.0), in the format build_approx.py reads
