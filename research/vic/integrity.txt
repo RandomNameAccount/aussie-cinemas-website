@@ -12,6 +12,6 @@ PASS | NSW: every lead has a name and a locality or postcode |
 PASS | NSW: every lead has a verification level A-E with a reason | {'C': 457, 'B': 138, 'D': 26, 'E': 4}
 PASS | NSW: no two leads share name, locality and address | 
 PASS | NSW: no lead repeats an existing record's exact name and suburb | 
-PASS | NSW: no invented coordinates for expansion leads | 
+PASS | NSW: approximate markers only at a gazetteer town or postcode centre | 608
 PASS | NSW: existing batch-01 markers preserved (70) | 
 PASS | Existing verified record pins unchanged (43) | 

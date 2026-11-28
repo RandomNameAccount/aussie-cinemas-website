@@ -12,15 +12,15 @@ PASS | Lead page: aliases shown | Brighton Bay Twin
 PASS | Drive-in lead uses the drive-in placeholder | 
 PASS | Lead without a placeable location stays searchable but unmapped | Birchip North Western
 PASS | Homepage Victoria tile count updates | ['VIC Victoria 5 records · 728 research leads']
-PASS | Map: Victorian approximate markers loaded | 661
+PASS | Map: Victorian approximate markers loaded | 709
 PASS | Existing Victorian record page still renders | 
 PASS | Other states unaffected (Queensland count) | 338 cinemas match
 PASS | NSW: Explore count = records + batch-01 leads + expansion leads | 719 cinemas match
 PASS | NSW: Inner West region filter | 68 shown, 68 expansion leads
-PASS | NSW: no approximate coordinates for expansion leads | 
+PASS | NSW: expansion leads have approximate town or postcode markers | 608
 PASS | NSW: existing batch-01 approximate markers preserved | 
 PASS | NSW lead: summary, sources and proposed verification level shown | Royal
 PASS | NSW lead: other cinemas in the same locality listed | Annandale
-PASS | NSW lead: not on the map (no validated coordinates) | 
+PASS | NSW lead: marker labelled approximate | 
 PASS | NSW: search by name (World News) | 
 PASS | No JavaScript errors | 

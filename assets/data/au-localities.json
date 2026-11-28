@@ -13,6 +13,13 @@
 "Acton"
 ]
 ],
+"adamstown|NSW": [
+[
+-32.9359,
+151.725,
+"Adamstown"
+]
+],
 "adelaide|SA": [
 [
 -34.928,
@@ -43,6 +50,13 @@
 -34.9287,
 138.5986,
 "Adelaide"
+]
+],
+"adelong|NSW": [
+[
+-35.3097,
+148.065,
+"Adelong"
 ]
 ],
 "airport west|VIC": [
@@ -78,6 +92,20 @@
 "Alberton"
 ]
 ],
+"albion park|NSW": [
+[
+-34.5821,
+150.7757,
+"Albion Park"
+]
+],
+"albury|NSW": [
+[
+-36.0765,
+146.9155,
+"Albury"
+]
+],
 "alexandra|VIC": [
 [
 -37.1938,
@@ -104,6 +132,13 @@
 -21.0945,
 149.1842,
 "Andergrove"
+]
+],
+"annandale|NSW": [
+[
+-33.8819,
+151.1707,
+"Annandale"
 ]
 ],
 "annerley|QLD": [
@@ -158,6 +193,32 @@
 "Armadale"
 ]
 ],
+"armidale|NSW": [
+[
+-30.5107,
+151.6636,
+"Armidale"
+]
+],
+"arncliffe|NSW": [
+[
+-33.9377,
+151.1448,
+"Arncliffe"
+]
+],
+"artarmon|NSW": [
+[
+-33.8167,
+151.1833,
+"Artarmon"
+],
+[
+-33.8103,
+151.1844,
+"Artarmon"
+]
+],
 "ascot vale|VIC": [
 [
 -37.7771,
@@ -184,6 +245,13 @@
 "Ashfield"
 ]
 ],
+"ashford|NSW": [
+[
+-29.3186,
+151.1032,
+"Ashford"
+]
+],
 "atherton|QLD": [
 [
 -17.265,
@@ -201,6 +269,20 @@
 -33.854,
 151.03,
 "Auburn"
+]
+],
+"avalon|NSW": [
+[
+-33.6359,
+151.329,
+"Avalon"
+]
+],
+"avoca beach|NSW": [
+[
+-33.4711,
+151.4299,
+"Avoca Beach"
 ]
 ],
 "ayr|QLD": [
@@ -238,6 +320,20 @@
 "Balga"
 ]
 ],
+"balgowlah|NSW": [
+[
+-33.7943,
+151.2623,
+"Balgowlah"
+]
+],
+"balgownie|NSW": [
+[
+-34.3879,
+150.8766,
+"Balgownie"
+]
+],
 "ballarat central|VIC": [
 [
 -37.5626,
@@ -250,6 +346,13 @@
 -37.5662,
 143.8496,
 "Ballarat"
+]
+],
+"balmain|NSW": [
+[
+-33.858,
+151.179,
+"Balmain"
 ]
 ],
 "balwyn|VIC": [
@@ -276,6 +379,13 @@
 "Bankstown"
 ]
 ],
+"baradine|NSW": [
+[
+-30.9434,
+149.053,
+"Baradine"
+]
+],
 "barcaldine|QLD": [
 [
 -23.556,
@@ -288,6 +398,13 @@
 -34.2523,
 140.4662,
 "Barmera"
+]
+],
+"barraba|NSW": [
+[
+-30.3795,
+150.6053,
+"Barraba"
 ]
 ],
 "bass hill|NSW": [
@@ -307,6 +424,20 @@
 -31.9091,
 115.9437,
 "Bassendean"
+]
+],
+"batemans bay|NSW": [
+[
+-35.7137,
+150.1802,
+"Batemans Bay"
+]
+],
+"bathurst|NSW": [
+[
+-33.4186,
+149.5764,
+"Bathurst"
 ]
 ],
 "bayswater|VIC": [
@@ -342,6 +473,13 @@
 -36.3616,
 146.6883,
 "Beechworth"
+]
+],
+"bega|NSW": [
+[
+-36.6818,
+149.8417,
+"Bega"
 ]
 ],
 "belconnen|ACT": [
@@ -396,6 +534,20 @@
 "Belmont"
 ]
 ],
+"belmore|NSW": [
+[
+-33.9191,
+151.089,
+"Belmore"
+]
+],
+"bemboka|NSW": [
+[
+-36.6247,
+149.5625,
+"Bemboka"
+]
+],
 "benalla|VIC": [
 [
 -36.5511,
@@ -434,6 +586,20 @@
 "Bentley"
 ]
 ],
+"bermagui south|NSW": [
+[
+-36.419,
+150.0636,
+"Bermagui South"
+]
+],
+"berridale|NSW": [
+[
+-36.3689,
+148.8272,
+"Berridale"
+]
+],
 "berriedale|TAS": [
 [
 -42.8089,
@@ -448,11 +614,32 @@
 "Berri"
 ]
 ],
+"berry|NSW": [
+[
+-34.7768,
+150.6944,
+"Berry"
+]
+],
 "berwick|VIC": [
 [
 -38.0447,
 145.3431,
 "Berwick"
+]
+],
+"beverly hills|NSW": [
+[
+-33.9494,
+151.0794,
+"Beverly Hills"
+]
+],
+"bexley|NSW": [
+[
+-33.9534,
+151.1226,
+"Bexley"
 ]
 ],
 "biggera waters|QLD": [
@@ -469,11 +656,25 @@
 "Biloela"
 ]
 ],
+"bingara|NSW": [
+[
+-29.867,
+150.5688,
+"Bingara"
+]
+],
 "birchip|VIC": [
 [
 -35.9818,
 142.9162,
 "Birchip"
+]
+],
+"birmingham gardens|NSW": [
+[
+-32.8937,
+151.6907,
+"Birmingham Gardens"
 ]
 ],
 "blackburn|VIC": [
@@ -483,6 +684,20 @@
 "Blackburn"
 ]
 ],
+"blackheath|NSW": [
+[
+-33.6354,
+150.291,
+"Blackheath"
+]
+],
+"blacktown|NSW": [
+[
+-33.7732,
+150.904,
+"Blacktown"
+]
+],
 "bluff|QLD": [
 [
 -23.5755,
@@ -490,11 +705,39 @@
 "Bluff"
 ]
 ],
+"bodalla|NSW": [
+[
+-36.0973,
+150.0503,
+"Bodalla"
+]
+],
 "bollon|QLD": [
 [
 -28.0894,
 147.4455,
 "Bollon"
+]
+],
+"bomaderry|NSW": [
+[
+-34.8452,
+150.6041,
+"Bomaderry"
+]
+],
+"bombala|NSW": [
+[
+-36.9079,
+149.2385,
+"Bombala"
+]
+],
+"bondi beach|NSW": [
+[
+-33.8894,
+151.2724,
+"Bondi Beach"
 ]
 ],
 "bondi junction|NSW": [
@@ -507,6 +750,16 @@
 -33.892,
 151.25,
 "Bondi Junction"
+],
+[
+-33.8928,
+151.2472,
+"Bondi Junction"
+],
+[
+-33.8923,
+151.2499,
+"Bondi Junction"
 ]
 ],
 "bondi|NSW": [
@@ -514,6 +767,18 @@
 -33.893,
 151.264,
 "Bondi"
+],
+[
+-33.8933,
+151.2642,
+"Bondi"
+]
+],
+"boolaroo|NSW": [
+[
+-32.9499,
+151.6257,
+"Boolaroo"
 ]
 ],
 "boonah|QLD": [
@@ -549,6 +814,18 @@
 "Boronia"
 ]
 ],
+"botany|NSW": [
+[
+-33.946,
+151.1959,
+"Botany"
+],
+[
+-33.9481,
+151.2019,
+"Botany"
+]
+],
 "bothwell|TAS": [
 [
 -42.3727,
@@ -570,11 +847,25 @@
 "Boulia"
 ]
 ],
+"bourke|NSW": [
+[
+-30.0938,
+145.9438,
+"Bourke"
+]
+],
 "bowen|QLD": [
 [
 -20.0175,
 148.2282,
 "Bowen"
+]
+],
+"bowral|NSW": [
+[
+-34.4849,
+150.4274,
+"Bowral"
 ]
 ],
 "box hill|VIC": [
@@ -610,6 +901,18 @@
 -27.0149,
 153.1446,
 "Bribie Island"
+]
+],
+"brighton le sands|NSW": [
+[
+-33.9601,
+151.1511,
+"Brighton-Le-Sands"
+],
+[
+-33.9596,
+151.154,
+"Brighton Le Sands"
 ]
 ],
 "brighton|SA": [
@@ -654,11 +957,35 @@
 "Broadmeadow"
 ]
 ],
+"broadway|NSW": [
+[
+-33.8923,
+151.0473,
+"Broadway"
+],
+[
+-33.8772,
+151.1972,
+"Broadway"
+],
+[
+-34.7083,
+149.0893,
+"Broadway"
+]
+],
 "broken hill|NSW": [
 [
 -31.9603,
 141.4596,
 "Broken Hill"
+]
+],
+"bronte|NSW": [
+[
+-33.9033,
+151.2628,
+"Bronte"
 ]
 ],
 "brooklyn|VIC": [
@@ -682,6 +1009,13 @@
 "Brunswick East"
 ]
 ],
+"brunswick heads|NSW": [
+[
+-28.5448,
+153.5475,
+"Brunswick Heads"
+]
+],
 "brunswick west|VIC": [
 [
 -37.7625,
@@ -701,6 +1035,13 @@
 -37.7693,
 145.0923,
 "Bulleen"
+]
+],
+"bulli|NSW": [
+[
+-34.3325,
+150.9148,
+"Bulli"
 ]
 ],
 "bunbury|WA": [
@@ -762,6 +1103,13 @@
 "Burnley"
 ]
 ],
+"burrill lake|NSW": [
+[
+-35.3884,
+150.4436,
+"Burrill Lake"
+]
+],
 "burswood|WA": [
 [
 -31.9624,
@@ -809,6 +1157,13 @@
 "Bute"
 ]
 ],
+"byron bay|NSW": [
+[
+-28.6459,
+153.6059,
+"Byron Bay"
+]
+],
 "caboolture|QLD": [
 [
 -27.072,
@@ -837,6 +1192,13 @@
 "Camberwell"
 ]
 ],
+"cambewarra|NSW": [
+[
+-34.8215,
+150.5627,
+"Cambewarra"
+]
+],
 "campbell town|TAS": [
 [
 -41.9281,
@@ -844,11 +1206,37 @@
 "Campbell Town"
 ]
 ],
+"campbelltown|NSW": [
+[
+-34.0693,
+150.812,
+"Campbelltown"
+]
+],
+"camperdown|NSW": [
+[
+-33.8897,
+151.1764,
+"Camperdown"
+],
+[
+-33.8877,
+151.1777,
+"Camperdown"
+]
+],
 "camperdown|VIC": [
 [
 -38.2341,
 143.1433,
 "Camperdown"
+]
+],
+"campsie|NSW": [
+[
+-33.9128,
+151.1025,
+"Campsie"
 ]
 ],
 "canberra|ACT": [
@@ -861,6 +1249,20 @@
 -35.2835,
 149.1281,
 "Canberra"
+]
+],
+"candelo|NSW": [
+[
+-36.7716,
+149.6885,
+"Candelo"
+]
+],
+"canley heights|NSW": [
+[
+-33.8831,
+150.9249,
+"Canley Heights"
 ]
 ],
 "cannington|WA": [
@@ -878,6 +1280,20 @@
 -32.0167,
 115.95,
 "Cannington"
+]
+],
+"canowindra|NSW": [
+[
+-33.5653,
+148.6583,
+"Canowindra"
+]
+],
+"canterbury|NSW": [
+[
+-33.9134,
+151.1158,
+"Canterbury"
 ]
 ],
 "canterbury|VIC": [
@@ -901,6 +1317,32 @@
 "Capella"
 ]
 ],
+"carcoar|NSW": [
+[
+-33.6091,
+149.1417,
+"Carcoar"
+]
+],
+"caringbah|NSW": [
+[
+-34.0353,
+151.1247,
+"Caringbah"
+],
+[
+-34.0382,
+151.1238,
+"Caringbah"
+]
+],
+"carlton|NSW": [
+[
+-33.9706,
+151.1219,
+"Carlton"
+]
+],
 "carlton|VIC": [
 [
 -37.801,
@@ -922,11 +1364,42 @@
 "Carnegie"
 ]
 ],
+"carrington|NSW": [
+[
+-32.6662,
+152.0143,
+"Carrington"
+],
+[
+-32.9122,
+151.7655,
+"Carrington"
+]
+],
+"casino|NSW": [
+[
+-28.8598,
+153.0439,
+"Casino"
+]
+],
 "casterton|VIC": [
 [
 -37.5882,
 141.3985,
 "Casterton"
+]
+],
+"castle hill|NSW": [
+[
+-33.7333,
+151,
+"Castle Hill"
+],
+[
+-33.7292,
+151.002,
+"Castle Hill"
 ]
 ],
 "castlemaine|VIC": [
@@ -936,6 +1409,13 @@
 "Castlemaine"
 ]
 ],
+"casula|NSW": [
+[
+-33.9507,
+150.8992,
+"Casula"
+]
+],
 "caulfield|VIC": [
 [
 -37.8844,
@@ -943,11 +1423,32 @@
 "Caulfield"
 ]
 ],
+"central tilba|NSW": [
+[
+-36.3004,
+150.0789,
+"Central Tilba"
+]
+],
+"cessnock|NSW": [
+[
+-32.8321,
+151.3497,
+"Cessnock"
+]
+],
 "chadstone|VIC": [
 [
 -37.8812,
 145.1001,
 "Chadstone"
+]
+],
+"charlestown|NSW": [
+[
+-32.9659,
+151.6939,
+"Charlestown"
 ]
 ],
 "charlton|VIC": [
@@ -962,6 +1463,18 @@
 -20.0767,
 146.2635,
 "Charters Towers"
+]
+],
+"chatswood|NSW": [
+[
+-33.8,
+151.1833,
+"Chatswood"
+],
+[
+-33.7965,
+151.1826,
+"Chatswood"
 ]
 ],
 "chelsea|VIC": [
@@ -1013,6 +1526,18 @@
 "Christies Beach"
 ]
 ],
+"chullora|NSW": [
+[
+-33.8923,
+151.0473,
+"Chullora"
+],
+[
+-33.8975,
+151.0451,
+"Chullora"
+]
+],
 "city|ACT": [
 [
 -35.2812,
@@ -1037,6 +1562,13 @@
 -31.9796,
 115.7823,
 "Claremont"
+]
+],
+"clarenza|NSW": [
+[
+-29.7112,
+152.9764,
+"Clarenza"
 ]
 ],
 "clare|SA": [
@@ -1081,6 +1613,27 @@
 "Cloncurry"
 ]
 ],
+"clovelly|NSW": [
+[
+-33.9117,
+151.262,
+"Clovelly"
+]
+],
+"cobargo|NSW": [
+[
+-36.3878,
+149.888,
+"Cobargo"
+]
+],
+"cobar|NSW": [
+[
+-31.4978,
+145.8317,
+"Cobar"
+]
+],
 "cobram|VIC": [
 [
 -35.9207,
@@ -1121,6 +1674,27 @@
 "Colac"
 ]
 ],
+"coledale|NSW": [
+[
+-34.29,
+150.944,
+"Coledale"
+]
+],
+"collarenebri|NSW": [
+[
+-29.5122,
+148.574,
+"Collarenebri"
+]
+],
+"collaroy|NSW": [
+[
+-33.7337,
+151.299,
+"Collaroy"
+]
+],
 "collie|WA": [
 [
 -33.3535,
@@ -1154,11 +1728,25 @@
 "Como"
 ]
 ],
+"concord west|NSW": [
+[
+-33.8464,
+151.0888,
+"Concord West"
+]
+],
 "concord|NSW": [
 [
 -33.8582,
 151.1048,
 "Concord"
+]
+],
+"condobolin|NSW": [
+[
+-33.0672,
+147.1302,
+"Condobolin"
 ]
 ],
 "coober pedy|SA": [
@@ -1168,11 +1756,25 @@
 "Coober Pedy"
 ]
 ],
+"coogee|NSW": [
+[
+-33.9202,
+151.2539,
+"Coogee"
+]
+],
 "coolangatta|QLD": [
 [
 -28.1687,
 153.5352,
 "Coolangatta"
+]
+],
+"cooma|NSW": [
+[
+-36.2312,
+149.1273,
+"Cooma"
 ]
 ],
 "coomera|QLD": [
@@ -1182,10 +1784,36 @@
 "Coomera"
 ]
 ],
+"coonabarabran|NSW": [
+[
+-31.2673,
+149.2717,
+"Coonabarabran"
+]
+],
+"cootamundra|NSW": [
+[
+-34.6385,
+148.0238,
+"Cootamundra"
+]
+],
+"corowa|NSW": [
+[
+-35.9989,
+146.383,
+"Corowa"
+]
+],
 "corrimal|NSW": [
 [
 -34.37,
 150.897,
+"Corrimal"
+],
+[
+-34.3705,
+150.8974,
 "Corrimal"
 ]
 ],
@@ -1243,6 +1871,13 @@
 "Creswick"
 ]
 ],
+"cronulla|NSW": [
+[
+-34.0542,
+151.1527,
+"Cronulla"
+]
+],
 "crows nest|NSW": [
 [
 -33.825,
@@ -1253,6 +1888,25 @@
 -33.826,
 151.203,
 "Crows Nest"
+],
+[
+-33.8249,
+151.204,
+"Crows Nest"
+]
+],
+"croydon park|NSW": [
+[
+-33.8969,
+151.1043,
+"Croydon Park"
+]
+],
+"croydon|NSW": [
+[
+-33.8809,
+151.1161,
+"Croydon"
 ]
 ],
 "croydon|VIC": [
@@ -1274,6 +1928,13 @@
 -31.7329,
 115.745,
 "Currambine"
+]
+],
+"currarong|NSW": [
+[
+-35.0162,
+150.8215,
+"Currarong"
 ]
 ],
 "cygnet|TAS": [
@@ -1302,6 +1963,13 @@
 "Dandenong"
 ]
 ],
+"dapto|NSW": [
+[
+-34.5022,
+150.7939,
+"Dapto"
+]
+],
 "darlington|WA": [
 [
 -31.9151,
@@ -1321,6 +1989,13 @@
 -37.3437,
 144.144,
 "Daylesford"
+]
+],
+"dee why|NSW": [
+[
+-33.7531,
+151.2884,
+"Dee Why"
 ]
 ],
 "delacombe|VIC": [
@@ -1415,6 +2090,11 @@
 -33.877,
 151.243,
 "Double Bay"
+],
+[
+-33.8778,
+151.2435,
+"Double Bay"
 ]
 ],
 "dromana|VIC": [
@@ -1448,6 +2128,18 @@
 -32.255,
 148.615,
 "Dubbo"
+],
+[
+-32.2548,
+148.6152,
+"Dubbo"
+]
+],
+"dulwich hill|NSW": [
+[
+-33.9037,
+151.1395,
+"Dulwich Hill"
 ]
 ],
 "dulwich|SA": [
@@ -1455,6 +2147,13 @@
 -34.9368,
 138.6286,
 "Dulwich"
+]
+],
+"dungog|NSW": [
+[
+-32.404,
+151.7532,
+"Dungog"
 ]
 ],
 "dunsborough|WA": [
@@ -1478,6 +2177,13 @@
 "Eaglehawk Neck"
 ]
 ],
+"earlwood|NSW": [
+[
+-33.9245,
+151.1259,
+"Earlwood"
+]
+],
 "east devonport|TAS": [
 [
 -41.187,
@@ -1490,6 +2196,13 @@
 -32.0381,
 115.7761,
 "East Fremantle"
+]
+],
+"east maitland|NSW": [
+[
+-32.755,
+151.589,
+"East Maitland"
 ]
 ],
 "east melbourne|VIC": [
@@ -1535,6 +2248,20 @@
 "East Victoria Park"
 ]
 ],
+"eastgardens|NSW": [
+[
+-33.9432,
+151.2249,
+"Eastgardens"
+]
+],
+"eastwood|NSW": [
+[
+-33.7887,
+151.0841,
+"Eastwood"
+]
+],
 "echuca west|VIC": [
 [
 -36.1607,
@@ -1549,11 +2276,25 @@
 "Echuca"
 ]
 ],
+"eden|NSW": [
+[
+-37.0584,
+149.9026,
+"Eden"
+]
+],
 "edithvale|VIC": [
 [
 -38.038,
 145.1134,
 "Edithvale"
+]
+],
+"edmondson park|NSW": [
+[
+-33.9616,
+150.8573,
+"Edmondson Park"
 ]
 ],
 "edmonton|QLD": [
@@ -1605,11 +2346,30 @@
 "Emerald"
 ]
 ],
+"emu plains|NSW": [
+[
+-33.7511,
+150.6606,
+"Emu Plains"
+]
+],
 "enfield|NSW": [
 [
 -33.8891,
 151.0955,
 "Enfield"
+]
+],
+"enmore|NSW": [
+[
+-30.7311,
+151.7832,
+"Enmore"
+],
+[
+-33.8997,
+151.1709,
+"Enmore"
 ]
 ],
 "epping|NSW": [
@@ -1622,6 +2382,11 @@
 -33.773,
 151.078,
 "Epping"
+],
+[
+-33.7727,
+151.0818,
+"Epping"
 ]
 ],
 "epping|VIC": [
@@ -1629,6 +2394,20 @@
 -37.6403,
 145.0254,
 "Epping"
+]
+],
+"erina|NSW": [
+[
+-33.4381,
+151.3915,
+"Erina"
+]
+],
+"erskineville|NSW": [
+[
+-33.9036,
+151.1857,
+"Erskineville"
 ]
 ],
 "esperance|WA": [
@@ -1643,6 +2422,20 @@
 -37.7498,
 144.9118,
 "Essendon"
+]
+],
+"ettalong beach|NSW": [
+[
+-33.5144,
+151.3334,
+"Ettalong Beach"
+]
+],
+"eugowra|NSW": [
+[
+-33.4282,
+148.366,
+"Eugowra"
 ]
 ],
 "eumundi|QLD": [
@@ -1692,6 +2485,13 @@
 "Fairfield"
 ]
 ],
+"fairy meadow|NSW": [
+[
+-34.3931,
+150.8945,
+"Fairy Meadow"
+]
+],
 "fawkner|VIC": [
 [
 -37.7056,
@@ -1732,6 +2532,13 @@
 -37.7983,
 144.8974,
 "Footscray"
+]
+],
+"forbes|NSW": [
+[
+-33.38,
+148.0057,
+"Forbes"
 ]
 ],
 "forest hill|VIC": [
@@ -1795,6 +2602,13 @@
 "Garfield"
 ]
 ],
+"gateshead|NSW": [
+[
+-32.9805,
+151.6889,
+"Gateshead"
+]
+],
 "gawler|SA": [
 [
 -34.5978,
@@ -1842,6 +2656,13 @@
 "Geraldton"
 ]
 ],
+"gerringong|NSW": [
+[
+-34.745,
+150.8261,
+"Gerringong"
+]
+],
 "gilgandra|NSW": [
 [
 -31.7098,
@@ -1863,6 +2684,18 @@
 "Gisborne"
 ]
 ],
+"gladesville|NSW": [
+[
+-33.8333,
+151.1333,
+"Gladesville"
+],
+[
+-33.829,
+151.1268,
+"Gladesville"
+]
+],
 "gladstone|QLD": [
 [
 -23.8485,
@@ -1877,11 +2710,39 @@
 "Gladstone"
 ]
 ],
+"glebe|NSW": [
+[
+-33.879,
+151.1878,
+"Glebe"
+]
+],
+"glen innes|NSW": [
+[
+-29.7398,
+151.7328,
+"Glen Innes"
+]
+],
 "glen waverley|VIC": [
 [
 -37.881,
 145.1653,
 "Glen Waverley"
+]
+],
+"glenbrook|NSW": [
+[
+-33.7645,
+150.6233,
+"Glenbrook"
+]
+],
+"glendale|NSW": [
+[
+-32.9281,
+151.6487,
+"Glendale"
 ]
 ],
 "glenelg|SA": [
@@ -1912,6 +2773,13 @@
 "Glenside"
 ]
 ],
+"gloucester|NSW": [
+[
+-32.0138,
+151.9601,
+"Gloucester"
+]
+],
 "goodna|QLD": [
 [
 -27.6121,
@@ -1940,11 +2808,25 @@
 "Gordonvale"
 ]
 ],
+"gordon|NSW": [
+[
+-33.7548,
+151.1515,
+"Gordon"
+]
+],
 "gormanston|TAS": [
 [
 -42.0734,
 145.5989,
 "Gormanston"
+]
+],
+"gosford|NSW": [
+[
+-33.4256,
+151.342,
+"Gosford"
 ]
 ],
 "gosnells|WA": [
@@ -1964,6 +2846,13 @@
 -34.7446,
 149.7183,
 "Goulburn"
+]
+],
+"grafton|NSW": [
+[
+-29.6807,
+152.9359,
+"Grafton"
 ]
 ],
 "grange|QLD": [
@@ -2018,6 +2907,13 @@
 "Greenway"
 ]
 ],
+"griffith|NSW": [
+[
+-34.2834,
+146.0515,
+"Griffith"
+]
+],
 "guildford|NSW": [
 [
 -33.8545,
@@ -2037,6 +2933,27 @@
 "Guildford"
 ]
 ],
+"gulargambone|NSW": [
+[
+-31.3261,
+148.4801,
+"Gulargambone"
+]
+],
+"gundagai|NSW": [
+[
+-35.056,
+148.1037,
+"Gundagai"
+]
+],
+"guyra|NSW": [
+[
+-30.2191,
+151.667,
+"Guyra"
+]
+],
 "gwelup|WA": [
 [
 -31.8706,
@@ -2049,6 +2966,13 @@
 -26.1846,
 152.6665,
 "Gympie"
+]
+],
+"haberfield|NSW": [
+[
+-33.8789,
+151.1395,
+"Haberfield"
 ]
 ],
 "halifax|QLD": [
@@ -2119,6 +3043,13 @@
 "Hawthorn"
 ]
 ],
+"hazelbrook|NSW": [
+[
+-33.7206,
+150.4559,
+"Hazelbrook"
+]
+],
 "healesville|VIC": [
 [
 -37.6562,
@@ -2133,11 +3064,25 @@
 "Hectorville"
 ]
 ],
+"heddon greta|NSW": [
+[
+-32.8054,
+151.513,
+"Heddon Greta"
+]
+],
 "heidelberg|VIC": [
 [
 -37.7531,
 145.0669,
 "Heidelberg"
+]
+],
+"helensburgh|NSW": [
+[
+-34.1904,
+150.9834,
+"Helensburgh"
 ]
 ],
 "henley beach|SA": [
@@ -2332,6 +3277,18 @@
 "Homebush"
 ]
 ],
+"hornsby|NSW": [
+[
+-33.7024,
+151.0993,
+"Hornsby"
+],
+[
+-33.7008,
+151.1006,
+"Hornsby"
+]
+],
 "horsham|VIC": [
 [
 -36.7156,
@@ -2344,11 +3301,37 @@
 "Horsham"
 ]
 ],
+"howlong|NSW": [
+[
+-35.9792,
+146.6326,
+"Howlong"
+]
+],
 "huonville|TAS": [
 [
 -43.0274,
 147.0518,
 "Huonville"
+]
+],
+"hurstville|NSW": [
+[
+-33.9799,
+151.0903,
+"Hurstville"
+],
+[
+-33.9647,
+151.1027,
+"Hurstville"
+]
+],
+"huskisson|NSW": [
+[
+-35.0411,
+150.67,
+"Huskisson"
 ]
 ],
 "ingham|QLD": [
@@ -2380,6 +3363,13 @@
 -31.8927,
 115.7951,
 "Innaloo"
+]
+],
+"inverell|NSW": [
+[
+-29.7742,
+151.112,
+"Inverell"
 ]
 ],
 "inverloch|VIC": [
@@ -2417,6 +3407,13 @@
 "Ivanhoe"
 ]
 ],
+"jamberoo|NSW": [
+[
+-34.6514,
+150.7753,
+"Jamberoo"
+]
+],
 "jandowae|QLD": [
 [
 -26.7722,
@@ -2429,6 +3426,13 @@
 -23.6019,
 146.1266,
 "Jericho"
+]
+],
+"jindabyne|NSW": [
+[
+-36.4233,
+148.6181,
+"Jindabyne"
 ]
 ],
 "joondalup|WA": [
@@ -2455,6 +3459,13 @@
 -30.7461,
 121.4742,
 "Kalgoorlie"
+]
+],
+"kangaroo valley|NSW": [
+[
+-34.7399,
+150.5153,
+"Kangaroo Valley"
 ]
 ],
 "kaniva|VIC": [
@@ -2497,11 +3508,44 @@
 "Katanning"
 ]
 ],
+"katoomba|NSW": [
+[
+-33.7121,
+150.3105,
+"Katoomba"
+]
+],
+"keiraville|NSW": [
+[
+-34.4127,
+150.8719,
+"Keiraville"
+]
+],
+"kembla heights|NSW": [
+[
+-34.4309,
+150.8078,
+"Kembla Heights"
+]
+],
 "kensington park|SA": [
 [
 -34.92,
 138.6544,
 "Kensington Park"
+]
+],
+"kensington|NSW": [
+[
+-33.9202,
+151.2224,
+"Kensington"
+],
+[
+-33.9096,
+151.2226,
+"Kensington"
 ]
 ],
 "kensington|VIC": [
@@ -2546,6 +3590,27 @@
 "Kingaroy"
 ]
 ],
+"kings cross|NSW": [
+[
+-33.875,
+151.2223,
+"Kings Cross"
+]
+],
+"kingscliff|NSW": [
+[
+-28.2616,
+153.5731,
+"Kingscliff"
+]
+],
+"kingsford|NSW": [
+[
+-33.9244,
+151.2293,
+"Kingsford"
+]
+],
 "kingsley|WA": [
 [
 -31.8105,
@@ -2579,6 +3644,18 @@
 "Knoxfield"
 ]
 ],
+"kogarah|NSW": [
+[
+-33.9681,
+151.1356,
+"Kogarah"
+],
+[
+-33.9657,
+151.1353,
+"Kogarah"
+]
+],
 "koorda|WA": [
 [
 -30.8257,
@@ -2593,11 +3670,25 @@
 "Koroit"
 ]
 ],
+"kotara|NSW": [
+[
+-32.9439,
+151.6986,
+"Kotara"
+]
+],
 "kununurra|WA": [
 [
 -15.7739,
 128.7408,
 "Kununurra"
+]
+],
+"kurrajong|NSW": [
+[
+-33.5335,
+150.6829,
+"Kurrajong"
 ]
 ],
 "kwinana beach|WA": [
@@ -2626,6 +3717,13 @@
 "Kyneton"
 ]
 ],
+"kyogle|NSW": [
+[
+-28.625,
+153.005,
+"Kyogle"
+]
+],
 "la trobe university|VIC": [
 [
 -37.7179,
@@ -2645,11 +3743,44 @@
 "Labrador"
 ]
 ],
+"lake conjola|NSW": [
+[
+-35.2692,
+150.4855,
+"Lake Conjola"
+]
+],
+"lake haven|NSW": [
+[
+-33.2453,
+151.5025,
+"Lake Haven"
+]
+],
+"lakemba|NSW": [
+[
+-33.9193,
+151.0758,
+"Lakemba"
+]
+],
 "lambton|NSW": [
 [
 -32.914,
 151.709,
 "Lambton"
+]
+],
+"lane cove|NSW": [
+[
+-33.8157,
+151.1668,
+"Lane Cove"
+],
+[
+-33.8162,
+151.1643,
+"Lane Cove"
 ]
 ],
 "latrobe|TAS": [
@@ -2753,6 +3884,13 @@
 "Laverton North"
 ]
 ],
+"lawson|NSW": [
+[
+-33.7201,
+150.4326,
+"Lawson"
+]
+],
 "leederville|WA": [
 [
 -31.9325,
@@ -2775,11 +3913,32 @@
 "Leederville"
 ]
 ],
+"leeton|NSW": [
+[
+-34.5478,
+146.3992,
+"Leeton"
+]
+],
+"leichhardt|NSW": [
+[
+-33.8834,
+151.1547,
+"Leichhardt"
+]
+],
 "leongatha|VIC": [
 [
 -38.478,
 145.9494,
 "Leongatha"
+]
+],
+"leura|NSW": [
+[
+-33.7124,
+150.3351,
+"Leura"
 ]
 ],
 "lidcombe|NSW": [
@@ -2792,6 +3951,13 @@
 -33.8595,
 151.0497,
 "Lidcombe"
+]
+],
+"lightning ridge|NSW": [
+[
+-29.4264,
+147.9823,
+"Lightning Ridge"
 ]
 ],
 "lilydale|TAS": [
@@ -2808,6 +3974,13 @@
 "Lilydale"
 ]
 ],
+"lindfield|NSW": [
+[
+-33.778,
+151.166,
+"Lindfield"
+]
+],
 "lindisfarne|TAS": [
 [
 -42.8487,
@@ -2815,11 +3988,37 @@
 "Lindisfarne"
 ]
 ],
+"lismore|NSW": [
+[
+-28.8093,
+153.2862,
+"Lismore"
+]
+],
+"lithgow|NSW": [
+[
+-33.4822,
+150.1544,
+"Lithgow"
+]
+],
 "littlehampton|SA": [
 [
 -35.0286,
 138.8538,
 "Littlehampton"
+]
+],
+"liverpool|NSW": [
+[
+-33.9194,
+150.9259,
+"Liverpool"
+],
+[
+-33.9238,
+150.9195,
+"Liverpool"
 ]
 ],
 "lobethal|SA": [
@@ -2834,6 +4033,13 @@
 -34.924,
 138.5318,
 "Lockleys"
+]
+],
+"long jetty|NSW": [
+[
+-33.3591,
+151.4872,
+"Long Jetty"
 ]
 ],
 "longford|TAS": [
@@ -2871,6 +4077,18 @@
 "Lucknow"
 ]
 ],
+"lyndhurst|NSW": [
+[
+-30.3571,
+152.0327,
+"Lyndhurst"
+],
+[
+-33.6757,
+149.0297,
+"Lyndhurst"
+]
+],
 "mackay|QLD": [
 [
 -21.1449,
@@ -2881,6 +4099,13 @@
 -21.1534,
 149.1655,
 "Mackay"
+]
+],
+"maclean|NSW": [
+[
+-29.4566,
+153.2035,
+"Maclean"
 ]
 ],
 "maddington|WA": [
@@ -2909,6 +4134,13 @@
 "Maidstone"
 ]
 ],
+"maitland|NSW": [
+[
+-32.7326,
+151.5525,
+"Maitland"
+]
+],
 "mallacoota|VIC": [
 [
 -37.5547,
@@ -2935,6 +4167,18 @@
 -32.5274,
 115.7294,
 "Mandurah"
+]
+],
+"manly|NSW": [
+[
+-33.798,
+151.2883,
+"Manly"
+],
+[
+-33.7974,
+151.2858,
+"Manly"
 ]
 ],
 "mansfield|VIC": [
@@ -3005,6 +4249,32 @@
 "Maroochydore"
 ]
 ],
+"maroubra|NSW": [
+[
+-33.9438,
+151.2446,
+"Maroubra"
+]
+],
+"marrangaroo|NSW": [
+[
+-33.4456,
+150.1135,
+"Marrangaroo"
+]
+],
+"marrickville|NSW": [
+[
+-33.9074,
+151.1555,
+"Marrickville"
+],
+[
+-33.9104,
+151.1546,
+"Marrickville"
+]
+],
 "maryborough|QLD": [
 [
 -25.5293,
@@ -3026,6 +4296,25 @@
 "Marysville"
 ]
 ],
+"mascot|NSW": [
+[
+-33.926,
+151.1935,
+"Mascot"
+],
+[
+-33.9254,
+151.1903,
+"Mascot"
+]
+],
+"matraville|NSW": [
+[
+-33.9591,
+151.2345,
+"Matraville"
+]
+],
 "mayfield|NSW": [
 [
 -32.898,
@@ -3045,6 +4334,21 @@
 [
 -34.921,
 150.668,
+"Mayfield"
+],
+[
+-33.6525,
+149.7769,
+"Mayfield"
+],
+[
+-35.2197,
+149.7717,
+"Mayfield"
+],
+[
+-34.9206,
+150.6678,
 "Mayfield"
 ]
 ],
@@ -3072,6 +4376,244 @@
 -37.6798,
 144.848,
 "Melbourne Airport"
+]
+],
+"melbourne postcode 3012|VIC": [
+[
+-37.80285,
+144.86437,
+"postcode 3012 area"
+]
+],
+"melbourne postcode 3025|VIC": [
+[
+-37.83477,
+144.84837,
+"postcode 3025 area"
+]
+],
+"melbourne postcode 3032|VIC": [
+[
+-37.77853,
+144.91405,
+"postcode 3032 area"
+]
+],
+"melbourne postcode 3041|VIC": [
+[
+-37.72786,
+144.90278,
+"postcode 3041 area"
+]
+],
+"melbourne postcode 3046|VIC": [
+[
+-37.71007,
+144.92917,
+"postcode 3046 area"
+]
+],
+"melbourne postcode 3052|VIC": [
+[
+-37.7842,
+144.94995,
+"postcode 3052 area"
+]
+],
+"melbourne postcode 3053|VIC": [
+[
+-37.8005,
+144.9664,
+"postcode 3053 area"
+]
+],
+"melbourne postcode 3057|VIC": [
+[
+-37.77197,
+144.9735,
+"postcode 3057 area"
+]
+],
+"melbourne postcode 3058|VIC": [
+[
+-37.73784,
+144.96488,
+"postcode 3058 area"
+]
+],
+"melbourne postcode 3072|VIC": [
+[
+-37.74899,
+145.01531,
+"postcode 3072 area"
+]
+],
+"melbourne postcode 3073|VIC": [
+[
+-37.70776,
+145.01036,
+"postcode 3073 area"
+]
+],
+"melbourne postcode 3095|VIC": [
+[
+-37.70513,
+145.15927,
+"postcode 3095 area"
+]
+],
+"melbourne postcode 3123|VIC": [
+[
+-37.82315,
+145.0501,
+"postcode 3123 area"
+]
+],
+"melbourne postcode 3124|VIC": [
+[
+-37.84155,
+145.0699,
+"postcode 3124 area"
+]
+],
+"melbourne postcode 3127|VIC": [
+[
+-37.82057,
+145.10333,
+"postcode 3127 area"
+]
+],
+"melbourne postcode 3128|VIC": [
+[
+-37.82642,
+145.12276,
+"postcode 3128 area"
+]
+],
+"melbourne postcode 3132|VIC": [
+[
+-37.81723,
+145.1993,
+"postcode 3132 area"
+]
+],
+"melbourne postcode 3134|VIC": [
+[
+-37.78646,
+145.23828,
+"postcode 3134 area"
+]
+],
+"melbourne postcode 3135|VIC": [
+[
+-37.82243,
+145.24843,
+"postcode 3135 area"
+]
+],
+"melbourne postcode 3141|VIC": [
+[
+-37.83857,
+144.99193,
+"postcode 3141 area"
+]
+],
+"melbourne postcode 3142|VIC": [
+[
+-37.84185,
+145.01435,
+"postcode 3142 area"
+]
+],
+"melbourne postcode 3146|VIC": [
+[
+-37.8611,
+145.0638,
+"postcode 3146 area"
+]
+],
+"melbourne postcode 3150|VIC": [
+[
+-37.89307,
+145.17393,
+"postcode 3150 area"
+]
+],
+"melbourne postcode 3151|VIC": [
+[
+-37.8514,
+145.1484,
+"postcode 3151 area"
+]
+],
+"melbourne postcode 3152|VIC": [
+[
+-37.86483,
+145.2242,
+"postcode 3152 area"
+]
+],
+"melbourne postcode 3161|VIC": [
+[
+-37.873,
+145.0249,
+"postcode 3161 area"
+]
+],
+"melbourne postcode 3162|VIC": [
+[
+-37.88903,
+145.02507,
+"postcode 3162 area"
+]
+],
+"melbourne postcode 3163|VIC": [
+[
+-37.89328,
+145.0564,
+"postcode 3163 area"
+]
+],
+"melbourne postcode 3182|VIC": [
+[
+-37.8604,
+144.97497,
+"postcode 3182 area"
+]
+],
+"melbourne postcode 3192|VIC": [
+[
+-37.96785,
+145.05138,
+"postcode 3192 area"
+]
+],
+"melbourne postcode 3195|VIC": [
+[
+-38.00884,
+145.10643,
+"postcode 3195 area"
+]
+],
+"melbourne postcode 3196|VIC": [
+[
+-38.04815,
+145.12335,
+"postcode 3196 area"
+]
+],
+"melbourne postcode 3199|VIC": [
+[
+-38.1494,
+145.13242,
+"postcode 3199 area"
+]
+],
+"melbourne postcode 3206|VIC": [
+[
+-37.8479,
+144.9577,
+"postcode 3206 area"
 ]
 ],
 "melbourne|VIC": [
@@ -3110,6 +4652,13 @@
 "Melville"
 ]
 ],
+"menangle park|NSW": [
+[
+-34.1085,
+150.7554,
+"Menangle Park"
+]
+],
 "menora|WA": [
 [
 -31.9174,
@@ -3136,6 +4685,13 @@
 -32.9424,
 151.7506,
 "Merewether"
+]
+],
+"merimbula|NSW": [
+[
+-36.8905,
+149.909,
+"Merimbula"
 ]
 ],
 "merlynston|VIC": [
@@ -3213,6 +4769,25 @@
 "Miles"
 ]
 ],
+"milton|NSW": [
+[
+-35.3196,
+150.4386,
+"Milton"
+]
+],
+"miranda|NSW": [
+[
+-34.0386,
+151.1001,
+"Miranda"
+],
+[
+-34.0337,
+151.1025,
+"Miranda"
+]
+],
 "mitcham|VIC": [
 [
 -37.8183,
@@ -3239,6 +4814,25 @@
 -26.7925,
 153.1387,
 "Moffat Beach"
+]
+],
+"mogo|NSW": [
+[
+-35.7835,
+150.1425,
+"Mogo"
+],
+[
+-32.2721,
+150.0151,
+"Mogo"
+]
+],
+"molong|NSW": [
+[
+-33.0972,
+148.8654,
+"Molong"
 ]
 ],
 "monash university|VIC": [
@@ -3316,6 +4910,13 @@
 "Moorabbin"
 ]
 ],
+"moore park|NSW": [
+[
+-33.8946,
+151.2244,
+"Moore Park"
+]
+],
 "moranbah|QLD": [
 [
 -22.0024,
@@ -3363,6 +4964,27 @@
 "Mornington"
 ]
 ],
+"morpeth|NSW": [
+[
+-32.7276,
+151.6258,
+"Morpeth"
+]
+],
+"mortdale|NSW": [
+[
+-33.969,
+151.0756,
+"Mortdale"
+]
+],
+"moruya|NSW": [
+[
+-35.9117,
+150.079,
+"Moruya"
+]
+],
 "morven|QLD": [
 [
 -26.4215,
@@ -3389,6 +5011,13 @@
 "Mosman Park"
 ]
 ],
+"mosman|NSW": [
+[
+-33.8273,
+151.2408,
+"Mosman"
+]
+],
 "mossman|QLD": [
 [
 -16.4654,
@@ -3408,6 +5037,13 @@
 -37.147,
 146.4479,
 "Mount Buller"
+]
+],
+"mount druitt|NSW": [
+[
+-33.7671,
+150.8182,
+"Mount Druitt"
 ]
 ],
 "mount gambier|SA": [
@@ -3448,6 +5084,13 @@
 "Mount Morgan"
 ]
 ],
+"mount victoria|NSW": [
+[
+-33.587,
+150.2508,
+"Mount Victoria"
+]
+],
 "mount waverley|VIC": [
 [
 -37.8773,
@@ -3460,6 +5103,13 @@
 -41.4056,
 147.1364,
 "Mowbray"
+]
+],
+"mudgee|NSW": [
+[
+-32.6004,
+149.5835,
+"Mudgee"
 ]
 ],
 "mukinbudin|WA": [
@@ -3490,6 +5140,18 @@
 "Murgon"
 ]
 ],
+"murrah|NSW": [
+[
+-36.543,
+150.0279,
+"Murrah"
+],
+[
+-36.5,
+150.0167,
+"Murrah"
+]
+],
 "murray bridge|SA": [
 [
 -35.1304,
@@ -3507,6 +5169,20 @@
 -37.8952,
 145.0702,
 "Murrumbeena"
+]
+],
+"murwillumbah|NSW": [
+[
+-28.3316,
+153.3823,
+"Murwillumbah"
+]
+],
+"muswellbrook|NSW": [
+[
+-32.2733,
+150.8946,
+"Muswellbrook"
 ]
 ],
 "myrtleford|VIC": [
@@ -3542,11 +5218,46 @@
 "Naracoorte"
 ]
 ],
+"narellan vale|NSW": [
+[
+-34.0531,
+150.7449,
+"Narellan Vale"
+]
+],
+"narellan|NSW": [
+[
+-34.0445,
+150.735,
+"Narellan"
+]
+],
+"narooma|NSW": [
+[
+-36.226,
+150.1247,
+"Narooma"
+]
+],
+"narrabri|NSW": [
+[
+-30.3272,
+149.7784,
+"Narrabri"
+]
+],
 "narrabundah|ACT": [
 [
 -35.3344,
 149.1473,
 "Narrabundah"
+]
+],
+"narrandera|NSW": [
+[
+-34.7408,
+146.5566,
+"Narrandera"
 ]
 ],
 "narre warren|VIC": [
@@ -3594,6 +5305,20 @@
 "Nerang"
 ]
 ],
+"nerrigundah|NSW": [
+[
+-36.1379,
+149.8822,
+"Nerrigundah"
+]
+],
+"neutral bay|NSW": [
+[
+-33.834,
+151.2188,
+"Neutral Bay"
+]
+],
 "new norfolk|TAS": [
 [
 -42.779,
@@ -3615,10 +5340,22 @@
 "Newborough"
 ]
 ],
+"newcastle west|NSW": [
+[
+-32.9269,
+151.7618,
+"Newcastle West"
+]
+],
 "newcastle|NSW": [
 [
 -32.927,
 151.778,
+"Newcastle"
+],
+[
+-32.9274,
+151.7775,
 "Newcastle"
 ]
 ],
@@ -3627,6 +5364,13 @@
 -37.8427,
 144.8778,
 "Newport"
+]
+],
+"newtown|NSW": [
+[
+-33.8981,
+151.1799,
+"Newtown"
 ]
 ],
 "newtown|VIC": [
@@ -3721,11 +5465,47 @@
 "North Perth"
 ]
 ],
+"north ryde|NSW": [
+[
+-33.7968,
+151.1244,
+"North Ryde"
+],
+[
+-33.7948,
+151.1275,
+"North Ryde"
+]
+],
+"north sydney|NSW": [
+[
+-33.839,
+151.2072,
+"North Sydney"
+],
+[
+-33.8374,
+151.2083,
+"North Sydney"
+]
+],
 "northam|WA": [
 [
 -31.6544,
 116.6712,
 "Northam"
+]
+],
+"northbridge|NSW": [
+[
+-33.8131,
+151.2173,
+"Northbridge"
+],
+[
+-33.8102,
+151.216,
+"Northbridge"
 ]
 ],
 "northbridge|WA": [
@@ -3763,6 +5543,11 @@
 [
 -34.883,
 150.605,
+"Nowra"
+],
+[
+-34.8827,
+150.6052,
 "Nowra"
 ]
 ],
@@ -3827,6 +5612,11 @@
 -33.279,
 149.096,
 "Orange"
+],
+[
+-33.2793,
+149.0958,
+"Orange"
 ]
 ],
 "ormond|VIC": [
@@ -3843,6 +5633,13 @@
 "Ouyen"
 ]
 ],
+"paddington|NSW": [
+[
+-33.884,
+151.2281,
+"Paddington"
+]
+],
 "pakenham|VIC": [
 [
 -38.0717,
@@ -3855,6 +5652,20 @@
 -28.1151,
 153.4659,
 "Palm Beach"
+]
+],
+"pambula|NSW": [
+[
+-36.9294,
+149.8759,
+"Pambula"
+]
+],
+"panania|NSW": [
+[
+-33.9552,
+151.0008,
+"Panania"
 ]
 ],
 "pannawonica|WA": [
@@ -3876,6 +5687,20 @@
 -37.9921,
 145.0805,
 "Parkdale"
+]
+],
+"parkes|NSW": [
+[
+-33.1354,
+148.1769,
+"Parkes"
+]
+],
+"parklea|NSW": [
+[
+-33.7277,
+150.9193,
+"Parklea"
 ]
 ],
 "parkville|VIC": [
@@ -3909,6 +5734,16 @@
 [
 -33.815,
 151.007,
+"Parramatta"
+],
+[
+-33.8178,
+151.0035,
+"Parramatta"
+],
+[
+-33.8153,
+151.0068,
 "Parramatta"
 ]
 ],
@@ -3950,6 +5785,13 @@
 -33.75,
 150.7,
 "Penrith"
+]
+],
+"penshurst|NSW": [
+[
+-33.9637,
+151.0858,
+"Penshurst"
 ]
 ],
 "perth|WA": [
@@ -4061,11 +5903,25 @@
 "Peterborough"
 ]
 ],
+"petersham|NSW": [
+[
+-33.8948,
+151.1554,
+"Petersham"
+]
+],
 "phillip|ACT": [
 [
 -35.348,
 149.0913,
 "Phillip"
+]
+],
+"pilliga|NSW": [
+[
+-30.3637,
+148.8834,
+"Pilliga"
 ]
 ],
 "pinewood|VIC": [
@@ -4167,6 +6023,13 @@
 "Port Pirie"
 ]
 ],
+"portland|NSW": [
+[
+-33.3555,
+149.9835,
+"Portland"
+]
+],
 "portland|VIC": [
 [
 -38.3503,
@@ -4202,6 +6065,13 @@
 "Proserpine"
 ]
 ],
+"prospect|NSW": [
+[
+-33.7973,
+150.9136,
+"Prospect"
+]
+],
 "prospect|SA": [
 [
 -34.8832,
@@ -4228,6 +6098,13 @@
 "Punchbowl"
 ]
 ],
+"pyree|NSW": [
+[
+-34.9132,
+150.6855,
+"Pyree"
+]
+],
 "queenstown|TAS": [
 [
 -42.0824,
@@ -4247,6 +6124,20 @@
 -41.3462,
 146.4192,
 "Railton"
+]
+],
+"ramsgate|NSW": [
+[
+-33.9833,
+151.1379,
+"Ramsgate"
+]
+],
+"randwick|NSW": [
+[
+-33.9134,
+151.2432,
+"Randwick"
 ]
 ],
 "ranelagh|TAS": [
@@ -4270,6 +6161,13 @@
 "Redcliffe"
 ]
 ],
+"redfern|NSW": [
+[
+-33.8933,
+151.2063,
+"Redfern"
+]
+],
 "renmark|SA": [
 [
 -34.1741,
@@ -4282,6 +6180,20 @@
 -37.7139,
 145.0102,
 "Reservoir"
+]
+],
+"rhodes|NSW": [
+[
+-33.8288,
+151.086,
+"Rhodes"
+]
+],
+"richmond|NSW": [
+[
+-33.599,
+150.7521,
+"Richmond"
 ]
 ],
 "richmond|TAS": [
@@ -4340,6 +6252,13 @@
 "Robinvale"
 ]
 ],
+"rockdale|NSW": [
+[
+-33.9534,
+151.1388,
+"Rockdale"
+]
+],
 "rockhampton|QLD": [
 [
 -23.3803,
@@ -4373,6 +6292,25 @@
 "Roma"
 ]
 ],
+"rose bay|NSW": [
+[
+-33.8726,
+151.2704,
+"Rose Bay"
+]
+],
+"rosebery|NSW": [
+[
+-33.9167,
+151.2,
+"Rosebery"
+],
+[
+-33.9159,
+151.2054,
+"Rosebery"
+]
+],
 "rosebery|TAS": [
 [
 -41.778,
@@ -4385,6 +6323,13 @@
 -38.3677,
 144.9073,
 "Rosebud"
+]
+],
+"roseville|NSW": [
+[
+-33.7844,
+151.1821,
+"Roseville"
 ]
 ],
 "rosewood|QLD": [
@@ -4408,6 +6353,13 @@
 "Rottnest Island"
 ]
 ],
+"rouse hill|NSW": [
+[
+-33.6832,
+150.9146,
+"Rouse Hill"
+]
+],
 "rowville|VIC": [
 [
 -37.921,
@@ -4422,6 +6374,13 @@
 "Roxby Downs"
 ]
 ],
+"rozelle|NSW": [
+[
+-33.8636,
+151.1706,
+"Rozelle"
+]
+],
 "rushworth|VIC": [
 [
 -36.5888,
@@ -4429,11 +6388,37 @@
 "Rushworth"
 ]
 ],
+"rutherford|NSW": [
+[
+-32.7135,
+151.5234,
+"Rutherford"
+]
+],
 "rutherglen|VIC": [
 [
 -36.055,
 146.4629,
 "Rutherglen"
+]
+],
+"rydalmere|NSW": [
+[
+-33.8119,
+151.0426,
+"Rydalmere"
+]
+],
+"ryde|NSW": [
+[
+-33.8188,
+151.1062,
+"Ryde"
+],
+[
+-33.8134,
+151.1057,
+"Ryde"
 ]
 ],
 "safety bay|WA": [
@@ -4476,6 +6461,13 @@
 -41.5775,
 148.1885,
 "St Marys"
+]
+],
+"saint peters|NSW": [
+[
+-33.9121,
+151.1775,
+"St Peters"
 ]
 ],
 "sale|VIC": [
@@ -4525,6 +6517,20 @@
 "Sandstone"
 ]
 ],
+"sawtell|NSW": [
+[
+-30.3678,
+153.096,
+"Sawtell"
+]
+],
+"scarborough|NSW": [
+[
+-34.2704,
+150.9594,
+"Scarborough"
+]
+],
 "scottsdale|TAS": [
 [
 -41.1605,
@@ -4563,6 +6569,13 @@
 -41.385,
 146.3275,
 "Sheffield"
+]
+],
+"shellharbour|NSW": [
+[
+-34.5783,
+150.8643,
+"Shellharbour"
 ]
 ],
 "shenton park|WA": [
@@ -4647,11 +6660,32 @@
 "South Granville"
 ]
 ],
+"south hurstville|NSW": [
+[
+-33.9774,
+151.1057,
+"South Hurstville"
+]
+],
 "south melbourne|VIC": [
 [
 -37.8333,
 144.9598,
 "South Melbourne"
+]
+],
+"south nowra|NSW": [
+[
+-34.9092,
+150.604,
+"South Nowra"
+]
+],
+"south pambula|NSW": [
+[
+-36.9449,
+149.8577,
+"South Pambula"
 ]
 ],
 "south perth|WA": [
@@ -4680,11 +6714,25 @@
 "Southport"
 ]
 ],
+"speers point|NSW": [
+[
+-32.9639,
+151.6273,
+"Speers Point"
+]
+],
 "springvale|VIC": [
 [
 -37.9474,
 145.1523,
 "Springvale"
+]
+],
+"springwood|NSW": [
+[
+-33.6993,
+150.5687,
+"Springwood"
 ]
 ],
 "stanley|TAS": [
@@ -4694,11 +6742,25 @@
 "Stanley"
 ]
 ],
+"stanmore|NSW": [
+[
+-33.8926,
+151.1667,
+"Stanmore"
+]
+],
 "stanthorpe|QLD": [
 [
 -28.6565,
 151.9346,
 "Stanthorpe"
+]
+],
+"stanwell park|NSW": [
+[
+-34.2282,
+150.9865,
+"Stanwell Park"
 ]
 ],
 "stapylton|QLD": [
@@ -4713,6 +6775,13 @@
 -37.0591,
 142.7766,
 "Stawell"
+]
+],
+"stockton|NSW": [
+[
+-32.9108,
+151.7847,
+"Stockton"
 ]
 ],
 "strahan|TAS": [
@@ -4803,6 +6872,27 @@
 "Surrey Hills"
 ]
 ],
+"surry hills|NSW": [
+[
+-33.8849,
+151.212,
+"Surry Hills"
+]
+],
+"sussex inlet|NSW": [
+[
+-35.1599,
+150.5877,
+"Sussex Inlet"
+]
+],
+"sutherland|NSW": [
+[
+-34.031,
+151.0553,
+"Sutherland"
+]
+],
 "swan hill|VIC": [
 [
 -35.3418,
@@ -4829,6 +6919,293 @@
 -42.1284,
 148.0706,
 "Swansea"
+]
+],
+"sydenham|NSW": [
+[
+-33.9167,
+151.1682,
+"Sydenham"
+]
+],
+"sydney postcode 2007|NSW": [
+[
+-33.8789,
+151.19745,
+"postcode 2007 area"
+]
+],
+"sydney postcode 2008|NSW": [
+[
+-33.88857,
+151.19653,
+"postcode 2008 area"
+]
+],
+"sydney postcode 2010|NSW": [
+[
+-33.88137,
+151.21563,
+"postcode 2010 area"
+]
+],
+"sydney postcode 2011|NSW": [
+[
+-33.87278,
+151.22407,
+"postcode 2011 area"
+]
+],
+"sydney postcode 2020|NSW": [
+[
+-33.9258,
+151.19243,
+"postcode 2020 area"
+]
+],
+"sydney postcode 2021|NSW": [
+[
+-33.89047,
+151.2275,
+"postcode 2021 area"
+]
+],
+"sydney postcode 2026|NSW": [
+[
+-33.89172,
+151.27168,
+"postcode 2026 area"
+]
+],
+"sydney postcode 2030|NSW": [
+[
+-33.85723,
+151.28035,
+"postcode 2030 area"
+]
+],
+"sydney postcode 2031|NSW": [
+[
+-33.913,
+151.25338,
+"postcode 2031 area"
+]
+],
+"sydney postcode 2035|NSW": [
+[
+-33.94433,
+151.23183,
+"postcode 2035 area"
+]
+],
+"sydney postcode 2040|NSW": [
+[
+-33.87825,
+151.15835,
+"postcode 2040 area"
+]
+],
+"sydney postcode 2042|NSW": [
+[
+-33.8989,
+151.1754,
+"postcode 2042 area"
+]
+],
+"sydney postcode 2046|NSW": [
+[
+-33.85914,
+151.1324,
+"postcode 2046 area"
+]
+],
+"sydney postcode 2060|NSW": [
+[
+-33.84126,
+151.20453,
+"postcode 2060 area"
+]
+],
+"sydney postcode 2077|NSW": [
+[
+-33.69053,
+151.10348,
+"postcode 2077 area"
+]
+],
+"sydney postcode 2086|NSW": [
+[
+-33.74805,
+151.2256,
+"postcode 2086 area"
+]
+],
+"sydney postcode 2095|NSW": [
+[
+-33.7977,
+151.28705,
+"postcode 2095 area"
+]
+],
+"sydney postcode 2101|NSW": [
+[
+-33.70066,
+151.28408,
+"postcode 2101 area"
+]
+],
+"sydney postcode 2111|NSW": [
+[
+-33.83646,
+151.13234,
+"postcode 2111 area"
+]
+],
+"sydney postcode 2112|NSW": [
+[
+-33.81157,
+151.1031,
+"postcode 2112 area"
+]
+],
+"sydney postcode 2113|NSW": [
+[
+-33.79506,
+151.12698,
+"postcode 2113 area"
+]
+],
+"sydney postcode 2120|NSW": [
+[
+-33.7258,
+151.0736,
+"postcode 2120 area"
+]
+],
+"sydney postcode 2134|NSW": [
+[
+-33.8802,
+151.1017,
+"postcode 2134 area"
+]
+],
+"sydney postcode 2141|NSW": [
+[
+-33.86747,
+151.04588,
+"postcode 2141 area"
+]
+],
+"sydney postcode 2144|NSW": [
+[
+-33.852,
+151.03165,
+"postcode 2144 area"
+]
+],
+"sydney postcode 2146|NSW": [
+[
+-33.78823,
+150.95927,
+"postcode 2146 area"
+]
+],
+"sydney postcode 2148|NSW": [
+[
+-33.77471,
+150.89696,
+"postcode 2148 area"
+]
+],
+"sydney postcode 2150|NSW": [
+[
+-33.81923,
+151.0077,
+"postcode 2150 area"
+]
+],
+"sydney postcode 2166|NSW": [
+[
+-33.89116,
+150.93548,
+"postcode 2166 area"
+]
+],
+"sydney postcode 2176|NSW": [
+[
+-33.87256,
+150.89063,
+"postcode 2176 area"
+]
+],
+"sydney postcode 2193|NSW": [
+[
+-33.90723,
+151.1216,
+"postcode 2193 area"
+]
+],
+"sydney postcode 2195|NSW": [
+[
+-33.92167,
+151.0717,
+"postcode 2195 area"
+]
+],
+"sydney postcode 2196|NSW": [
+[
+-33.93065,
+151.0645,
+"postcode 2196 area"
+]
+],
+"sydney postcode 2200|NSW": [
+[
+-33.91974,
+151.0259,
+"postcode 2200 area"
+]
+],
+"sydney postcode 2206|NSW": [
+[
+-33.9246,
+151.11483,
+"postcode 2206 area"
+]
+],
+"sydney postcode 2210|NSW": [
+[
+-33.96654,
+151.05234,
+"postcode 2210 area"
+]
+],
+"sydney postcode 2211|NSW": [
+[
+-33.9606,
+151.03325,
+"postcode 2211 area"
+]
+],
+"sydney postcode 2213|NSW": [
+[
+-33.96203,
+150.99773,
+"postcode 2213 area"
+]
+],
+"sydney postcode 2216|NSW": [
+[
+-33.95375,
+151.14927,
+"postcode 2216 area"
+]
+],
+"sydney postcode 2220|NSW": [
+[
+-33.97403,
+151.0954,
+"postcode 2220 area"
 ]
 ],
 "sydney|NSW": [
@@ -5591,6 +7968,18 @@
 -33.8678,
 151.2073,
 "Sydney"
+],
+[
+-33.8703,
+151.2073,
+"Sydney"
+]
+],
+"sylvania|NSW": [
+[
+-34.0137,
+151.1016,
+"Sylvania"
 ]
 ],
 "syndal|VIC": [
@@ -5600,6 +7989,20 @@
 "Syndal"
 ]
 ],
+"tamworth|NSW": [
+[
+-31.0946,
+150.9323,
+"Tamworth"
+]
+],
+"tanja|NSW": [
+[
+-36.6271,
+149.9722,
+"Tanja"
+]
+],
 "tanunda|SA": [
 [
 -34.5196,
@@ -5607,11 +8010,25 @@
 "Tanunda"
 ]
 ],
+"taree|NSW": [
+[
+-31.9016,
+152.4574,
+"Taree"
+]
+],
 "taringa|QLD": [
 [
 -27.4938,
 152.9823,
 "Taringa"
+]
+],
+"tathra|NSW": [
+[
+-36.7274,
+149.9776,
+"Tathra"
 ]
 ],
 "tatura|VIC": [
@@ -5656,11 +8073,25 @@
 "Tewantin"
 ]
 ],
+"the entrance|NSW": [
+[
+-33.3451,
+151.4972,
+"The Entrance"
+]
+],
 "thebarton|SA": [
 [
 -34.9162,
 138.572,
 "Thebarton"
+]
+],
+"thirroul|NSW": [
+[
+-34.3162,
+150.9189,
+"Thirroul"
 ]
 ],
 "thomastown|VIC": [
@@ -5677,6 +8108,13 @@
 "Thornbury"
 ]
 ],
+"thurgoona|NSW": [
+[
+-36.0467,
+146.9925,
+"Thurgoona"
+]
+],
 "thursday island|QLD": [
 [
 -10.5809,
@@ -5684,11 +8122,25 @@
 "Thursday Island"
 ]
 ],
+"tibooburra|NSW": [
+[
+-29.4193,
+141.9994,
+"Tibooburra"
+]
+],
 "tidal river|VIC": [
 [
 -39.0317,
 146.3219,
 "Tidal River"
+]
+],
+"tinonee|NSW": [
+[
+-31.9396,
+152.4106,
+"Tinonee"
 ]
 ],
 "toombul|QLD": [
@@ -5733,6 +8185,13 @@
 "Torrensville"
 ]
 ],
+"towamba|NSW": [
+[
+-37.0958,
+149.7081,
+"Towamba"
+]
+],
 "townsville|QLD": [
 [
 -19.2664,
@@ -5745,6 +8204,13 @@
 -38.1937,
 146.5322,
 "Traralgon"
+]
+],
+"tuggerah|NSW": [
+[
+-33.3094,
+151.419,
+"Tuggerah"
 ]
 ],
 "tullah|TAS": [
@@ -5761,6 +8227,20 @@
 "Tullamarine"
 ]
 ],
+"tuncurry|NSW": [
+[
+-32.1716,
+152.4938,
+"Tuncurry"
+]
+],
+"tweed heads west|NSW": [
+[
+-28.1904,
+153.5101,
+"Tweed Heads West"
+]
+],
 "tweed heads|NSW": [
 [
 -28.176,
@@ -5773,6 +8253,13 @@
 -35.2738,
 143.5143,
 "Tyntynder South"
+]
+],
+"ulladulla|NSW": [
+[
+-35.3568,
+150.4677,
+"Ulladulla"
 ]
 ],
 "ulverstone|TAS": [
@@ -5855,6 +8342,11 @@
 -35.111,
 147.363,
 "Wagga Wagga"
+],
+[
+-35.1113,
+147.3632,
+"Wagga Wagga"
 ]
 ],
 "wagin|WA": [
@@ -5862,6 +8354,13 @@
 -33.3097,
 117.3426,
 "Wagin"
+]
+],
+"walgett|NSW": [
+[
+-30.0185,
+148.1128,
+"Walgett"
 ]
 ],
 "walkerville|VIC": [
@@ -5876,6 +8375,13 @@
 -28.9162,
 151.9304,
 "Wallangarra"
+]
+],
+"wallsend|NSW": [
+[
+-32.9033,
+151.6723,
+"Wallsend"
 ]
 ],
 "wallumbilla|QLD": [
@@ -5939,11 +8445,30 @@
 "Warrane"
 ]
 ],
+"warrawong|NSW": [
+[
+-34.4856,
+150.8826,
+"Warrawong"
+]
+],
 "warriewood|NSW": [
 [
 -33.686,
 151.293,
 "Warriewood"
+],
+[
+-33.6863,
+151.2932,
+"Warriewood"
+]
+],
+"warringah mall|NSW": [
+[
+-33.7603,
+151.2577,
+"Warringah Mall"
 ]
 ],
 "warrnambool|VIC": [
@@ -6014,6 +8539,13 @@
 "Wendouree"
 ]
 ],
+"wentworthville|NSW": [
+[
+-33.8087,
+150.9709,
+"Wentworthville"
+]
+],
 "werribee|VIC": [
 [
 -37.9007,
@@ -6026,6 +8558,13 @@
 -34.9405,
 138.512,
 "West Beach"
+]
+],
+"west kempsey|NSW": [
+[
+-31.0667,
+152.8272,
+"West Kempsey"
 ]
 ],
 "west lakes|SA": [
@@ -6054,6 +8593,13 @@
 "West Melbourne"
 ]
 ],
+"west pennant hills|NSW": [
+[
+-33.7469,
+151.0363,
+"West Pennant Hills"
+]
+],
 "west wyalong|NSW": [
 [
 -33.9181,
@@ -6066,6 +8612,18 @@
 -41.5304,
 146.8364,
 "Westbury"
+]
+],
+"wetherill park|NSW": [
+[
+-33.8428,
+150.9006,
+"Wetherill Park"
+],
+[
+-33.8488,
+150.9022,
+"Wetherill Park"
 ]
 ],
 "whyalla norrie|SA": [
@@ -6108,6 +8666,13 @@
 "Williamstown"
 ]
 ],
+"willoughby|NSW": [
+[
+-33.8067,
+151.1995,
+"Willoughby"
+]
+],
 "willunga|SA": [
 [
 -35.2713,
@@ -6127,6 +8692,13 @@
 -38.2431,
 143.9868,
 "Winchelsea"
+]
+],
+"windsor|NSW": [
+[
+-33.6096,
+150.8181,
+"Windsor"
 ]
 ],
 "windsor|QLD": [
@@ -6169,6 +8741,25 @@
 "Wodonga"
 ]
 ],
+"wollongong|NSW": [
+[
+-34.4244,
+150.8933,
+"Wollongong"
+],
+[
+-34.424,
+150.8934,
+"Wollongong"
+]
+],
+"wolumla|NSW": [
+[
+-36.8237,
+149.8104,
+"Wolumla"
+]
+],
 "wondai|QLD": [
 [
 -26.3173,
@@ -6204,11 +8795,37 @@
 "Woodville"
 ]
 ],
+"woollahra|NSW": [
+[
+-33.8878,
+151.2368,
+"Woollahra"
+],
+[
+-33.8867,
+151.2423,
+"Woollahra"
+]
+],
 "woolloongabba|QLD": [
 [
 -27.4932,
 153.0369,
 "Woolloongabba"
+]
+],
+"woonona|NSW": [
+[
+-34.3468,
+150.9075,
+"Woonona"
+]
+],
+"world square|NSW": [
+[
+-33.8702,
+151.2022,
+"World Square"
 ]
 ],
 "woy woy|NSW": [
@@ -6218,11 +8835,25 @@
 "Woy Woy"
 ]
 ],
+"wyndham|NSW": [
+[
+-36.9279,
+149.6432,
+"Wyndham"
+]
+],
 "wynyard|TAS": [
 [
 -40.9911,
 145.7239,
 "Wynyard"
+]
+],
+"wyong|NSW": [
+[
+-33.2803,
+151.432,
+"Wyong"
 ]
 ],
 "yallourn north|VIC": [
@@ -6237,6 +8868,13 @@
 -38.1728,
 146.317,
 "Yallourn"
+]
+],
+"yamba|NSW": [
+[
+-29.4336,
+153.3417,
+"Yamba"
 ]
 ],
 "yarra junction|VIC": [
@@ -6258,6 +8896,13 @@
 -36.0152,
 146.0179,
 "Yarrawonga"
+]
+],
+"yass|NSW": [
+[
+-34.8408,
+148.9141,
+"Yass"
 ]
 ],
 "young|NSW": [
