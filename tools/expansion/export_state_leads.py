@@ -106,7 +106,7 @@ for r in M:
         "region": r["region"] or "", "postcode": r["postcode"],
         "level": r["proposed_level"], "levelReason": r.get("level_reason", ""), "review": r["review"],
         "summary": summary(r),
-        "noApprox": STATE == "NSW",                # NSW brief: no approximate coordinates; map pins only where validated
+        "noApprox": False,                         # approximate town-centre markers (Matt, 28 Nov 2026: NSW too)
     })
 out.sort(key=lambda l: l["id"])
 # leads that existed in the previous export but are now merged: redirect their pages to where the venue now lives
@@ -144,11 +144,22 @@ L = json.load(open("assets/data/au-localities.json", encoding="utf-8"))
 want = {norm(l["locality"]) for l in out if l["locality"]}
 add = 0
 GF = f"research/{STATE.lower()}/geonames-{STATE.lower()}.json"
-for pc, place, lat, lon in (json.load(open(GF, encoding="utf-8"))["rows"] if os.path.exists(GF) and STATE != "NSW" else []):
+for pc, place, lat, lon in (json.load(open(GF, encoding="utf-8"))["rows"] if os.path.exists(GF) else []):
     k = norm(place)
     if k in want:
         key = k + "|" + STATE
         if key not in L or not any(x[2] == place and abs(x[0] - lat) < 1e-4 for x in L[key]):
             L.setdefault(key, []).append([lat, lon, place]); add += 1
+# leads known only by postcode ("Sydney (postcode 2010)"): approximate marker at the centre of that postcode's localities
+rows = json.load(open(GF, encoding="utf-8"))["rows"] if os.path.exists(GF) else []
+for l in out:
+    m_ = re.match(r"(.+) \(postcode (\d{4})\)$", l["locality"] or "")
+    if not m_:
+        continue
+    pts = [(lat, lon) for pc, place, lat, lon in rows if pc == m_.group(2)]
+    if pts:
+        key = norm(l["locality"]) + "|" + STATE
+        L[key] = [[round(sum(p[0] for p in pts) / len(pts), 5), round(sum(p[1] for p in pts) / len(pts), 5), f"postcode {m_.group(2)} area"]]
+        add += 1
 json.dump(dict(sorted(L.items())), open("assets/data/au-localities.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 print(f"{len(out)} {STATE} research leads written to {OUT}; {add} locality points added")
