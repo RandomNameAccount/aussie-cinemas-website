@@ -12,7 +12,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); os.chdir(ROOT)
 STATE = os.environ.get("FCA_STATE", "VIC").upper()
 M = json.load(open(f"research/{STATE.lower()}/{STATE.lower()}-master.json", encoding="utf-8"))["records"]
-HDB = {"VIC": "Victorian Heritage Database", "NSW": "NSW State Heritage Inventory"}[STATE]
+HDB = {"VIC": "Victorian Heritage Database", "NSW": "NSW State Heritage Inventory", "QLD": "Queensland Heritage Register"}[STATE]
 OUT = {"VIC": "assets/data/leads-vic.json"}.get(STATE, f"assets/data/leads-{STATE.lower()}-expansion.json")
 MONTHS = "January February March April May June July August September October November December".split()
 
@@ -27,7 +27,7 @@ def basis(r):
     srcs = [s["source"] for s in r["sources"]]
     n = len(set(srcs))
     if r["evidence"] == "heritage register names the place":
-        return "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet."
+        return f"A heritage listing ({HDB}) names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet."
     if n >= 2:
         return f"Recorded independently by {' and '.join(sorted(set(srcs)))}, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked."
     if "CAARP" in srcs:
@@ -56,9 +56,26 @@ def summary(r):
         out_.append(f"Also known as {', '.join(r['aliases'][:3])}{' and others' if len(r['aliases']) > 3 else ''}.")
     return " ".join(out_)
 
+# earlier leads of this state with no sources at all ("reconstructed from earlier research notes"): a sourced expansion
+# record of the same venue replaces them, and the old lead page redirects to the new one
+SHELL_F = f"assets/data/leads-{STATE.lower()}.json" if STATE != "VIC" else ""
+SHELLS = {l["id"]: l for l in (json.load(open(SHELL_F, encoding="utf-8")) if SHELL_F and os.path.exists(SHELL_F) else [])
+          if not l.get("sources") and not l.get("facts")}
+SUPERSEDE = {}
+_red0 = json.load(open("assets/data/lead-redirects.json", encoding="utf-8")) if os.path.exists("assets/data/lead-redirects.json") else {}
+SHELL_TARGETS = {v[:-5] for k, v in _red0.items() if k.startswith(f"{STATE.lower()}-r2-")}   # records that already replaced an earlier lead
 out = []
 for r in M:
-    if r.get("existing_match") == "same venue":
+    old = (r.get("existing_record") or "")[5:] if (r.get("existing_record") or "").startswith("lead:") else ""
+    one_of_several = old in SHELLS and re.search(r"\b(first|second|third|replacement|original|outdoor|indoor|later|earlier|new|old)\b", SHELLS[old]["name"], re.I)
+    if r.get("existing_match") == "same venue" and old in SHELLS and (one_of_several or r["fca_id"].lower() in SHELL_TARGETS):
+        r["existing_match"] = "possible, check"      # the earlier lead names one of several buildings: an editor decides which
+    if r.get("existing_match") == "same venue" and old in SHELLS and old not in SUPERSEDE:
+        SUPERSEDE[old] = r["fca_id"].lower()
+        on = SHELLS[old]["name"]
+        if on and on.lower() not in {x.lower() for x in [r["name"]] + r["aliases"]}:
+            r["aliases"] = r["aliases"] + [on]
+    elif r.get("existing_match") == "same venue":
         continue                                   # already on the site as a record, archive listing or research lead
     facts = []
     if r["first_listed"]:
@@ -77,12 +94,14 @@ for r in M:
         facts.append(["Operators", ", ".join(r["operators"]) + " (Cinema Treasures)"])
     for h in r["heritage"]:
         ref = h.get("vhr") or h.get("ho") or ""
-        facts.append(["Heritage listing", f"{h['listing']}{' ' + ref if ref else ''} ({HDB})"])
+        facts.append(["Heritage listing", f"{h['listing']}{' ' + ref if ref else ''}" + ("" if h["listing"] == HDB else f" ({HDB})")])
     if r["other_addresses"]:
         facts.append(["Other addresses recorded", "; ".join(r["other_addresses"][:4])])
     conflicts = []
     if r.get("existing_match") == "possible, check":
-        conflicts.append(f"May be the same venue as, or closely linked to, the website record '{r['existing_record']}'; an editor needs to check.")
+        er = r["existing_record"]
+        er_txt = f"the earlier research lead '{SHELLS[er[5:]]['name']}'" if er.startswith("lead:") and er[5:] in SHELLS else f"the website entry '{er}'"
+        conflicts.append(f"May be the same venue as, or closely linked to, {er_txt}; an editor needs to check.")
     if len(r["other_addresses"]) >= 1:
         conflicts.append("The sources give more than one address.")
     sources = []
@@ -90,6 +109,7 @@ for r in M:
         lab = {"CAARP": f"CAARP venue {s['id']} (CC BY-NC-SA 3.0)", "Cinema Treasures": f"Cinema Treasures theatre {s['id']}",
                "Victorian Heritage Database": f"Victorian Heritage Database place {s['id']}",
                "NSW State Heritage Inventory": f"NSW State Heritage Inventory, {('State Heritage Register item ' + s['id'][4:]) if s['id'].startswith('SHR-') else 'local heritage listing'} (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+               "Queensland Heritage Register": f"Queensland Heritage Register, place {s['id'][4:]} (CC BY 4.0, © State of Queensland)",
                "NSW discovery batch 01": f"NSW discovery batch 01, {s['id']} (catalogue reference)"}[s["source"]]
         sources.append({"label": lab, "url": s["url"]})
     for ref in r.get("caarp_refs", [])[:4]:
@@ -131,6 +151,12 @@ for o in prev:
             red[o["id"]] = t
         else:
             print("WARNING: no redirect target for", o["id"], o["name"])
+for o, n_ in SUPERSEDE.items():
+    red[o] = f"{n_}.html"
+if SUPERSEDE:
+    keep = [l for l in json.load(open(SHELL_F, encoding="utf-8")) if l["id"] not in SUPERSEDE]
+    json.dump(keep, open(SHELL_F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(SUPERSEDE)} unsourced earlier leads replaced by sourced ones (old pages redirect)")
 json.dump(dict(sorted(red.items())), open(RP, "w", encoding="utf-8"), indent=1)
 json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 

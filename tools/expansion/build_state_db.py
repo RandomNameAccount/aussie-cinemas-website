@@ -19,8 +19,10 @@ from collections import Counter, defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 STATE = os.environ.get("FCA_STATE", "VIC").upper()
 R = os.path.join(ROOT, "research", STATE.lower())
-PC_OK = {"VIC": lambda p: p[:1] in "38", "NSW": lambda p: p[:1] == "2" and not (2600 <= int(p) <= 2620 or 2900 <= int(p) <= 2920)}[STATE]
-STATE_WORD = {"VIC": "victoria", "NSW": "new south wales"}[STATE]
+PC_OK = {"VIC": lambda p: p[:1] in "38", "NSW": lambda p: p[:1] == "2" and not (2600 <= int(p) <= 2620 or 2900 <= int(p) <= 2920),
+         "QLD": lambda p: p[:1] in "49"}[STATE]
+STATE_WORD = {"VIC": "victoria", "NSW": "new south wales", "QLD": "queensland"}[STATE]
+REG = {"NSW": "shr-", "QLD": "qhr-"}.get(STATE, "shr-")        # id prefix of existing records named after a state heritage register number
 os.chdir(ROOT)
 
 def norm(s):
@@ -61,6 +63,17 @@ def pc_region(pc, locality=""):
         p = int(pc)
     except (TypeError, ValueError):
         return ""
+    if STATE == "QLD":                            # Queensland regions, assigned by postcode
+        for a, b, r in [(4000, 4001, "Brisbane CBD"), (4114, 4114, "Logan"), (4117, 4133, "Logan"), (4205, 4208, "Logan"), (4280, 4285, "Logan and Scenic Rim"),
+                        (4002, 4199, "Brisbane"), (4209, 4230, "Gold Coast"), (4270, 4275, "Logan and Scenic Rim"), (4300, 4306, "Ipswich"),
+                        (4307, 4349, "Lockyer and Somerset"), (4350, 4419, "Toowoomba and Darling Downs"), (4420, 4499, "South West Queensland"),
+                        (4500, 4521, "Moreton Bay"), (4570, 4570, "Gympie and Wide Bay"), (4580, 4581, "Gympie and Wide Bay"), (4550, 4575, "Sunshine Coast"),
+                        (4600, 4699, "Wide Bay Burnett"), (4700, 4719, "Central Queensland"), (4720, 4739, "Central West Queensland"),
+                        (4740, 4805, "Mackay and Whitsunday"), (4806, 4819, "Townsville and North Queensland"), (4820, 4820, "Townsville and North Queensland"),
+                        (4821, 4830, "North West Queensland"), (4849, 4859, "Townsville and North Queensland"), (4860, 4899, "Far North Queensland")]:
+            if a <= p <= b:
+                return r
+        return "Regional Queensland" if 4000 <= p <= 4999 else ""
     if STATE == "NSW":                            # regions named in the NSW expansion brief, assigned by postcode
         for a, b, r in [(2000, 2001, "Sydney CBD"), (2002, 2009, "Inner West"), (2010, 2011, "Eastern Suburbs"), (2012, 2020, "Inner West"),
                         (2021, 2036, "Eastern Suburbs"), (2037, 2051, "Inner West"), (2052, 2052, "Eastern Suburbs"), (2055, 2083, "North Shore"),
@@ -106,13 +119,14 @@ for i, t in enumerate(CT):                       # the first 142 rows came from 
         t["status"] = "Open" if i < 142 else ""
 VHD = json.load(open(os.path.join(R, "vhd.json"), encoding="utf-8"))["places"] if os.path.exists(os.path.join(R, "vhd.json")) else []
 NSHI = json.load(open(os.path.join(R, "nshi.json"), encoding="utf-8"))["items"] if os.path.exists(os.path.join(R, "nshi.json")) else []
-HERITAGE_DB = {"VIC": "Victorian Heritage Database", "NSW": "NSW State Heritage Inventory"}[STATE]
+HERITAGE_DB = {"VIC": "Victorian Heritage Database", "NSW": "NSW State Heritage Inventory", "QLD": "Queensland Heritage Register"}[STATE]
+QHR = json.load(open(os.path.join(R, "qhr-cinemas.json"), encoding="utf-8"))["items"] if os.path.exists(os.path.join(R, "qhr-cinemas.json")) else []
 GEO, PC2 = defaultdict(list), defaultdict(list)          # GeoNames VIC postal localities (CC BY 4.0)
 GF = os.path.join(R, f"geonames-{STATE.lower()}.json")
 for pc, place, lat, lon in (json.load(open(GF, encoding="utf-8"))["rows"] if os.path.exists(GF) else []):
     GEO[norm(place)].append([lat, lon, place, pc]); PC2[pc].append(place)
-CBD = {"VIC": {"3000", "3001", "3002", "3003", "3004", "3005", "3006", "3008"}, "NSW": {"2000", "2001"}}[STATE]
-CAPITAL = {"VIC": "melbourne", "NSW": "sydney"}[STATE]
+CBD = {"VIC": {"3000", "3001", "3002", "3003", "3004", "3005", "3006", "3008"}, "NSW": {"2000", "2001"}, "QLD": {"4000", "4001"}}[STATE]
+CAPITAL = {"VIC": "melbourne", "NSW": "sydney", "QLD": "brisbane"}[STATE]
 METRO_CT = lambda city, pc: norm(city) == CAPITAL and pc and pc not in CBD
 # NSW discovery batch 01 (76 candidates; 73 already published as leads, 3 identified as existing records)
 B01 = []
@@ -132,8 +146,9 @@ for f in glob.glob("assets/data/leads-*.json"):
         if l["state"] == STATE:
             SITES.append({"id": "lead:" + l["id"], "name": l["name"], "aliases": l.get("aliases", []), "suburb": l["locality"], "address": l.get("address", "")})
 
+CAARP_PC_FIX = {"1461": "6000"}     # Cinema City, 580 Hay Street, Perth WA: CAARP files it under 3000 (checked by hand, 29 Nov 2026)
 def is_vic_caarp(v, det):
-    pc = (re.match(r"\d{4}", v.get("pc") or "") or [""])[0]
+    pc = CAARP_PC_FIX.get(v["id"]) or (re.match(r"\d{4}", v.get("pc") or "") or [""])[0]
     if pc:
         return PC_OK(pc)
     return bool(det and any(norm(x) == STATE_WORD for x in det.get("addr", [])))
@@ -176,9 +191,9 @@ for v in caarp_list:
 
 for t in CT:
     city = (t.get("city") or "").replace(", Australia", "").strip()
-    pcm = re.search(r"\b(?:VIC|NSW|ACT) (\d{4})\b", t.get("addr") or "")
+    pcm = re.search(r"\b(?:VIC|NSW|ACT|QLD) (\d{4})\b", t.get("addr") or "")
     parts = [x.strip() for x in (t.get("addr") or "").split(",") if x.strip()]
-    if parts and re.match(r"(?:VIC|NSW|ACT) \d{4}", parts[-1]):
+    if parts and re.match(r"(?:VIC|NSW|ACT|QLD) \d{4}", parts[-1]):
         parts = parts[:-1]
     if len(parts) >= 2 and norm(parts[-1]) == norm(city):
         parts = parts[:-1]
@@ -262,6 +277,13 @@ for i, h in enumerate(NSHI):
                   "listing": "State Heritage Register" if shr else "Local heritage listing",
                   "vhr": h.get("ref") if shr else "", "ho": "", "cinema_word": True,
                   "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"})
+
+# Queensland Heritage Register places whose register history records cinema use (curated in qhr-cinemas.json)
+for h in QHR:
+    cands.append({"src": "vhd", "sid": f"SHR-{h['ref']}", "name": h["name"], "aliases": h["aliases"] + [h["register_name"]],
+                  "locality": h["suburb"], "address": h["address"], "postcode": "", "listing": "Queensland Heritage Register",
+                  "vhr": h["ref"], "ho": "", "cinema_word": True, "cinema_use": h["cinema_use"],
+                  "url": f"https://apps.des.qld.gov.au/heritage-register/detail/?id={h['ref']}"})
 
 # ---------- matching ----------
 def same_place(a, b):
@@ -482,7 +504,7 @@ for g in groups.values():
     status, status_src = "closed", "No source states the current status"
     if ct and ct.get("ct_status") == "Open":
         status, status_src = "operating", "Cinema Treasures lists it as open"
-    elif any(v.get("listing") in ("Victorian Heritage Register", "Victorian Heritage Inventory", "State Heritage Register", "Local heritage listing") or v.get("ho") for v in vh):
+    elif any(v.get("listing") in ("Victorian Heritage Register", "Victorian Heritage Inventory", "State Heritage Register", "Local heritage listing", "Queensland Heritage Register") or v.get("ho") for v in vh):
         status, status_src = "repurposed", f"The building is heritage-listed ({HERITAGE_DB}); current use not checked"
     elif ct and ct.get("ct_status") == "Closed":
         status, status_src = "closed", "Cinema Treasures lists it as closed (it does not say whether the building survives)"
@@ -536,13 +558,13 @@ for g in groups.values():
     b01_own = {"lead:" + c["sid"].lower() for c in g if c["src"] == "b01"}
     own = next((s for s in SITES if s["id"] in b01_own), None)
     shr_ids0 = {c["sid"][4:].lstrip("0") for c in g if c["src"] == "vhd" and c["sid"].startswith("SHR-")}
-    by_shr = next((s for s in SITES if s["id"].startswith("shr-") and s["id"][4:].lstrip("0") in shr_ids0), None)
+    by_shr = next((s for s in SITES if s["id"].startswith(REG) and s["id"][4:].lstrip("0") in shr_ids0), None)
     for s in ([by_shr] if by_shr else [own] if own else SITES):
         sk = street_key(s.get("address") or "")
         same_numbered = sk[0] and sk[1] and any(street_key(a) == sk for a in addrs)
         st0 = core_tokens(s["name"], s["suburb"]) | {t for a in s.get("aliases", []) for t in core_tokens(a, s["suburb"])}
         shr_ids = {c["sid"].lower() for c in g if c["src"] == "vhd" and c["sid"].startswith("SHR-")}
-        if s["id"].lower().replace("shr-", "shr-") in shr_ids or (s["id"].startswith("shr-") and "shr-" + s["id"][4:].zfill(5) in shr_ids):
+        if s["id"].lower().replace(REG, "shr-") in shr_ids or (s["id"].startswith(REG) and "shr-" + s["id"][4:].zfill(5) in shr_ids):
             hit = s; break                         # same State Heritage Register number
         if same_numbered and (st0 & {t for n in names for t in core_tokens(n, loc)} or not st0):
             hit = s; break                         # same numbered street address (suburb names can differ: Granville / South Granville)

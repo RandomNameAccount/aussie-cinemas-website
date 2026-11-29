@@ -147,6 +147,10 @@
     when.addEventListener("input", updateWhen);
     function updateKind() { matBox.hidden = form.elements.kind.value !== "material"; }
     $$("input[name=kind]", form).forEach(function (r) { r.addEventListener("change", updateKind); });
+    var qs = new URLSearchParams(window.location.search);
+    if (qs.get("kind") && form.elements.kind) { $$("input[name=kind]", form).forEach(function (r) { r.checked = r.value === qs.get("kind"); }); updateKind(); }
+    if (qs.get("place")) { $("#s-place").value = qs.get("place").slice(0, 200); }
+    if (qs.get("place") && qs.get("kind") === "identify") { var st = $("#s-story"); if (st && !st.value) st.placeholder = "Which suburb was it in, and how do you know?"; }
     var cinemaParam = new URLSearchParams(window.location.search).get("cinema") || ((window.location.hash || "").match(/^#cinema-(.+)$/) || [])[1];
     if (cinemaParam) { var sel = $("#s-cinema"); if (sel && sel.querySelector('option[value="' + cinemaParam.replace(/[^a-z0-9-]/g, "") + '"]')) sel.value = cinemaParam; }
     function setError(el, msg) {

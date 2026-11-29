@@ -66,16 +66,16 @@ def gmaps_url(*parts):
 def gmaps_btn(*parts):
     return f'<a class="btn btn-secondary" href="{E(gmaps_url(*parts))}" target="_blank" rel="noopener">Find on Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>'
 
-def _icon(name):
-    body = re.search(r"<svg[^>]*>(.*)</svg>", open(f"assets/icons/equip-{name}.svg", encoding="utf-8").read(), re.S).group(1)
-    return ('<svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" '
-            'aria-hidden="true" focusable="false">' + body + "</svg>")
-ICONS = {"drive-in": _icon("driveins"), "open-air": _icon("driveins"), "hall": _icon("seating"), "": _icon("sites")}
+ICON_FILE = {"drive-in": "driveins", "open-air": "driveins", "hall": "seating", "": "sites"}
 def placeholder(l):
-    """Outline icon for leads without a photograph (no photographs are attached to research leads)."""
-    kind = l.get("type") if l.get("type") in ICONS else ""
+    """Art Deco gold icon for leads without a photograph (no photographs are attached to research leads)."""
+    kind = l.get("type") if l.get("type") in ICON_FILE else ""
     label = {"drive-in": "drive-in", "open-air": "open-air cinema", "hall": "hall"}.get(kind, "cinema")
-    return f'<figure class="lead-ph" aria-label="No photograph yet: placeholder icon for a {label}">{ICONS[kind]}<figcaption>No photograph yet</figcaption></figure>'
+    f = ICON_FILE[kind]
+    return (f'<figure class="lead-ph" aria-label="No photograph yet: placeholder icon for a {label}">'
+            f'<picture><source srcset="../assets/img/icons/gold-{f}.webp" type="image/webp">'
+            f'<img src="../assets/img/icons/gold-{f}.png" width="256" height="256" alt="" decoding="async"></picture>'
+            f'<figcaption>No photograph yet</figcaption></figure>')
 STATUS_TEXT = {"operating": "Operating cinema", "repurposed": "Building survives, other use", "demolished": "Demolished", "closed": "Closed or not stated"}
 def status_of(l):
     return l.get("status") if l.get("status") in STATUS_TEXT else "closed"
@@ -117,11 +117,21 @@ for l_ in LEADS:
     SAME[(norm(l_["locality"]), l_["state"])].append((l_["name"], f"{l_['id']}.html", "research lead"))
 def related_html(l):
     others = [x for x in SAME[(norm(l["locality"]), l["state"])] if not x[1].endswith(f"{l['id']}.html")]
-    if not others or not l["locality"] or l["locality"].startswith(("Melbourne (postcode", "Sydney (postcode")):
+    if not others or not l["locality"] or "(postcode" in l["locality"]:
         return ""
     lis = "".join(f'<li><a href="{E(u)}">{E(n)}</a> <span class="muted">({k})</span></li>' for n, u, k in sorted(others)[:12])
     more = f'<p><a href="../explore.html?q={quote(l["locality"])}&amp;state={l["state"].lower()}">All {len(others) + 1} in {E(l["locality"])}</a></p>' if len(others) > 12 else ""
     return f'<h2 id="related-title">Other cinemas in {E(l["locality"])}</h2><ul>{lis}</ul>{more}'
+
+def suburb_ask(l):
+    """Leads filed only under a postcode: ask the public which suburb the cinema was in."""
+    m = re.match(r".+ \(postcode (\d{4})\)$", l.get("locality") or "")
+    if not m:
+        return ""
+    place = f'{l["name"]}{", " + l["address"] if l.get("address") else ""} (postcode {m.group(1)})'
+    href = f'../share.html?kind=identify&amp;place={quote(place)}&amp;lead={quote(l["id"])}'
+    return (f'<p><strong>Which suburb was it in?</strong> Our sources only give its postcode, {m.group(1)}. '
+            f'If you know the suburb, <a href="{href}">tell us through Share your story</a>.</p>')
 
 os.makedirs("leads", exist_ok=True)
 
@@ -173,6 +183,7 @@ for l in LEADS:
     <h2 id="how-title" class="visually-hidden">How sure we are</h2>
     <div class="notice n-info"><p><strong>This is a research lead, not a confirmed record.</strong> {E(l["basis"])}</p>
     <p>Nothing on this page has been checked against its sources by Film Cinemas Australia yet. Names, dates and places may be wrong, and this lead may turn out to be the same cinema as another lead or record.</p>
+    {suburb_ask(l)}
     <p><strong>Location:</strong> {("approximate only. The map marker sits at the centre of " + E(APPROX[l["id"]]["place"]) + "; no coordinates for the cinema itself have been checked.") if l["id"] in APPROX else "not mapped. No coordinates have been checked for this lead."}</p></div>
   </section>
   <article class="site-rec rec-article" aria-labelledby="rec-title" data-lead-id="{E(l["id"])}">

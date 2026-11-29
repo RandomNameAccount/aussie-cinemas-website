@@ -1707,12 +1707,26 @@
   "basis": "Reconstructed from earlier research passes; the original evidence has not been re-checked. Treat every detail as a lead only."
  },
  {
-  "aliases": [],
-  "address": "",
+  "aliases": [
+   "Hoyts 1-4"
+  ],
+  "address": "580 Hay Street",
   "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
+  "facts": [
+   [
+    "Screens",
+    "4 (CAARP)"
+   ]
+  ],
+  "notes": [
+   "CAARP gives this venue the postcode 3000 (Melbourne); the street address is in Perth, Western Australia."
+  ],
+  "sources": [
+   {
+    "label": "CAARP venue 1461 (CC BY-NC-SA 3.0)",
+    "url": "https://caarp.com.au/venue/view/1461"
+   }
+  ],
   "conflicts": [],
   "related": [],
   "nationalId": "",
