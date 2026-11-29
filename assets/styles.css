@@ -1594,3 +1594,9 @@ picture { display: contents; }
   border-radius: 3px; background: #F3E6C4; color: #5B4410; margin-right: .4rem; }
 :root[data-theme="dark"] .tag-prov { background: #4a3a12; color: #f3e6c4; }
 .prov-note { font-size: .95rem; }
+
+/* Projection equipment: full-width Art Deco banner under the page title */
+.eq-head .wrap { display: block; }
+.eq-banner { margin: 0; background: #051624; }
+.eq-banner img { display: block; width: 100%; height: auto; max-height: 340px; object-fit: cover; object-position: center 40%; }
+.eq-banner figcaption { max-width: var(--max, 1180px); margin: 0 auto; padding: .4rem 1.25rem; font-size: .8rem; color: #e8d9b5; }
