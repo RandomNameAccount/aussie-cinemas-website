@@ -66,16 +66,16 @@ def gmaps_url(*parts):
 def gmaps_btn(*parts):
     return f'<a class="btn btn-secondary" href="{E(gmaps_url(*parts))}" target="_blank" rel="noopener">Find on Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>'
 
-def _icon(name):
-    body = re.search(r"<svg[^>]*>(.*)</svg>", open(f"assets/icons/equip-{name}.svg", encoding="utf-8").read(), re.S).group(1)
-    return ('<svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" '
-            'aria-hidden="true" focusable="false">' + body + "</svg>")
-ICONS = {"drive-in": _icon("driveins"), "open-air": _icon("driveins"), "hall": _icon("seating"), "": _icon("sites")}
+ICON_FILE = {"drive-in": "driveins", "open-air": "driveins", "hall": "seating", "": "sites"}
 def placeholder(l):
-    """Outline icon for leads without a photograph (no photographs are attached to research leads)."""
-    kind = l.get("type") if l.get("type") in ICONS else ""
+    """Art Deco gold icon for leads without a photograph (no photographs are attached to research leads)."""
+    kind = l.get("type") if l.get("type") in ICON_FILE else ""
     label = {"drive-in": "drive-in", "open-air": "open-air cinema", "hall": "hall"}.get(kind, "cinema")
-    return f'<figure class="lead-ph" aria-label="No photograph yet: placeholder icon for a {label}">{ICONS[kind]}<figcaption>No photograph yet</figcaption></figure>'
+    f = ICON_FILE[kind]
+    return (f'<figure class="lead-ph" aria-label="No photograph yet: placeholder icon for a {label}">'
+            f'<picture><source srcset="../assets/img/icons/gold-{f}.webp" type="image/webp">'
+            f'<img src="../assets/img/icons/gold-{f}.png" width="256" height="256" alt="" decoding="async"></picture>'
+            f'<figcaption>No photograph yet</figcaption></figure>')
 STATUS_TEXT = {"operating": "Operating cinema", "repurposed": "Building survives, other use", "demolished": "Demolished", "closed": "Closed or not stated"}
 def status_of(l):
     return l.get("status") if l.get("status") in STATUS_TEXT else "closed"

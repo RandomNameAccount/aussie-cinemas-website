@@ -325,6 +325,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
 .cat { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 1.1rem; display: grid; gap: 0.4rem; align-content: start; }
 .cat svg { width: 52px; height: 52px; color: var(--accent); }
+.cat .cat-ico { width: 72px; height: 72px; display: block; border-radius: 6px; box-shadow: 0 0 0 1px var(--gold, #c9a227) inset; }
 .cat .count { font-size: var(--step--1); color: var(--muted); }
 .eras { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 0; border: 1px solid var(--rule); border-radius: var(--radius); overflow: hidden; }
 .eras li { padding: 1.1rem; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); background: var(--surface); display: grid; gap: 0.35rem; align-content: start; }
@@ -1584,8 +1585,11 @@ picture { display: contents; }
 .lead-ph { margin: 0; width: 7.5rem; aspect-ratio: 1; display: grid; place-items: center; align-content: center; gap: .35rem;
   border: 1px solid var(--line, #d9cfbf); border-radius: 6px; background: var(--paper, #fff); color: var(--navy, #0B1E2D); }
 .lead-ph svg { width: 3.4rem; height: 3.4rem; }
+.lead-ph picture, .lead-ph img { display: block; width: 100%; height: auto; }
+.lead-ph:has(img) { aspect-ratio: auto; padding: 0; overflow: hidden; background: #101b28; border-color: #b8963e; gap: 0; align-content: stretch; }
+.lead-ph:has(img) figcaption { background: #0B1E2D; color: #f3e7cf; width: 100%; text-align: center; padding: .25rem 0; letter-spacing: .02em; }
 .lead-ph figcaption { font-size: .75rem; color: var(--muted, #5a6470); }
-@media (max-width: 40rem) { .record-head .wrap.lead-head { grid-template-columns: 1fr; } .lead-ph { width: 5.5rem; } .lead-ph svg { width: 2.6rem; height: 2.6rem; } }
+@media (max-width: 40rem) { .record-head .wrap.lead-head { grid-template-columns: 1fr; } .lead-ph { width: 5.5rem; } .lead-ph:has(img) figcaption { font-size: .65rem; } .lead-ph svg { width: 2.6rem; height: 2.6rem; } }
 .tag-prov { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: .1rem .45rem;
   border-radius: 3px; background: #F3E6C4; color: #5B4410; margin-right: .4rem; }
 :root[data-theme="dark"] .tag-prov { background: #4a3a12; color: #f3e6c4; }
