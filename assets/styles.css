@@ -1594,3 +1594,7 @@ picture { display: contents; }
   border-radius: 3px; background: #F3E6C4; color: #5B4410; margin-right: .4rem; }
 :root[data-theme="dark"] .tag-prov { background: #4a3a12; color: #f3e6c4; }
 .prov-note { font-size: .95rem; }
+
+/* Mobile: stop Explore cards overflowing the screen (long evidence labels) */
+.gx-item { min-width: 0; overflow-wrap: anywhere; }
+.gx-badges .badge { white-space: normal; }
