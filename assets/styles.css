@@ -1598,3 +1598,19 @@ picture { display: contents; }
 /* Mobile: stop Explore cards overflowing the screen (long evidence labels) */
 .gx-item { min-width: 0; overflow-wrap: anywhere; }
 .gx-badges .badge { white-space: normal; }
+
+/* Mobile fixes, Dec 2026 audit */
+.gx-more { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .75rem 1rem; margin: 1.5rem 0 0; text-align: center; }
+.gx-more[hidden] { display: none; }
+.rm-toggle summary { cursor: pointer; font-weight: 700; min-height: 32px; display: flex; align-items: center; gap: .35rem; }
+.rm-toggle:not([open]) { padding-block: .2rem; }
+@media (max-width: 560px) {
+  .site-header.is-compact .wrap { padding-block: .25rem; }
+  .site-header.is-compact .brand-logo { height: 52px; }
+}
+@media (max-width: 359px) {
+  .site-header.is-compact .brand-logo { height: 44px; }
+}
+@media (max-width: 40rem) {
+  .lead-ph { display: none; }
+}
