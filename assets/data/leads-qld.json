@@ -2614,25 +2614,6 @@
  {
   "aliases": [],
   "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "",
-  "candidateIds": [
-   "QLD-R2-V-0224"
-  ],
-  "id": "qld-r2-v-0224",
-  "state": "QLD",
-  "name": "Gladstone Cinemas",
-  "locality": "Gladstone",
-  "basis": "Reconstructed from earlier research notes; no source has yet been checked. Treat the name and place as a lead only."
- },
- {
-  "aliases": [],
-  "address": "",
   "type": "drive-in",
   "facts": [],
   "notes": [],

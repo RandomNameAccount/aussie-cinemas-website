@@ -13985,19 +13985,31 @@
   "aliases": [],
   "address": "Main Street and Warrick Lane",
   "type": "",
-  "facts": [],
-  "notes": [],
+  "facts": [
+   [
+    "Other addresses recorded",
+    "Main Street and Warwick Lane"
+   ]
+  ],
+  "notes": [
+   "Merged with duplicate research lead fca-nsw-0369 (same cinema, recorded twice in the source extracts)."
+  ],
   "sources": [
    {
     "label": "Cinema Treasures theatre 44495",
     "url": "https://cinematreasures.org/theaters/44495"
+   },
+   {
+    "label": "Cinema Treasures theatre 62252",
+    "url": "https://cinematreasures.org/theaters/62252"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0368",
   "candidateIds": [
-   "Cinema Treasures:44495"
+   "Cinema Treasures:44495",
+   "Cinema Treasures:62252"
   ],
   "id": "fca-nsw-0368",
   "state": "NSW",
@@ -14013,40 +14025,6 @@
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
   "summary": "Warrick Theatre was a cinema at Main Street and Warrick Lane, Sydney (postcode 2148).",
-  "noApprox": false
- },
- {
-  "aliases": [],
-  "address": "Main Street and Warwick Lane",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 62252",
-    "url": "https://cinematreasures.org/theaters/62252"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-0369",
-  "candidateIds": [
-   "Cinema Treasures:62252"
-  ],
-  "id": "fca-nsw-0369",
-  "state": "NSW",
-  "name": "Warrick Theatre",
-  "locality": "Sydney (postcode 2148)",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Western Sydney",
-  "postcode": "2148",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Warrick Theatre was a cinema at Main Street and Warwick Lane, Sydney (postcode 2148).",
   "noApprox": false
  },
  {
@@ -15915,11 +15893,17 @@
     "Hoyts Theatres, Western Suburbs Cinemas Ltd. (Cinema Treasures)"
    ]
   ],
-  "notes": [],
+  "notes": [
+   "Merged with duplicate research lead fca-nsw-d01-009 (same cinema, recorded twice in the source extracts)."
+  ],
   "sources": [
    {
     "label": "Cinema Treasures theatre 22277",
     "url": "https://cinematreasures.org/theaters/22277"
+   },
+   {
+    "label": "State Library of NSW catalogue, PXA 764/1-312c, items 29 (catalogue entry; photographs not inspected)",
+    "url": "https://archival.sl.nsw.gov.au/Details/archive/110095265"
    }
   ],
   "conflicts": [
@@ -15928,7 +15912,8 @@
   "related": [],
   "nationalId": "FCA-NSW-0417",
   "candidateIds": [
-   "Cinema Treasures:22277"
+   "Cinema Treasures:22277",
+   "FCA-NSW-D01-009"
   ],
   "id": "fca-nsw-0417",
   "state": "NSW",
@@ -23307,20 +23292,35 @@
    [
     "Operators",
     "Snider and Dean Theatres Pty. Ltd. (Cinema Treasures)"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing (NSW State Heritage Inventory)"
+   ],
+   [
+    "Other addresses recorded",
+    "311-313 Summer Street"
    ]
   ],
-  "notes": [],
+  "notes": [
+   "Merged with duplicate research lead fca-nsw-0737 (same cinema, recorded twice in the source extracts)."
+  ],
   "sources": [
    {
     "label": "Cinema Treasures theatre 63579",
     "url": "https://cinematreasures.org/theaters/63579"
+   },
+   {
+    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
+    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-NSW-0593",
   "candidateIds": [
-   "Cinema Treasures:63579"
+   "Cinema Treasures:63579",
+   "NSW State Heritage Inventory:SHI-120"
   ],
   "id": "fca-nsw-0593",
   "state": "NSW",
@@ -26981,11 +26981,17 @@
   "address": "189 Newell Highway",
   "type": "",
   "facts": [],
-  "notes": [],
+  "notes": [
+   "Merged with duplicate research lead fca-nsw-d01-070 (same cinema, recorded twice in the source extracts)."
+  ],
   "sources": [
    {
     "label": "Cinema Treasures theatre 66740",
     "url": "https://cinematreasures.org/theaters/66740"
+   },
+   {
+    "label": "Cinema Treasures list of demolished New South Wales cinemas (volunteer-edited)",
+    "url": "https://cinematreasures.org/theaters/australia/new-south-wales?order=desc&sort=name&status=demolished"
    }
   ],
   "conflicts": [
@@ -26994,7 +27000,8 @@
   "related": [],
   "nationalId": "FCA-NSW-0687",
   "candidateIds": [
-   "Cinema Treasures:66740"
+   "Cinema Treasures:66740",
+   "FCA-NSW-D01-070"
   ],
   "id": "fca-nsw-0687",
   "state": "NSW",
@@ -28651,45 +28658,6 @@
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Enmore Theatre was a cinema at 118 - 132 Enmore Road, Newtown.",
-  "noApprox": false
- },
- {
-  "aliases": [],
-  "address": "311-313 Summer Street",
-  "type": "",
-  "facts": [
-   [
-    "Heritage listing",
-    "Local heritage listing (NSW State Heritage Inventory)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "NSW State Heritage Inventory, local heritage listing (search by name; CC BY 4.0, © State Government of NSW and Heritage NSW)",
-    "url": "https://www.hms.heritage.nsw.gov.au/App/Item/SearchHeritageItems"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-0737",
-  "candidateIds": [
-   "NSW State Heritage Inventory:SHI-120"
-  ],
-  "id": "fca-nsw-0737",
-  "state": "NSW",
-  "name": "Strand Theatre",
-  "locality": "Orange",
-  "basis": "A Victorian heritage listing names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
-  "published": "27 November 2026",
-  "status": "repurposed",
-  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (NSW State Heritage Inventory); current use not checked; not verified)",
-  "region": "Regional and rural NSW",
-  "postcode": "2800",
-  "level": "B",
-  "levelReason": "street address documented by a heritage listing or by two independent sources",
-  "review": "awaiting editorial review",
-  "summary": "Strand Theatre was a cinema at 311-313 Summer Street, Orange.",
   "noApprox": false
  },
  {

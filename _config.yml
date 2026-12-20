@@ -1,0 +1,9 @@
+# GitHub Pages (Jekyll) settings.
+# Folders and files below stay in the repository but are NOT published to the live site.
+# research/  raw source extracts and staging databases (published only after Tony approves)
+# tools/     build scripts;  supabase/  database setup;  README.md  developer notes
+exclude:
+  - research/
+  - tools/
+  - supabase/
+  - README.md

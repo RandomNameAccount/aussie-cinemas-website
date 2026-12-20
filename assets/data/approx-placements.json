@@ -1949,12 +1949,6 @@
 "lon": 150.897,
 "place": "postcode 2148 area, NSW"
 },
-"fca-nsw-0369": {
-"kind": "lead",
-"lat": -33.7747,
-"lon": 150.897,
-"place": "postcode 2148 area, NSW"
-},
 "fca-nsw-0370": {
 "kind": "lead",
 "lat": -33.8789,
@@ -3965,12 +3959,6 @@
 "lon": 151.1799,
 "place": "Newtown, NSW"
 },
-"fca-nsw-0737": {
-"kind": "lead",
-"lat": -33.2792,
-"lon": 149.0959,
-"place": "Orange, NSW"
-},
 "fca-nsw-0738": {
 "kind": "lead",
 "lat": -30.3678,
@@ -4050,12 +4038,6 @@
 "place": "Broadmeadow, NSW"
 },
 "fca-nsw-d01-008": {
-"kind": "lead",
-"lat": -33.8802,
-"lon": 151.1017,
-"place": "Burwood, NSW"
-},
-"fca-nsw-d01-009": {
 "kind": "lead",
 "lat": -33.8802,
 "lon": 151.1017,
@@ -4384,12 +4366,6 @@
 "lat": -28.8414,
 "lon": 153.4429,
 "place": "Alstonville, NSW"
-},
-"fca-nsw-d01-070": {
-"kind": "lead",
-"lat": -33.9181,
-"lon": 147.197,
-"place": "West Wyalong, NSW"
 },
 "fca-nsw-d01-071": {
 "kind": "lead",
@@ -5771,12 +5747,6 @@
 "lon": 150.7376,
 "place": "Yeppoon, QLD"
 },
-"fca-qld-0267": {
-"kind": "lead",
-"lat": -23.8485,
-"lon": 151.2577,
-"place": "Gladstone, QLD"
-},
 "fca-qld-0268": {
 "kind": "lead",
 "lat": -23.8485,
@@ -5800,12 +5770,6 @@
 "lat": -37.7838,
 "lon": 144.9836,
 "place": "Fitzroy North, VIC"
-},
-"fca-vic-0018": {
-"kind": "lead",
-"lat": -37.7498,
-"lon": 144.9118,
-"place": "Essendon, VIC"
 },
 "fca-vic-0019": {
 "kind": "lead",
@@ -6515,12 +6479,6 @@
 "lon": 145.6467,
 "place": "Cobram, VIC"
 },
-"fca-vic-0151": {
-"kind": "lead",
-"lat": -37.7447,
-"lon": 144.9643,
-"place": "Coburg, VIC"
-},
 "fca-vic-0152": {
 "kind": "lead",
 "lat": -37.7447,
@@ -7020,12 +6978,6 @@
 "place": "postcode 3146 area, VIC"
 },
 "fca-vic-0241": {
-"kind": "lead",
-"lat": -38.0918,
-"lon": 145.6777,
-"place": "Garfield, VIC"
-},
-"fca-vic-0243": {
 "kind": "lead",
 "lat": -38.0918,
 "lon": 145.6777,
@@ -7661,12 +7613,6 @@
 "lon": 144.9235,
 "place": "Glenroy, VIC"
 },
-"fca-vic-0384": {
-"kind": "lead",
-"lat": -37.8333,
-"lon": 144.9598,
-"place": "South Melbourne, VIC"
-},
 "fca-vic-0386": {
 "kind": "lead",
 "lat": -37.8232,
@@ -7847,12 +7793,6 @@
 "lon": 145.1593,
 "place": "postcode 3095 area, VIC"
 },
-"fca-vic-0456": {
-"kind": "lead",
-"lat": -37.8232,
-"lon": 144.967,
-"place": "Melbourne, VIC"
-},
 "fca-vic-0457": {
 "kind": "lead",
 "lat": -37.8232,
@@ -7960,12 +7900,6 @@
 "lat": -37.8232,
 "lon": 144.967,
 "place": "Melbourne, VIC"
-},
-"fca-vic-0503": {
-"kind": "lead",
-"lat": -37.9067,
-"lon": 145.3302,
-"place": "Upwey, VIC"
 },
 "fca-vic-0504": {
 "kind": "lead",
@@ -9911,12 +9845,6 @@
 "lon": 145.5197,
 "place": "Healesville, VIC"
 },
-"fca-vic-0875": {
-"kind": "lead",
-"lat": -37.8232,
-"lon": 144.967,
-"place": "Melbourne, VIC"
-},
 "fca-vic-0876": {
 "kind": "lead",
 "lat": -37.8232,
@@ -9976,12 +9904,6 @@
 "lat": -37.7238,
 "lon": 144.8824,
 "place": "Airport West, VIC"
-},
-"fca-vic-0887": {
-"kind": "lead",
-"lat": -37.8812,
-"lon": 145.1001,
-"place": "Chadstone, VIC"
 },
 "fca-vic-0888": {
 "kind": "lead",
@@ -10986,12 +10908,6 @@
 "place": "Gladstone, QLD"
 },
 "qld-r2-v-0222": {
-"kind": "lead",
-"lat": -23.8485,
-"lon": 151.2577,
-"place": "Gladstone, QLD"
-},
-"qld-r2-v-0224": {
 "kind": "lead",
 "lat": -23.8485,
 "lon": 151.2577,

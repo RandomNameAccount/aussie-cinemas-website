@@ -207,31 +207,6 @@
   "notes": [],
   "sources": [
    {
-    "label": "State Library of NSW catalogue, PXA 764/1-312c, items 29 (catalogue entry; photographs not inspected)",
-    "url": "https://archival.sl.nsw.gov.au/Details/archive/110095265"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-D01-009",
-  "candidateIds": [
-   "FCA-NSW-D01-009"
-  ],
-  "id": "fca-nsw-d01-009",
-  "state": "NSW",
-  "name": "Palatial Cinema",
-  "locality": "Burwood",
-  "basis": "Named in a State Library of NSW photograph collection catalogue; the photographs themselves have not been inspected. Names, dates and place are not yet checked.",
-  "published": "27 November 2026"
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
     "label": "State Library of NSW catalogue, PXA 764/1-312c, items 30–31 (catalogue entry; photographs not inspected)",
     "url": "https://archival.sl.nsw.gov.au/Details/archive/110095265"
    }
@@ -1650,31 +1625,6 @@
   "state": "NSW",
   "name": "Victory Drive-in",
   "locality": "Alstonville",
-  "basis": "Listed in a volunteer-edited directory of demolished NSW cinemas; needs a primary source for this specific venue.",
-  "published": "27 November 2026"
- },
- {
-  "aliases": [],
-  "address": "",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures list of demolished New South Wales cinemas (volunteer-edited)",
-    "url": "https://cinematreasures.org/theaters/australia/new-south-wales?order=desc&sort=name&status=demolished"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-NSW-D01-070",
-  "candidateIds": [
-   "FCA-NSW-D01-070"
-  ],
-  "id": "fca-nsw-d01-070",
-  "state": "NSW",
-  "name": "Tivoli Theatre",
-  "locality": "West Wyalong",
   "basis": "Listed in a volunteer-edited directory of demolished NSW cinemas; needs a primary source for this specific venue.",
   "published": "27 November 2026"
  },

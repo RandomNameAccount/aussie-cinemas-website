@@ -9343,46 +9343,10 @@
     "4"
    ]
   ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 63681",
-    "url": "https://cinematreasures.org/theaters/63681"
-   }
+  "notes": [
+   "Merged with duplicate research lead qld-r2-v-0224 (same cinema, recorded twice in the source extracts).",
+   "Merged with duplicate research lead fca-qld-0267 (same cinema, recorded twice in the source extracts)."
   ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-QLD-0267",
-  "candidateIds": [
-   "Cinema Treasures:63681"
-  ],
-  "id": "fca-qld-0267",
-  "state": "QLD",
-  "name": "Gladstone Cinemas",
-  "locality": "Gladstone",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "29 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Wide Bay Burnett",
-  "postcode": "4680",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Gladstone Cinemas was a cinema at Hixson Street, Gladstone.",
-  "noApprox": false
- },
- {
-  "aliases": [],
-  "address": "Hixson Street",
-  "type": "",
-  "facts": [
-   [
-    "Screens",
-    "4"
-   ]
-  ],
-  "notes": [],
   "sources": [
    {
     "label": "Cinema Treasures theatre 63681",
@@ -9393,7 +9357,8 @@
   "related": [],
   "nationalId": "FCA-QLD-0268",
   "candidateIds": [
-   "Cinema Treasures:63681"
+   "Cinema Treasures:63681",
+   "QLD-R2-V-0224"
   ],
   "id": "fca-qld-0268",
   "state": "QLD",
