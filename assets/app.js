@@ -192,11 +192,19 @@
       ev.preventDefault();
       clearErrors(); done.hidden = true;
       var story = $("#s-story");
-      if (story.value.trim().length < 10) setError(story, "Please write at least a sentence about your memory or material.");
+      if (story.value.trim().length < 20) setError(story, "Please write at least a sentence or two (20 characters or more) about your memory or material.");
       if (!$("#s-cinema").value && !$("#s-place").value.trim()) setError($("#s-place"), "Please choose a cinema or tell us its name and town. A rough description is fine.");
       if (!updateWhen().ok) setError(when, "Please check the date: " + out.textContent);
       if (errList.children.length) { errBox.hidden = false; errBox.focus(); return; }
       var cin = $("#s-cinema"), place = cin.value ? cin.options[cin.selectedIndex].text : $("#s-place").value.trim();
+      // When the member database is connected, assets/stories.js sends the story and cancels this event.
+      var r0 = form.elements.rights, c0 = form.elements.credit;
+      var ev2 = new CustomEvent("fca:share", { cancelable: true, detail: {
+        kind: form.elements.kind.value, cinemaId: cin.value || null, cinemaName: cin.value ? place : null,
+        place: $("#s-place").value.trim().slice(0, 200) || null, when: when.value.trim().slice(0, 60) || null, story: story.value.trim(),
+        materials: $$("input[name=material]:checked", form).map(function (i) { return i.value; }),
+        rights: r0 ? r0.value || "na" : "na", credit: c0 ? c0.value || "name" : "name" } });
+      if (!form.dispatchEvent(ev2)) return;
       $("[data-done-text]").textContent = "You would be sharing a " + { memory: "memory", identify: "request to identify a cinema", material: "offer of material" }[form.elements.kind.value] +
         " about " + place + ". " + out.textContent + " This demonstration did not send or save anything.";
       done.hidden = false; done.focus();

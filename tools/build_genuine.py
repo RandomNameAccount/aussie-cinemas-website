@@ -338,6 +338,7 @@ runpy.run_path(os.path.join(ROOT, "tools", "build_leads.py"), run_name="__main__
 runpy.run_path(os.path.join(ROOT, "tools", "build_archive.py"), run_name="__main__")
 runpy.run_path(os.path.join(ROOT, "tools", "build_chains.py"), run_name="__main__")
 
+runpy.run_path(os.path.join(ROOT, "tools", "build_stories.py"), run_name="__main__")
 runpy.run_path(os.path.join(ROOT, "tools", "build_sitemap.py"), run_name="__main__")
 
 # ---------------------------------------------------------------- Cache-busting stamp (always last)
