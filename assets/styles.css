@@ -1614,3 +1614,10 @@ picture { display: contents; }
 @media (max-width: 40rem) {
   .lead-ph { display: none; }
 }
+
+/* Member memories on record pages (tools/build_stories.py) */
+.site-memories { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: 1.25rem; }
+.site-memories blockquote { margin: 0; padding: .25rem 0 .25rem 1.1rem; border-left: 3px solid var(--color-brass, #b8963e); font-style: italic; }
+.site-memories blockquote p { margin: 0 0 .6rem; }
+.site-memories blockquote p:last-child { margin-bottom: 0; }
+.site-memories .cite-meta { margin: .4rem 0 0 1.1rem; }

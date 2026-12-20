@@ -31,7 +31,7 @@ Once that's done, the old github.io address redirects to filmcinemas.au automati
 1. Go to **supabase.com → Start your project**, sign up with Tony's email (free plan).
 2. **New project:** name `film-cinemas-australia`, region **Sydney (ap-southeast-2)**. Generate a database password and save it in a password manager. Nobody else needs it, including Claude.
 3. Wait for the project to finish setting up (a couple of minutes).
-4. **SQL Editor → New query.** Paste the whole of [`supabase/forum_schema.sql`](forum_schema.sql) and select **Run**. You should see "Success. No rows returned". It is safe to run again.
+4. **SQL Editor → New query.** Paste the whole of [`supabase/forum_schema.sql`](forum_schema.sql) and select **Run**. You should see "Success. No rows returned". Then do the same, one at a time and in this order, with [`supabase/cinema_updates_schema.sql`](cinema_updates_schema.sql) (member suggestions) and [`supabase/cinema_stories_schema.sql`](cinema_stories_schema.sql) (member stories). Each is safe to run again.
 5. **Authentication → URL Configuration:**
    - **Site URL:** `https://filmcinemas.au`
    - **Redirect URLs → Add URL:** `https://filmcinemas.au/**`, `https://www.filmcinemas.au/**` and `https://randomnameaccount.github.io/aussie-cinemas-website/**` (keep the last one until the domain is live).
@@ -69,6 +69,30 @@ To add Steve, or any moderator, after they've signed in and made a profile:
 
 ---
 
+## E. Reviewing member suggestions and stories
+
+Who can do what:
+
+| Role | Can |
+| --- | --- |
+| **Member** | Send suggested updates and stories, see their own and the moderator's notes, withdraw them at any time (a published story is taken off the site at the next update). |
+| **Moderator** | Everything on **moderation.html**: forum posts and reports, the suggestions queue and the stories queue. For a story: attach it to the right cinema page, edit the text that will be published (living people's names to initials; no addresses, phone numbers or health details), then accept, decline or ask for more information. The member's original words are never changed. |
+| **Admin** | Everything a moderator can do, plus make other people moderators or admins. |
+
+Nothing a member sends changes the website directly. The archive only changes through the normal build and sign-off, in batches (weekly or monthly is plenty):
+
+1. **Moderator:** review both queues on **moderation.html**. Then select **Download stories for the editor** and **Download accepted suggestions**. Send the two files to the editor privately (email, not a public link).
+2. **Editor (Matt, or Claude for him):** keep the downloaded files out of the repository, which is public. Leave them in Downloads, or put them in `private/`, which git ignores.
+   - Stories: `python3 tools/import_member_stories.py <member-stories file>`. This updates `assets/data/member-stories.json` and writes a private review report (identification requests, offers of material, anything that can't be shown yet).
+   - Suggestions: `python3 tools/import_member_updates.py <accepted-member-updates file>`. This writes a private checklist with what the archive says now next to each suggestion. It changes nothing by itself: the editor checks the evidence and makes each change in the staging data.
+   - Then `python3 tools/build_genuine.py`. Accepted memories appear in a **Memories** section on their cinema's page, credited the way the member chose.
+3. **Tony:** reviews the update (a pull request on GitHub) and merges it. The site updates within a few minutes.
+4. **Moderator:** marks the stories **published** and the suggestions **applied**. The review report lists which ones were new.
+
+Identification requests and offers of photographs or papers are never published as stories. The report lists them so a volunteer can follow up through the moderator's note to the member. Photo uploads aren't built yet.
+
+---
+
 ## Advertising (when Tony is ready)
 
 Already in the database and on the site: two ad spaces, **home-banner** (homepage, below What's on) and **forums-banner** (forums page). Until switched on, the homepage shows the "About Cinema Partners" box and the forums show nothing. Ads are always labelled **Sponsored**, open in a new tab, never appear in archive records or search, and nothing is tracked.
@@ -86,15 +110,11 @@ If several ads are live in one space, the site picks one at random each visit. T
 - Add a real contact email (for example `hello@filmcinemas.au`) to the community guidelines page.
 - Publish a full privacy policy naming who runs the site.
 
-## E. Switch on member suggestions ("Suggest an update")
+## F. Member suggestions and stories: what members see
 
-Every cinema record, archive listing and research lead has a **Suggest an update** button. Members who are signed in can send a correction or a new detail (address, names, dates, what's there today, a source link). Suggestions never change the archive by themselves.
+Every cinema record, archive listing and research lead has a **Suggest an update** button and a **Share your story** link. Members who are signed in can send a correction or a new detail (address, names, dates, what's there today, a source link), or a memory, a request to identify a cinema, or an offer of photographs or papers. Neither changes the archive by itself.
 
-1. After step B4, open **SQL Editor → New query**, paste the whole of [`supabase/cinema_updates_schema.sql`](cinema_updates_schema.sql) and select **Run**. It is safe to run again.
-2. Nothing else is needed: the same Project URL and anon key switch suggestions on together with the forums.
-
-How suggestions are handled:
-- They wait in **moderation.html → Member suggestions**. A moderator marks each one accepted, declined or needing more information, with a note the member sees.
-- **Download accepted suggestions** gives the editor a file. The editor loads it into staging, checks the evidence, and updates records through the usual sign-off. A new or moved map pin still needs an exact match in the state's official address data.
-- Once a change is live, the moderator marks the suggestion **applied**.
-- Members see only their own suggestions; moderators see all. Up to 10 suggestions a member a day. Suggestions can't be deleted, so there's always a record of where a change came from.
+- Both switch on together with the forums: the tables come from step B4, and the same Project URL and anon key turn them on. Until then, **Share your story** stays a clearly labelled demonstration form that sends nothing.
+- Members see only their own suggestions and stories; moderators see all of them. Limits: 10 suggestions and 5 stories per member per day. Neither can be deleted, so there's always a record of where a change came from. A member who withdraws a published story has it taken off the site at the next update.
+- A new or moved map pin still needs an exact match in the state's official address data.
+- The review and publishing steps are in section E.
