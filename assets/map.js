@@ -127,7 +127,7 @@
     map.on("resize", refitPopups);
 
     var cluster = L.markerClusterGroup({
-      maxClusterRadius: 64, spiderfyOnMaxZoom: true, showCoverageOnHover: false, zoomToBoundsOnClick: true,
+      maxClusterRadius: window.innerWidth < 600 ? 84 : 64, spiderfyOnMaxZoom: true, showCoverageOnHover: false, zoomToBoundsOnClick: true,
       iconCreateFunction: function (c) {
         var n = c.getChildCount();
         return L.divIcon({ className: "rm-cluster", html: '<span aria-hidden="true">' + n + "</span>", iconSize: [40, 40] });
@@ -173,8 +173,10 @@
     function visible(id) { var k = approxIds[id]; return !k || (shown.approx && (k !== "lead" || shown.lead)); }
     if (APPROX.length) {
       var Toggle = L.Control.extend({ options: { position: "topright" }, onAdd: function () {
-        var box = L.DomUtil.create("div", "rm-toggle");
-        box.innerHTML = '<label><input type="checkbox" data-t="approx" checked> Approximate locations</label><label><input type="checkbox" data-t="lead" checked> Research leads (not verified)</label>';
+        // A "Layers" panel: open on wide screens, folded on phones so it does not cover the map.
+        var box = L.DomUtil.create("details", "rm-toggle");
+        if (window.innerWidth >= 600) box.open = true;
+        box.innerHTML = '<summary>Layers</summary><label><input type="checkbox" data-t="approx" checked> Approximate locations</label><label><input type="checkbox" data-t="lead" checked> Research leads (not verified)</label>';
         L.DomEvent.disableClickPropagation(box);
         box.addEventListener("change", function (e) {
           var t = e.target.getAttribute("data-t"); shown[t] = e.target.checked;

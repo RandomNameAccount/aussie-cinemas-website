@@ -53,6 +53,12 @@
     var items = $$("[data-list] .gx-item"), count = $("[data-count]"), listWrap = $("[data-list-wrap]"), mapEl = $("[data-map]"), empty = $("[data-empty]");
     var mapCanvas = $("[data-map] [data-real-map]");
     var view = "list", total = items.length;
+    // Show matches a page at a time, so phones are not handed all ~2,450 cinemas in one list.
+    var PAGE = 50, limit = PAGE, more = document.createElement("p");
+    more.className = "gx-more"; more.hidden = true;
+    more.innerHTML = '<span data-more-status></span> <button type="button" class="btn btn-secondary" data-more>Show more cinemas</button>';
+    listWrap.appendChild(more);
+    var moreBtn = more.querySelector("[data-more]"), moreStatus = more.querySelector("[data-more-status]");
     function norm(t) { return String(t || "").toLowerCase().replace(/&/g, " and ").replace(/[\u2019'`]/g, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim(); }
     function readUrl() {
       var p = new URLSearchParams(window.location.search);
@@ -84,13 +90,19 @@
         var ok = words.every(function (w) { return toks.indexOf(" " + w) !== -1; }) &&
           (!st || c.getAttribute("data-state") === st) && (!loc || c.getAttribute("data-loc") === loc) && (!era || c.getAttribute("data-era") === era) && (!rg || c.getAttribute("data-region") === rg) &&
           statuses.indexOf(c.getAttribute("data-status")) !== -1 && evid.indexOf(c.getAttribute("data-evidence")) !== -1;
-        c.hidden = !ok;
         if (ok) { shown++; ids.add(c.getAttribute("data-id")); }
+        c.hidden = !ok || shown > limit;
       });
       var filtered = words.length || st || loc || era || rg || statuses.length < 4 || evid.length < $$("[name=evidence]").length;
       empty.hidden = shown !== 0;
       listWrap.hidden = view !== "list" || shown === 0;
       mapEl.hidden = view !== "map" || shown === 0;
+      var left = shown - Math.min(shown, limit);
+      more.hidden = left <= 0;
+      if (left > 0) {
+        moreStatus.textContent = "Showing " + Math.min(shown, limit) + " of " + shown + ".";
+        moreBtn.textContent = "Show " + Math.min(PAGE, left) + " more";
+      }
       var onMap = mapCanvas && mapCanvas._apaFilter ? mapCanvas._apaFilter(filtered ? ids : null) : null;
       count.textContent = shown + (shown === 1 ? " cinema" : " cinemas") + (filtered ? " match" : "") +
         (view === "map" && onMap !== null ? " (" + onMap + " on the map" + (onMap < shown ? "; the rest have no public location and stay in the list" : "") + ")" : "");
@@ -98,13 +110,22 @@
       writeUrl();
     }
     readUrl();
-    gx.addEventListener("input", apply);
-    gx.addEventListener("change", apply);
-    gx.addEventListener("submit", function (ev) { ev.preventDefault(); apply(); });
-    gx.addEventListener("reset", function () { setTimeout(apply, 0); });
+    function refilter() { limit = PAGE; apply(); }
+    gx.addEventListener("input", refilter);
+    gx.addEventListener("change", refilter);
+    gx.addEventListener("submit", function (ev) { ev.preventDefault(); refilter(); });
+    gx.addEventListener("reset", function () { setTimeout(refilter, 0); });
+    moreBtn.addEventListener("click", function () {
+      var before = limit; limit += PAGE; apply();
+      // Move keyboard and screen-reader users to the first newly shown cinema.
+      var n = 0, next = null;
+      items.forEach(function (c) { if (!next && !c.hidden && ++n > before) next = c; });
+      var link = next && next.querySelector("a");
+      if (link) link.focus({ preventScroll: true });
+    });
     $("[data-clear]").addEventListener("click", function () { gx.reset(); gx.elements.q.focus(); });
     $$("[data-view]").forEach(function (b) { b.addEventListener("click", function () { view = b.getAttribute("data-view"); apply(); }); });
-    window.addEventListener("hashchange", function () { readUrl(); apply(); });
+    window.addEventListener("hashchange", function () { readUrl(); refilter(); });
     apply();
     // The map script loads after this one; filter it once it is ready.
     window.addEventListener("apa:map-ready", apply);

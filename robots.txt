@@ -1,0 +1,9 @@
+# Film Cinemas Australia
+# The site is a design prototype: every page carries a noindex tag, so search engines
+# can crawl it but will not list it. Crawling stays allowed so they can see that tag.
+User-agent: *
+Allow: /
+
+# At public launch: remove the noindex tags, run python3 tools/build_sitemap.py,
+# then delete the # from the next line.
+# Sitemap: https://filmcinemas.au/sitemap.xml

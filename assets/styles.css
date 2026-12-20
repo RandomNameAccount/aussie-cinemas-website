@@ -1039,7 +1039,7 @@ p { color: inherit; }
 .proto-banner strong { background: none; clip-path: none; padding: 0; color: var(--color-brass-text); font-size: var(--type-eyebrow); letter-spacing: 0.24em; }
 
 /* Header: white, sticky, compact once scrolled */
-.site-header { position: sticky; top: 0; z-index: 1000; background: var(--color-bg); color: var(--color-ink); border-bottom: 1px solid var(--color-line); transition: box-shadow 160ms; }
+.site-header { position: sticky; top: 0; z-index: 1100; background: var(--color-bg); color: var(--color-ink); border-bottom: 1px solid var(--color-line); transition: box-shadow 160ms; }
 .site-header.is-compact { box-shadow: 0 10px 24px -18px rgba(11, 30, 45, 0.45); }
 .site-header .wrap { flex-wrap: nowrap; align-items: center; gap: 1rem 2.25rem; padding-block: 1rem; transition: padding 160ms; }
 .site-header.is-compact .wrap { padding-block: 0.5rem; }
@@ -1598,3 +1598,19 @@ picture { display: contents; }
 /* Mobile: stop Explore cards overflowing the screen (long evidence labels) */
 .gx-item { min-width: 0; overflow-wrap: anywhere; }
 .gx-badges .badge { white-space: normal; }
+
+/* Mobile fixes, Dec 2026 audit */
+.gx-more { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .75rem 1rem; margin: 1.5rem 0 0; text-align: center; }
+.gx-more[hidden] { display: none; }
+.rm-toggle summary { cursor: pointer; font-weight: 700; min-height: 32px; display: flex; align-items: center; gap: .35rem; }
+.rm-toggle:not([open]) { padding-block: .2rem; }
+@media (max-width: 560px) {
+  .site-header.is-compact .wrap { padding-block: .25rem; }
+  .site-header.is-compact .brand-logo { height: 52px; }
+}
+@media (max-width: 359px) {
+  .site-header.is-compact .brand-logo { height: 44px; }
+}
+@media (max-width: 40rem) {
+  .lead-ph { display: none; }
+}

@@ -144,45 +144,6 @@
  },
  {
   "aliases": [],
-  "address": "3 / 70 Lincoln Road",
-  "type": "",
-  "facts": [
-   [
-    "Heritage listing",
-    "Local heritage listing HO355 (Victorian Heritage Database)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Victorian Heritage Database place 179099",
-    "url": "https://vhd.heritagecouncil.vic.gov.au/places/179099"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0018",
-  "candidateIds": [
-   "Victorian Heritage Database:179099"
-  ],
-  "id": "fca-vic-0018",
-  "state": "VIC",
-  "name": "New Essendon Picture Theatre",
-  "locality": "Essendon",
-  "basis": "A heritage listing (Victorian Heritage Database) names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
-  "published": "27 November 2026",
-  "status": "repurposed",
-  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (Victorian Heritage Database); current use not checked; not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3040",
-  "level": "B",
-  "levelReason": "street address documented by a heritage listing or by two independent sources",
-  "review": "awaiting editorial review",
-  "summary": "New Essendon Picture Theatre was a cinema at 3 / 70 Lincoln Road, Essendon.",
-  "noApprox": false
- },
- {
-  "aliases": [],
   "address": "18 Leake Street",
   "type": "",
   "facts": [
@@ -191,19 +152,13 @@
     "Local heritage listing HO355 (Victorian Heritage Database)"
    ],
    [
-    "Heritage listing",
-    "Local heritage listing HO355 (Victorian Heritage Database)"
-   ],
-   [
-    "Heritage listing",
-    "Local heritage listing HO355 (Victorian Heritage Database)"
-   ],
-   [
     "Other addresses recorded",
-    "10 Leake Street; 16 Leake Street"
+    "10 Leake Street; 16 Leake Street; 3 / 70 Lincoln Road"
    ]
   ],
-  "notes": [],
+  "notes": [
+   "Merged with duplicate research lead fca-vic-0018 (same cinema, recorded twice in the source extracts)."
+  ],
   "sources": [
    {
     "label": "Victorian Heritage Database place 179102",
@@ -216,6 +171,10 @@
    {
     "label": "Victorian Heritage Database place 179104",
     "url": "https://vhd.heritagecouncil.vic.gov.au/places/179104"
+   },
+   {
+    "label": "Victorian Heritage Database place 179099",
+    "url": "https://vhd.heritagecouncil.vic.gov.au/places/179099"
    }
   ],
   "conflicts": [
@@ -226,7 +185,8 @@
   "candidateIds": [
    "Victorian Heritage Database:179102",
    "Victorian Heritage Database:179103",
-   "Victorian Heritage Database:179104"
+   "Victorian Heritage Database:179104",
+   "Victorian Heritage Database:179099"
   ],
   "id": "fca-vic-0019",
   "state": "VIC",
@@ -5959,7 +5919,9 @@
   "noApprox": false
  },
  {
-  "aliases": [],
+  "aliases": [
+   "Hoyts Multiplex 8"
+  ],
   "address": "Chadstone shopping centre",
   "type": "",
   "facts": [
@@ -5974,20 +5936,39 @@
    [
     "Screens",
     "8"
+   ],
+   [
+    "Screens",
+    "17"
+   ],
+   [
+    "Operators",
+    "Hoyts Cinemas (Cinema Treasures)"
+   ],
+   [
+    "Other addresses recorded",
+    "1340 Dandenong Road"
    ]
   ],
-  "notes": [],
+  "notes": [
+   "Merged with duplicate research lead fca-vic-0887 (same cinema, recorded twice in the source extracts)."
+  ],
   "sources": [
    {
     "label": "CAARP venue 330 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/330"
+   },
+   {
+    "label": "Cinema Treasures theatre 31907",
+    "url": "https://cinematreasures.org/theaters/31907"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-VIC-0136",
   "candidateIds": [
-   "CAARP:330"
+   "CAARP:330",
+   "Cinema Treasures:31907"
   ],
   "id": "fca-vic-0136",
   "state": "VIC",
@@ -6701,55 +6682,6 @@
   "levelReason": "cinema name and locality established; no address",
   "review": "awaiting editorial review",
   "summary": "Photophone Talkies was a cinema, Cobram. CAARP first lists it in 1000.",
-  "noApprox": false
- },
- {
-  "aliases": [
-   "Town Hall Talkies"
-  ],
-  "address": "1 Bell Street",
-  "type": "hall",
-  "facts": [
-   [
-    "Opened",
-    "21 June 1930 (first listing in CAARP, not verified)"
-   ],
-   [
-    "Closed",
-    "1 June 1953 (last listing in CAARP, not verified)"
-   ],
-   [
-    "Capacity",
-    "1146 seats (as recorded by CAARP)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "CAARP venue 705 (CC BY-NC-SA 3.0)",
-    "url": "https://caarp.com.au/venue/view/705"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0151",
-  "candidateIds": [
-   "CAARP:705"
-  ],
-  "id": "fca-vic-0151",
-  "state": "VIC",
-  "name": "Coburg Town Hall",
-  "locality": "Coburg",
-  "basis": "Recorded in the CAARP research database (Cinema and Audience Research Project), usually from directory and newspaper listings. Not yet checked against a second source.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (no source states the current status; not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3058",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Coburg Town Hall was a hall used for film screenings at 1 Bell Street, Coburg. CAARP lists it from 21 June 1930 to 1 June 1953. Recorded capacity: 1,146 seats. Also known as Town Hall Talkies.",
   "noApprox": false
  },
  {
@@ -11389,10 +11321,16 @@
    ],
    [
     "Other addresses recorded",
-    "51 Main Street"
+    "51 Main Street; 51 Nar Nar Goon Longwarry Road"
+   ],
+   [
+    "Heritage listing",
+    "Local heritage listing HO87 (Victorian Heritage Database)"
    ]
   ],
-  "notes": [],
+  "notes": [
+   "Merged with duplicate research lead fca-vic-0243 (same cinema, recorded twice in the source extracts)."
+  ],
   "sources": [
    {
     "label": "CAARP venue 586 (CC BY-NC-SA 3.0)",
@@ -11401,6 +11339,10 @@
    {
     "label": "Cinema Treasures theatre 57084",
     "url": "https://cinematreasures.org/theaters/57084"
+   },
+   {
+    "label": "Victorian Heritage Database place 30018",
+    "url": "https://vhd.heritagecouncil.vic.gov.au/places/30018"
    }
   ],
   "conflicts": [
@@ -11410,7 +11352,8 @@
   "nationalId": "FCA-VIC-0241",
   "candidateIds": [
    "CAARP:586",
-   "Cinema Treasures:57084"
+   "Cinema Treasures:57084",
+   "Victorian Heritage Database:30018"
   ],
   "id": "fca-vic-0241",
   "state": "VIC",
@@ -11426,45 +11369,6 @@
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Garfield Picture Theatre is a cinema at Main Street, Garfield, listed as operating. CAARP lists it from 1923 to 1974. Recorded capacity: 500 seats.",
-  "noApprox": false
- },
- {
-  "aliases": [],
-  "address": "51 Nar Nar Goon Longwarry Road",
-  "type": "",
-  "facts": [
-   [
-    "Heritage listing",
-    "Local heritage listing HO87 (Victorian Heritage Database)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Victorian Heritage Database place 30018",
-    "url": "https://vhd.heritagecouncil.vic.gov.au/places/30018"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0243",
-  "candidateIds": [
-   "Victorian Heritage Database:30018"
-  ],
-  "id": "fca-vic-0243",
-  "state": "VIC",
-  "name": "Garfield Picture Theatre",
-  "locality": "Garfield",
-  "basis": "A heritage listing (Victorian Heritage Database) names this place, and the other details come from the sources listed below. Nothing has been checked by an editor yet.",
-  "published": "27 November 2026",
-  "status": "repurposed",
-  "statusNote": "Building survives (heritage-listed) (the building is heritage-listed (Victorian Heritage Database); current use not checked; not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3814",
-  "level": "B",
-  "levelReason": "street address documented by a heritage listing or by two independent sources",
-  "review": "awaiting editorial review",
-  "summary": "Garfield Picture Theatre was a cinema at 51 Nar Nar Goon Longwarry Road, Garfield.",
   "noApprox": false
  },
  {
@@ -16736,40 +16640,6 @@
   "noApprox": false
  },
  {
-  "aliases": [],
-  "address": "269 Clarendon Street",
-  "type": "",
-  "facts": [],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 52855",
-    "url": "https://cinematreasures.org/theaters/52855"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0384",
-  "candidateIds": [
-   "Cinema Treasures:52855"
-  ],
-  "id": "fca-vic-0384",
-  "state": "VIC",
-  "name": "Globe Pictures",
-  "locality": "South Melbourne",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3205",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Globe Pictures was a cinema at 269 Clarendon Street, South Melbourne.",
-  "noApprox": false
- },
- {
   "aliases": [
    "Golden Fleece Cinema"
   ],
@@ -18154,58 +18024,9 @@
  },
  {
   "aliases": [
+   "New Princess Theatre",
    "Princess",
    "Shell Theatrette"
-  ],
-  "address": "1 Spring Street",
-  "type": "theatre",
-  "facts": [
-   [
-    "Opened",
-    "1886 (first listing in CAARP, not verified)"
-   ],
-   [
-    "Closed",
-    "18 April 1947 (last listing in CAARP, not verified)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "CAARP venue 462 (CC BY-NC-SA 3.0)",
-    "url": "https://caarp.com.au/venue/view/462"
-   },
-   {
-    "label": "Cinema Treasures theatre 52963",
-    "url": "https://cinematreasures.org/theaters/52963"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0456",
-  "candidateIds": [
-   "CAARP:462",
-   "Cinema Treasures:52963"
-  ],
-  "id": "fca-vic-0456",
-  "state": "VIC",
-  "name": "Princess Theatre",
-  "locality": "Melbourne",
-  "basis": "Recorded independently by CAARP and Cinema Treasures, which agree on the name and place. Dates and other details are as those sources give them and are not yet checked.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Melbourne CBD",
-  "postcode": "3000",
-  "level": "B",
-  "levelReason": "street address documented by a heritage listing or by two independent sources",
-  "review": "awaiting editorial review",
-  "summary": "Princess Theatre was a theatre that screened films at 1 Spring Street, Melbourne. CAARP lists it from 1886 to 18 April 1947. Also known as Princess, Shell Theatrette.",
-  "noApprox": false
- },
- {
-  "aliases": [
-   "New Princess Theatre"
   ],
   "address": "163 Spring Street",
   "type": "",
@@ -18237,9 +18058,19 @@
    [
     "Other addresses recorded",
     "163 - 181 Spring Street and 1-17 Little bourke Street; 163-181 Spring Street Melbourne And 1-17 Little Bourke Street Melbourne"
+   ],
+   [
+    "Opened",
+    "1886 (first listing in CAARP, not verified)"
+   ],
+   [
+    "Closed",
+    "18 April 1947 (last listing in CAARP, not verified)"
    ]
   ],
-  "notes": [],
+  "notes": [
+   "Merged with duplicate research lead fca-vic-0456 (same cinema, recorded twice in the source extracts)."
+  ],
   "sources": [
    {
     "label": "Cinema Treasures theatre 23469",
@@ -18252,6 +18083,14 @@
    {
     "label": "Victorian Heritage Database place 65603",
     "url": "https://vhd.heritagecouncil.vic.gov.au/places/65603"
+   },
+   {
+    "label": "CAARP venue 462 (CC BY-NC-SA 3.0)",
+    "url": "https://caarp.com.au/venue/view/462"
+   },
+   {
+    "label": "Cinema Treasures theatre 52963",
+    "url": "https://cinematreasures.org/theaters/52963"
    }
   ],
   "conflicts": [
@@ -18262,7 +18101,9 @@
   "candidateIds": [
    "Cinema Treasures:23469",
    "Victorian Heritage Database:805",
-   "Victorian Heritage Database:65603"
+   "Victorian Heritage Database:65603",
+   "CAARP:462",
+   "Cinema Treasures:52963"
   ],
   "id": "fca-vic-0457",
   "state": "VIC",
@@ -19060,48 +18901,6 @@
   "levelReason": "street address documented by a heritage listing or by two independent sources",
   "review": "awaiting editorial review",
   "summary": "Tivoli was a cinema at 249 Bourke Street, Melbourne. CAARP lists it from 1871 to 5 April 1967. Recorded capacity: 1,158 seats. Also known as Opera House, Tivoli Theatre, Rickards New Opera House.",
-  "noApprox": false
- },
- {
-  "aliases": [
-   "Upwey Pictures",
-   "Loyalty Theatre"
-  ],
-  "address": "Main Street",
-  "type": "hall",
-  "facts": [
-   [
-    "Capacity",
-    "210 seats (as recorded by Cinema Treasures)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 52902",
-    "url": "https://cinematreasures.org/theaters/52902"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0503",
-  "candidateIds": [
-   "Cinema Treasures:52902"
-  ],
-  "id": "fca-vic-0503",
-  "state": "VIC",
-  "name": "Progress Hall",
-  "locality": "Upwey",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3158",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Progress Hall was a hall used for film screenings at Main Street, Upwey. Recorded capacity: 210 seats. Also known as Upwey Pictures, Loyalty Theatre.",
   "noApprox": false
  },
  {
@@ -25552,9 +25351,15 @@
    [
     "Closed",
     "31 December 1920 (last listing in CAARP, not verified)"
+   ],
+   [
+    "Other addresses recorded",
+    "269 Clarendon Street"
    ]
   ],
-  "notes": [],
+  "notes": [
+   "Merged with duplicate research lead fca-vic-0384 (same cinema, recorded twice in the source extracts)."
+  ],
   "sources": [
    {
     "label": "CAARP venue 522 (CC BY-NC-SA 3.0)",
@@ -25567,13 +25372,18 @@
    {
     "label": "Cited by CAARP: Cinema & Theatre Historical Society 1997, Cinema index : Melbourne cinemas, suburban cinemas, Victorian drive-ins. CATHS, Victoria.",
     "url": ""
+   },
+   {
+    "label": "Cinema Treasures theatre 52855",
+    "url": "https://cinematreasures.org/theaters/52855"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-VIC-0645",
   "candidateIds": [
-   "CAARP:522"
+   "CAARP:522",
+   "Cinema Treasures:52855"
   ],
   "id": "fca-vic-0645",
   "state": "VIC",
@@ -28642,7 +28452,8 @@
  },
  {
   "aliases": [
-   "Upwey Pictures"
+   "Upwey Pictures",
+   "Loyalty Theatre"
   ],
   "address": "Main Road",
   "type": "hall",
@@ -28654,20 +28465,35 @@
    [
     "Capacity",
     "210 seats (as recorded by CAARP)"
+   ],
+   [
+    "Capacity",
+    "210 seats (as recorded by Cinema Treasures)"
+   ],
+   [
+    "Other addresses recorded",
+    "Main Street"
    ]
   ],
-  "notes": [],
+  "notes": [
+   "Merged with duplicate research lead fca-vic-0503 (same cinema, recorded twice in the source extracts)."
+  ],
   "sources": [
    {
     "label": "CAARP venue 556 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/556"
+   },
+   {
+    "label": "Cinema Treasures theatre 52902",
+    "url": "https://cinematreasures.org/theaters/52902"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-VIC-0708",
   "candidateIds": [
-   "CAARP:556"
+   "CAARP:556",
+   "Cinema Treasures:52902"
   ],
   "id": "fca-vic-0708",
   "state": "VIC",
@@ -30741,7 +30567,8 @@
  {
   "aliases": [
    "City Hall Pictures",
-   "Hoyts Town Hall Pictures"
+   "Hoyts Town Hall Pictures",
+   "Town Hall Talkies"
   ],
   "address": "90 Bell Street",
   "type": "hall",
@@ -30761,20 +30588,43 @@
    [
     "Operators",
     "Hoyts Theatres (Cinema Treasures)"
+   ],
+   [
+    "Opened",
+    "21 June 1930 (first listing in CAARP, not verified)"
+   ],
+   [
+    "Closed",
+    "1 June 1953 (last listing in CAARP, not verified)"
+   ],
+   [
+    "Capacity",
+    "1146 seats (as recorded by CAARP)"
+   ],
+   [
+    "Other addresses recorded",
+    "1 Bell Street"
    ]
   ],
-  "notes": [],
+  "notes": [
+   "Merged with duplicate research lead fca-vic-0151 (same cinema, recorded twice in the source extracts)."
+  ],
   "sources": [
    {
     "label": "Cinema Treasures theatre 52722",
     "url": "https://cinematreasures.org/theaters/52722"
+   },
+   {
+    "label": "CAARP venue 705 (CC BY-NC-SA 3.0)",
+    "url": "https://caarp.com.au/venue/view/705"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-VIC-0755",
   "candidateIds": [
-   "Cinema Treasures:52722"
+   "Cinema Treasures:52722",
+   "CAARP:705"
   ],
   "id": "fca-vic-0755",
   "state": "VIC",
@@ -32122,20 +31972,35 @@
    [
     "Screens",
     "2"
+   ],
+   [
+    "Screens",
+    "3"
+   ],
+   [
+    "Other addresses recorded",
+    "Flinders Street"
    ]
   ],
-  "notes": [],
+  "notes": [
+   "Merged with duplicate research lead fca-vic-0875 (same cinema, recorded twice in the source extracts)."
+  ],
   "sources": [
    {
     "label": "CAARP venue 2132 (CC BY-NC-SA 3.0)",
     "url": "https://caarp.com.au/venue/view/2132"
+   },
+   {
+    "label": "Cinema Treasures theatre 66951",
+    "url": "https://cinematreasures.org/theaters/66951"
    }
   ],
   "conflicts": [],
   "related": [],
   "nationalId": "FCA-VIC-0790",
   "candidateIds": [
-   "CAARP:2132"
+   "CAARP:2132",
+   "Cinema Treasures:66951"
   ],
   "id": "fca-vic-0790",
   "state": "VIC",
@@ -35804,45 +35669,6 @@
   "noApprox": false
  },
  {
-  "aliases": [],
-  "address": "Flinders Street",
-  "type": "",
-  "facts": [
-   [
-    "Screens",
-    "3"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 66951",
-    "url": "https://cinematreasures.org/theaters/66951"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0875",
-  "candidateIds": [
-   "Cinema Treasures:66951"
-  ],
-  "id": "fca-vic-0875",
-  "state": "VIC",
-  "name": "ACMI",
-  "locality": "Melbourne",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "operating",
-  "statusNote": "Operating cinema (Cinema Treasures lists it as open; not verified)",
-  "region": "Melbourne CBD",
-  "postcode": "3000",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "ACMI is a cinema at Flinders Street, Melbourne, listed as operating.",
-  "noApprox": false
- },
- {
   "aliases": [
    "Curzon",
    "Australia Twin Two",
@@ -36364,51 +36190,6 @@
   "levelReason": "provisional historical address from one source",
   "review": "awaiting editorial review",
   "summary": "Village Greater Union Westfield was a cinema at Westfield Shop, Airport West. CAARP first lists it in 28 December 1989. Recorded capacity: 1,710 seats. Also known as Village Greater Union Westfield, Airport West.",
-  "noApprox": false
- },
- {
-  "aliases": [
-   "Hoyts Multiplex 8"
-  ],
-  "address": "1340 Dandenong Road",
-  "type": "",
-  "facts": [
-   [
-    "Screens",
-    "17"
-   ],
-   [
-    "Operators",
-    "Hoyts Cinemas (Cinema Treasures)"
-   ]
-  ],
-  "notes": [],
-  "sources": [
-   {
-    "label": "Cinema Treasures theatre 31907",
-    "url": "https://cinematreasures.org/theaters/31907"
-   }
-  ],
-  "conflicts": [],
-  "related": [],
-  "nationalId": "FCA-VIC-0887",
-  "candidateIds": [
-   "Cinema Treasures:31907"
-  ],
-  "id": "fca-vic-0887",
-  "state": "VIC",
-  "name": "Hoyts Chadstone",
-  "locality": "Chadstone",
-  "basis": "Listed on Cinema Treasures, a volunteer-edited directory. Needs a primary source for this venue.",
-  "published": "27 November 2026",
-  "status": "closed",
-  "statusNote": "Closed or not stated (Cinema Treasures lists it as closed (it does not say whether the building survives); not verified)",
-  "region": "Metropolitan Melbourne",
-  "postcode": "3148",
-  "level": "C",
-  "levelReason": "provisional historical address from one source",
-  "review": "awaiting editorial review",
-  "summary": "Hoyts Chadstone was a cinema at 1340 Dandenong Road, Chadstone. Also known as Hoyts Multiplex 8.",
   "noApprox": false
  },
  {
