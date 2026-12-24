@@ -25,7 +25,13 @@
   var header = $("[data-site-header]");
   if (header) {
     var ticking = false;
-    var setCompact = function () { header.classList.toggle("is-compact", window.scrollY > 40); ticking = false; };
+    // Two thresholds: shrinking the header shifts scrollY by about 30 px, so a single one makes it flicker
+    var setCompact = function () {
+      var y = window.scrollY, on = header.classList.contains("is-compact");
+      if (!on && y > 120) header.classList.add("is-compact");
+      else if (on && y < 20) header.classList.remove("is-compact");
+      ticking = false;
+    };
     window.addEventListener("scroll", function () { if (!ticking) { ticking = true; window.requestAnimationFrame(setCompact); } }, { passive: true });
     setCompact();
   }
