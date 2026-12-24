@@ -1621,3 +1621,9 @@ picture { display: contents; }
 .site-memories blockquote p { margin: 0 0 .6rem; }
 .site-memories blockquote p:last-child { margin-bottom: 0; }
 .site-memories .cite-meta { margin: .4rem 0 0 1.1rem; }
+
+/* Projection equipment: full-width Art Deco banner under the page title */
+.eq-head .wrap { display: block; }
+.eq-banner { margin: 0; background: #051624; }
+.eq-banner img { display: block; width: 100%; height: auto; max-height: 340px; object-fit: cover; object-position: center 40%; }
+.eq-banner figcaption { max-width: var(--max, 1180px); margin: 0 auto; padding: .4rem 1.25rem; font-size: .8rem; color: #e8d9b5; }
